@@ -1,8 +1,7 @@
 ## Topic Areas
 
-OpenSHMEM teams (a.k.a. communicator) and collective operations
-
-Subcommittee chair: Pavel Shamis, Gorentla Venkata, Manjunath
+OpenSHMEM teams (a.k.a. communicator) and collective operations    
+Subcommittee chair: Pavel Shamis, Gorentla Venkata, Manjunath   
 
 ## Meeting Information
 
