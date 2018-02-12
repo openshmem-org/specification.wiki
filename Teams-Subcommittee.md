@@ -1,0 +1,28 @@
+## Topic Areas
+
+OpenSHMEM teams (a.k.a. communicator) and collective operations
+
+Subcommittee chair: Pavel Shamis, Gorentla Venkata, Manjunath
+
+## Meeting Information
+
+Bi-Weekly on Thursdays, 11-12AM CST starting on Feb. 15, 2018.  
+
+Connection information:  
+* Join online meeting: https://meet.lync.com/armh/pavel.shamis/C9ZEARRS  
+* Try Skype Web App: https://meet.lync.com/armh/pavel.shamis/C9ZEARRS?sl=1  
+* Join by Phone:  +1 (213) 336-0288,,12534917#   
+* Conference ID: 12534917   
+
+## Active Topics
+
+The following topics are under active discussion for the next version of the OpenSHMEM specification:
+
+* Teams proposal 
+* Teams integration with context
+* Teams integration with collective API
+
+
+## Meeting Minutes
+
+TBD
