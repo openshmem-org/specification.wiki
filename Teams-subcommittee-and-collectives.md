@@ -25,5 +25,5 @@ The following topics are under active discussion for the next version of the Ope
 
 TBD
 
-## Current draft of the proposal
-Draft [API](https://docs.google.com/document/d/1rZTkcq8T8pVpejbGS7y4VgxeFwCPLKZa55U-FsrXNLk/edit?usp=sharing)
+## Teams API draft
+Draft [Here](https://docs.google.com/document/d/1rZTkcq8T8pVpejbGS7y4VgxeFwCPLKZa55U-FsrXNLk/edit?usp=sharing)
