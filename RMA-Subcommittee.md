@@ -13,9 +13,20 @@ Subcommittee chair: Jim Dinan, email: james-dot-dinan at intel-dot-com
 Bi-Weekly on Thursdays, 1-2PM ET starting on Feb. 15, 2018.
 
 Connection information:
-* Online via Skype: https://meet.intel.com/james.dinan/16HBWLB6
-* Online via Skype web app: https://meet.intel.com/james.dinan/16HBWLB6?sl=1
-* Phone: +1(916)356-2663, Choose bridge 5.,,506674730#
+To join the Meeting:
+https://bluejeans.com/502263038
+ 
+To join via Room System:
+Video Conferencing System: bjn.vc -or-199.48.152.152
+Meeting ID : 502263038
+ 
+To join via phone :
+1)  Dial:
+                +1.408.740.7256 (United States)
+                +1.888.240.2560 (US Toll Free)
+                +1.408.317.9253 (Alternate number)
+                (see all numbers - http://bluejeans.com/numbers)
+2)  Enter Conference ID : 50226303838
 
 ## Active Topics
 
