@@ -25,8 +25,8 @@ The following topics are under active discussion for the next version of the Ope
 
 Mar-01-2018
 
-Presentation of the exiting API . 
-Nick's [gist](https://gist.github.com/nspark/b36fd446252ed789005223612808f45e) for the collective API .  
+Presentation of the exiting API  
+Nick's [gist](https://gist.github.com/nspark/b36fd446252ed789005223612808f45e) for the collective API   
 
 ## Teams API draft
 Draft [Here](https://docs.google.com/document/d/1rZTkcq8T8pVpejbGS7y4VgxeFwCPLKZa55U-FsrXNLk/edit?usp=sharing)
