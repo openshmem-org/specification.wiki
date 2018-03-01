@@ -25,8 +25,8 @@ The following topics are under active discussion for the next version of the Ope
 
 ### Mar-01-2018
 
-[Presentation](https://drive.google.com/open?id=1BdfA98nDmYCDzC9CZ0wCd5Ri-gCfiRkj) of the exiting API  
-Nick's [gist](https://gist.github.com/nspark/b36fd446252ed789005223612808f45e) for the collective API 
+* [Presentation](https://drive.google.com/open?id=1BdfA98nDmYCDzC9CZ0wCd5Ri-gCfiRkj) of the exiting API  
+* Nick's [gist](https://gist.github.com/nspark/b36fd446252ed789005223612808f45e) for the collective API 
 
 On going debate - do we want to maintain shmem_team_t as a standalone object that is passed as a separate argument to all p2p and collective operations or it should be a part of context.
 
