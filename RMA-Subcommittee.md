@@ -25,7 +25,7 @@ To join via phone :
                 +1.888.240.2560 (US Toll Free); or
                 +1.408.317.9253 (Alternate number)\
                 (see all numbers - http://bluejeans.com/numbers)
-2)  Enter Conference ID : 50226303838
+2)  Enter Conference ID : 502263038
 
 ## Active Topics
 
