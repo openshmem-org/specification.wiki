@@ -27,3 +27,7 @@ TBD
 
 ## Teams API draft
 Draft [Here](https://docs.google.com/document/d/1rZTkcq8T8pVpejbGS7y4VgxeFwCPLKZa55U-FsrXNLk/edit?usp=sharing)
+
+## Teams, Contexts, and Symmetric Heaps
+
+[WIP: API and examples sketch considering teams, contexts, and team-based symmetric heaps](https://gist.github.com/nspark/b36fd446252ed789005223612808f45e)
