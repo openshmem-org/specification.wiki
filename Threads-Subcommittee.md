@@ -21,11 +21,14 @@ Bluejeans information circulated via mailing list
 
 ## Upcoming Meeting Agenda
 * Feb 20th: Potential topics for Threads working group
-* March 6th : Discussion on Merged Request Handles proposal 
-  https://github.com/openshmem-org/specification/pull/103
-* March 20th: Threaded Collectives 
-* April 3rd :Locks and Threads 
+* March 6th :Locks and Threads 
   https://github.com/openshmem-org/specification/issues/174
-* April 3rd :Domains
+* March 6th:Domains
+* March 20th : Discussion on Merged Request Handles proposal 
+  https://github.com/openshmem-org/specification/pull/103
+* April 3rd: Threaded Collectives 
+
 
 ## Meeting Minutes / Artifacts
+
+March_6th_2018
