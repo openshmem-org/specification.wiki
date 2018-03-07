@@ -31,4 +31,4 @@ Bluejeans information circulated via mailing list
 
 ## Meeting Minutes / Artifacts
 
-WG Meeting 03-06-2018
+[[WG Meeting 03-06-2018]]
