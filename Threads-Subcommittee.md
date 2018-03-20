@@ -10,8 +10,20 @@ Subcommittee chair: Manjunath Gorentla Venkata
 
 ## Bi-Weekly Meeting Information
 
-Tuesday 3:00 PM ET, 
-Bluejeans information circulated via mailing list
+Tuesday 3:00-4:00 PM ET
+
+
+https://bluejeans.com/780378149 
+
+Just want to dial in on your phone?
+
+ * +1.408.740.7256 (US)
+ * +1.888.240.2560 (US Toll Free)
+ * +1.408.317.9253 (Alternate number)
+
+Global Numbers: http://bluejeans.com/numbers
+* Enter Meeting ID: 780378149
+* Press #
 
 ## Active Topics 
 * Merged Request Handles
