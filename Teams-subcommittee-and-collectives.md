@@ -5,13 +5,33 @@ Subcommittee chair: Pavel Shamis, Gorentla Venkata, Manjunath
 
 ## Meeting Information
 
-Bi-Weekly on Thursdays, 11-12AM CST starting on Feb. 15, 2018.  
+Bi-Weekly on Thursdays, 11-12AM CST starting on March. 22, 2018.  
 
-Connection information:  
-* Join online meeting: https://meet.lync.com/armh/pavel.shamis/C9ZEARRS  
-* Try Skype Web App: https://meet.lync.com/armh/pavel.shamis/C9ZEARRS?sl=1  
-* Join by Phone:  +1 (213) 336-0288,,12534917#   
-* Conference ID: 12534917   
+To join the Meeting:
+
+https://bluejeans.com/992774292
+
+To join via Room System:
+
+Video Conferencing System: bjn.vc -or-199.48.152.152
+
+Meeting ID : 992774292
+
+ 
+
+To join via phone :
+
+1)  Dial:
+
+                +1.408.740.7256 (United States)
+
+                +1.888.240.2560 (US Toll Free)
+
+                +1.408.317.9253 (Alternate number)
+
+                (see all numbers - http://bluejeans.com/numbers)
+
+2)  Enter Conference ID : 992774292
 
 ## Active Topics
 
