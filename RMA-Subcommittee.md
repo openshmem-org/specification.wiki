@@ -31,10 +31,10 @@ To join via phone :
 
 The following topics are under active discussion for the next version of the OpenSHMEM specification:
 
-* Explicit operation handles and merged requests
-* Put-and-notify (put-and-put and put-and-atomic-update)
-* Nonblocking AMOs
-* One-sided append
+1. Put with signal [#206](https://github.com/openshmem-org/specification/issues/206)
+1. SHMEM-IFTTT [#208](https://github.com/openshmem-org/specification/issues/208)
+1. SHMEM Wait/test-all/some/any [#207](https://github.com/openshmem-org/specification/issues/207)
+1. Nonblocking AMOs
 
 ## Meeting Minutes
 
