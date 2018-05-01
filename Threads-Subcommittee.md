@@ -40,6 +40,7 @@ Global Numbers: http://bluejeans.com/numbers
   https://github.com/openshmem-org/specification/pull/103
 * April 3rd: Threaded Collectives 
 * May 1st: Threaded Collectives; #205
+* May 15th: Merged Request Handles
 
 
 ## Meeting Minutes / Artifacts
