@@ -25,8 +25,6 @@ Clarify PE active set requirements (Special Ballot)
 To join the Meeting:
 https://bluejeans.com/751323156
 
-To join via Room System:
-Video Conferencing System: bjn.vc -or-199.48.152.152
 Meeting ID : 751323156
 
 To join via phone :
