@@ -21,19 +21,33 @@ Clarify PE active set requirements (Special Ballot)
  * Remove Fortran for 1.5
 
 
-# Meeting Information
-To join the Meeting:
-https://bluejeans.com/751323156
-
-Meeting ID : 751323156
-
-To join via phone :
-1)  Dial:
-	* +1.408.740.7256 (United States)
-	* +1.888.240.2560 (US Toll Free)
-	* +1.408.317.9253 (Alternate number)
-	(see all numbers - http://bluejeans.com/numbers)
-2)  Enter Conference ID : 751323156
-
-
 # Attendees
+
+* Gorentla Venkata, Manjunath (ORNL)
+* Curtis, Tony	(Stony Brook University)
+* Grossman, Max	(Rice U)
+* Dinan, James	(Intel Corp.)
+* Min Si	(Argonne National Laboratory)
+* Pritchard, Howard	(LANL)
+* Hamidouche, Khaled	(AMD)
+* Goswami, Anshuman	(NVIDIA)
+* Lam, Bryant	(DOD)
+* Bouteiller, Aurelien	(The University of Tennessee)
+* Margolin Alex	(Mellanox)
+* Grodowitz, Megan (Arm)
+* Ravichandrasekaran, Naveen N	(Cray Inc)
+* Bhattacharya, Subhadeep (Florida State University)
+* Poole, Stephen (OSSS)
+* Raymond, Michael (HPE)
+
+Absentees
+* Ross, James (ARL)
+
+# Votes
+
+| PR  | Yes | No | Abstain | Absent |
+|--- | --- | --- | --- |--- |
+| [201](https://github.com/openshmem-org/specification/pull/201) (Special Ballot) | 15 | 0 | 0 | 2 |
+| [201](https://github.com/openshmem-org/specification/pull/201) | 15 | 0 | 0 | 2 |
+| [209](https://github.com/openshmem-org/specification/pull/209) (Special Ballot) | 15 | 0 | 0 | 2 |
+| [209](https://github.com/openshmem-org/specification/pull/209) | 15 | 0 | 0 | 2 |
