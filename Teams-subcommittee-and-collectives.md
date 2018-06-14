@@ -42,6 +42,7 @@ The following topics are under active discussion for the next version of the Ope
 * Teams integration with collective API
 
 ## Meeting Minutes
+### June-14-2018
 
 ### Mar-01-2018
 
