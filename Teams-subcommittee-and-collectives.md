@@ -8,7 +8,7 @@ Subcommittee chair: Pavel Shamis, Gorentla Venkata, Manjunath
 Bi-Weekly on Thursdays, 11-12AM CST starting on March. 22, 2018.  
 
 Join online meeting: https://meet.lync.com/armh/pavel.shamis/0QV03A21   
-Join by Phone: +1 (213) 336-0288,, 95616526# . 
+Join by Phone: +1 (213) 336-0288,, 95616526# .   
 Find a local number: https://dialin.lync.com/7bdb65cd-97d0-44fe-bc03-bf8072eadc33   
 Conference ID: 95616526 
 
