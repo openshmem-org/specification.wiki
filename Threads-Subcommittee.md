@@ -39,9 +39,13 @@ Global Numbers: http://bluejeans.com/numbers
 * March 20th : Discussion on Merged Request Handles proposal 
   https://github.com/openshmem-org/specification/pull/103
 * April 3rd: Threaded Collectives 
+* May 1st: Threaded Collectives; #205
+* May 15th: Merged Request Handles
 
 
 ## Meeting Minutes / Artifacts
 
 * [[WG Meeting 03-06-2018]]
 * [[WG Meeting 03-20-2018]]
+* [[WG Meeting 05-15-2018]]
+* [[WG Meeting 06-26-2018]]

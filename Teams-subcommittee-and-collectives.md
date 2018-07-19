@@ -7,31 +7,10 @@ Subcommittee chair: Pavel Shamis, Gorentla Venkata, Manjunath
 
 Bi-Weekly on Thursdays, 11-12AM CST starting on March. 22, 2018.  
 
-To join the Meeting:
-
-https://bluejeans.com/992774292
-
-To join via Room System:
-
-Video Conferencing System: bjn.vc -or-199.48.152.152
-
-Meeting ID : 992774292
-
- 
-
-To join via phone :
-
-1)  Dial:
-
-                +1.408.740.7256 (United States)
-
-                +1.888.240.2560 (US Toll Free)
-
-                +1.408.317.9253 (Alternate number)
-
-                (see all numbers - http://bluejeans.com/numbers)
-
-2)  Enter Conference ID : 992774292
+Join online meeting: https://meet.lync.com/armh/pavel.shamis/0QV03A21   
+Join by Phone: +1 (213) 336-0288,, 95616526# .   
+Find a local number: https://dialin.lync.com/7bdb65cd-97d0-44fe-bc03-bf8072eadc33   
+Conference ID: 95616526 
 
 ## Active Topics
 
@@ -42,6 +21,23 @@ The following topics are under active discussion for the next version of the Ope
 * Teams integration with collective API
 
 ## Meeting Minutes
+### June-14-2018
+Anshuman's meeting minutes [google doc](https://docs.google.com/document/d/1H9jYOCQ-NsxhTX_jk-nVjUyTDrusMG2k_3gJEnA4d34/edit)
+Arm notes:
+
+* 3d_split - define the behaviour for the case when we have more or less PE's per dimension. 
+* shmem_team_transalte should return -1 if the PE not in the destination and/or source team
+* It seems like combination of context and teams it the best path forward
+* Remove undefined behavior 
+* only PE that are in the team will be participating in team creation call (asked in context of father/child team)
+* Father team can be destroyed while child team may continue to exists
+* Question about implementation - Cray has an implementation which is very similar to the current team definition
+* ORNL - will discuss the direction towards consolidation 
+
+ARs:
+* Naveen and Nick volunteer to help with transition to git/latex
+* Megan and Anshuman will kick off on the write up based on Cray's manual pages.
+* Pasha: setup new conf call. For whatever reason bluejeans does not work anymore.
 
 ### Mar-01-2018
 
