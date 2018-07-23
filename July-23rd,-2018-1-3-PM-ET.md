@@ -1,4 +1,4 @@
-# Agenda
+# Agenda (July 23rd, 2018, 1-3 PM ET)
 
 ### Welcome - Attendance
 ### Updates from WG chairs
