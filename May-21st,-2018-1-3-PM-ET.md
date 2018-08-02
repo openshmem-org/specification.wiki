@@ -51,3 +51,5 @@ Absentees
 | [201](https://github.com/openshmem-org/specification/pull/201) | 15 | 0 | 0 | 2 |
 | [209](https://github.com/openshmem-org/specification/pull/209) (Special Ballot) | 15 | 0 | 0 | 2 |
 | [209](https://github.com/openshmem-org/specification/pull/209) | 15 | 0 | 0 | 2 |
+
+Absent on Vote - Mellanox, ARL
