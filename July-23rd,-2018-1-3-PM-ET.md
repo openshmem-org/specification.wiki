@@ -42,8 +42,7 @@ Clarify behavior of SHMEM_SYMMETRIC_SIZE
 * Pritchard, Howard	(LANL)
 * Hamidouche, Khaled	(AMD)
 * Goswami, Anshuman	(NVIDIA)
-* Lam, Bryant	(DOD)
-* Bouteiller, Aurelien	(The University of Tennessee)
+* Park, Nick	(DOD)
 * Shamis, Pavel (Arm)
 * Ravichandrasekaran, Naveen N	(Cray Inc)
 * Bhattacharya, Subhadeep (Florida State University)
@@ -53,4 +52,15 @@ Clarify behavior of SHMEM_SYMMETRIC_SIZE
 Absentees
 * Margolin Alex (Mellanox)
 * Poole, Stephen (OSSS)
+* Bouteiller, Aurelien	(The University of Tennessee)
 
+
+# Votes
+
+| PR  | Yes | No | Abstain | Absent |
+|--- | --- | --- | --- |--- |
+| [210](https://github.com/openshmem-org/specification/pull/201) (Special Ballot) | 12 | 0 | 0 | 4 |
+| [210](https://github.com/openshmem-org/specification/pull/201) | 12 | 0 | 0 | 4 |
+
+* Absent on Vote - Mellanox, OSSS, UTK, SUNY
+* Not eligible to Vote - ARL
