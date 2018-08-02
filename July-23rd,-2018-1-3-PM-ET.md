@@ -30,3 +30,27 @@ Add shmem_wait_until_some and shmem_test_some
  ### Discussion
 * [98](https://github.com/openshmem-org/specification/issues/98) - 
 Clarify behavior of SHMEM_SYMMETRIC_SIZE
+
+
+# Attendees
+
+* Gorentla Venkata, Manjunath (ORNL)
+* Curtis, Tony	(Stony Brook University)
+* Grossman, Max	(Rice U)
+* Ozog, David	(Intel Corp.)
+* Min Si	(Argonne National Laboratory)
+* Pritchard, Howard	(LANL)
+* Hamidouche, Khaled	(AMD)
+* Goswami, Anshuman	(NVIDIA)
+* Lam, Bryant	(DOD)
+* Bouteiller, Aurelien	(The University of Tennessee)
+* Shamis, Pavel (Arm)
+* Ravichandrasekaran, Naveen N	(Cray Inc)
+* Bhattacharya, Subhadeep (Florida State University)
+* Raymond, Michael (HPE)
+* Ross, James (ARL)
+
+Absentees
+* Margolin Alex (Mellanox)
+* Poole, Stephen (OSSS)
+
