@@ -30,7 +30,7 @@ Global Numbers: http://bluejeans.com/numbers
 * Threaded collectives 
 * Locks and Threads 
 * Domains 
-* MPI and OpenSHMEM Interoperability
+* MPI and OpenSHMEM Interoperability [[#191](https://github.com/openshmem-org/specification/issues/191)] [[slides](https://anl.box.com/s/nrlvayblczmlvhnjsoxulw4czopbadz0)]
 * [Interoperability with Fork()](https://github.com/openshmem-org/specification/issues/223)
 
 ## Upcoming Meeting Agenda
@@ -43,7 +43,7 @@ Global Numbers: http://bluejeans.com/numbers
 * April 3rd: Threaded Collectives 
 * May 1st: Threaded Collectives; #205
 * May 15th: Merged Request Handles
-* August 7th: MPI and OpenSHMEM Interoperability 
+* August 7th: MPI and OpenSHMEM Interoperability [[#191](https://github.com/openshmem-org/specification/issues/191)] [[slides](https://anl.box.com/s/nrlvayblczmlvhnjsoxulw4czopbadz0)]
 
 ## Meeting Minutes / Artifacts
 
