@@ -1,18 +1,18 @@
-# Agenda (August 22nd-23rd, 2018)
-
 # August 22nd (1:30 - 5:00 PM ET)
-### Teams Working Group
+## Agenda (August 22nd, 2018)
+#### Teams Working Group
   * Discussion on Teams and related ticket
-### RMA Working Group
+#### RMA Working Group
   * Memory model discussion
-### Threads Working Group
+#### Threads Working Group
   * Interoperability discussion
 
 # August 23rd (9:00 AM - 12:00 ET)
-### Welcome - Attendance
-### Updates from WG chairs
+## Agenda (August 23rd, 2018)
+#### Welcome - Attendance
+#### Updates from WG chairs
 
- ### Votes
+#### Votes
 
 * [222](https://github.com/openshmem-org/specification/pull/222) - 
    Specify validity of contexts, SHMEM_CTX_INVALID (Special Ballot)
@@ -27,7 +27,7 @@
 * [218](https://github.com/openshmem-org/specification/pull/218) - 
   Add support for put with signal operation (Special Ballot)
 
- ### Reading
+#### Reading
 
 * [222](https://github.com/openshmem-org/specification/pull/222) - 
 Specify validity of contexts
