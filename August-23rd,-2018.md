@@ -1,6 +1,6 @@
 # Agenda (August 22nd-23rd, 2018)
 
-# August 22nd
+# August 22nd (1:30 - 5:00 PM ET)
 ### Teams Working Group
   * Discussion on Teams and related ticket
 ### RMA Working Group
@@ -8,7 +8,7 @@
 ### Threads Working Group
   * Interoperability discussion
 
-# August 23rd 
+# August 23rd (9:00 AM - 12:00 ET)
 ### Welcome - Attendance
 ### Updates from WG chairs
 
