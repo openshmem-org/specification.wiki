@@ -1,4 +1,4 @@
-# Agenda (August 22nd-23rd, 2018, 1-3 PM ET)
+# Agenda (August 22nd-23rd, 2018)
 
 # August 22nd
 ### Teams Working Group
