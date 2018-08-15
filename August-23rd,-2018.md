@@ -5,6 +5,8 @@
   * Discussion on Teams and related ticket
 ### RMA Working Group
   * Memory model discussion
+### Threads Working Group
+  * Interoperability discussion
 
 # August 23rd 
 ### Welcome - Attendance
