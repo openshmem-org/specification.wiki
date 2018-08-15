@@ -3,7 +3,7 @@
   * [[March 2018 | March 19th, 2018 1 3 PM ET]]
   * [[May 2018 | May 21st, 2018 1 3 PM ET]]
   * [[July 2018 | July 23rd, 2018 1 3 PM ET]]
-  * [[August 2018 | August 23rd, 2018]]
+  * [[August 2018 | August 22nd-23rd, 2018]]
 * Working Groups
   * [[Threads | Threads Subcommittee]]
   * [[RMA | RMA Subcommittee]]
