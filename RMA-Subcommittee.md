@@ -52,3 +52,4 @@ The following topics are under active discussion for the next version of the Ope
 * [[RMA WG 07-05-2018]]
 * [[RMA WG 07-19-2018]]
 * [[RMA WG 08-02-2018]]
+* [[RMA WG 08-16-2018]]
