@@ -29,10 +29,6 @@
 
 #### Reading
 
-* [220](https://github.com/openshmem-org/specification/pull/220) -
-Add changelog entries for active set and sym. heap clarifications
-* [215](https://github.com/openshmem-org/specification/pull/215) - 
-Remove interoperability annex
 * [200](https://github.com/openshmem-org/specification/pull/200) - 
 Add support for multipliers in SHMEM_SYMMETRIC_SIZE 
 * [214](https://github.com/openshmem-org/specification/pull/214) -
