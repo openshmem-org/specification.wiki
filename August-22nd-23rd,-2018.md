@@ -29,8 +29,6 @@
 
 #### Reading
 
-* [222](https://github.com/openshmem-org/specification/pull/222) - 
-Specify validity of contexts
 * [220](https://github.com/openshmem-org/specification/pull/220) -
 Add changelog entries for active set and sym. heap clarifications
 * [215](https://github.com/openshmem-org/specification/pull/215) - 
