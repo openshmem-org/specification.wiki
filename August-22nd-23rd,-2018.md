@@ -27,15 +27,12 @@
 * [218](https://github.com/openshmem-org/specification/pull/218) - 
   Add support for put with signal operation (Special Ballot)
 
-#### Reading
 
+ ### Discussion
 * [200](https://github.com/openshmem-org/specification/pull/200) - 
 Add support for multipliers in SHMEM_SYMMETRIC_SIZE 
 * [238](https://github.com/openshmem-org/specification/pull/238) -
 Adding support for NBI put with signal operation
-
-
- ### Discussion
 * [214](https://github.com/openshmem-org/specification/pull/214) -
 Add shmem_wait_until_some and shmem_test_some
 * [194](https://github.com/openshmem-org/specification/pull/194) -
