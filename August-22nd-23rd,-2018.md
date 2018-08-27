@@ -58,6 +58,8 @@ Replacement for Fortran interface
 Absentees
 * Hamidouche, Khaled	(AMD)
 * Aderholdt, Ferrol (MTSU)
+* Curtis, Tony (SUNY)
+* Bouteiller, Aurelien	(UTK)
 
 
 # Votes
