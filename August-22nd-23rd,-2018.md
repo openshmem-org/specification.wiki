@@ -38,6 +38,27 @@ Add shmem_wait_until_some and shmem_test_some
 * [194](https://github.com/openshmem-org/specification/pull/194) -
 Replacement for Fortran interface
 
+# Attendees
+
+* Gorentla Venkata, Manjunath (ORNL)
+* Grossman, Max	(Rice U)
+* Ozog, David	(Intel Corp.)
+* Min Si	(Argonne National Laboratory)
+* Pritchard, Howard	(LANL)
+* Goswami, Anshuman	(NVIDIA)
+* Park, Nick	(DOD)
+* Shamis, Pavel (Arm)
+* Ravichandrasekaran, Naveen N	(Cray Inc)
+* Bhattacharya, Subhadeep (Florida State University)
+* Raymond, Michael (HPE)
+* Ross, James (ARL)
+* Bloch, Gil (Mellanox)
+* Poole, Steve (OSSS)
+
+Absentees
+* Hamidouche, Khaled	(AMD)
+* Aderholdt, Ferrol (MTSU)
+
 
 # Votes
 
@@ -51,3 +72,6 @@ Replacement for Fortran interface
 | [204](https://github.com/openshmem-org/specification/pull/204) | 14 | 0 | 0 | 1 |
 | [213](https://github.com/openshmem-org/specification/pull/213) (Special Ballot)| 14 | 0 | 0 | 1 |
 | [213](https://github.com/openshmem-org/specification/pull/213) | 14 | 0 | 0 | 1 |
+
+* Absent on Vote - AMD, UTK, SUNY
+* Not eligible to Vote - MTSU
