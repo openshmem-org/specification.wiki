@@ -34,7 +34,7 @@ The following topics are under active discussion for the next version of the Ope
 1. Put with signal [#206](https://github.com/openshmem-org/specification/issues/206)
 1. SHMEM-IFTTT [#208](https://github.com/openshmem-org/specification/issues/208)
 1. SHMEM Wait/test-all/some/any [#207](https://github.com/openshmem-org/specification/issues/207)
-1. Nonblocking AMOs
+1. Nonblocking AMOs[#246](https://github.com/openshmem-org/specification/issues/246)
 1. Memory model clarifications
 
 ## Meeting Minutes
