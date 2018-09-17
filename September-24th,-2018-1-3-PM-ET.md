@@ -27,6 +27,7 @@ Conference ID: 9181261
 Adding support for NBI put with signal operation
 
  ### Discussion
+* Discussion on OpenSHMEM secretary 
 * Discuss format of the OpenSHMEM SC’18 BOF (Howard/Steve).
 * [214](https://github.com/openshmem-org/specification/pull/214) -
 Add shmem_wait_until_some and shmem_test_some (Informal Reading)
