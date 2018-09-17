@@ -4,7 +4,11 @@
 [Trouble Joining? Try Skype Web App](https://mtimeet.mellanox.com/manjunath/H2Z10F2V?sl=1)
 
 Join by Phone 
-+972 747237001,, 9181261#
+* ‪+1 (408) 9160061 (US West)
+
+* +1 (978) 4395425 (US East)
+
+* +972 747237001,, 9181261#
 
 [Find a local number](https://mtidialin.mellanox.com/)
 
@@ -30,7 +34,7 @@ Add shmem_wait_until_some and shmem_test_some (Informal Reading)
 Adding support for NBI put with signal operation (Informal Reading)
 
 
-# Attendees (List needs update after roll call)
+# Attendees (List needs update after the roll call)
 
 * Gorentla Venkata, Manjunath (Mellanox)
 * Curtis, Tony	(Stony Brook University)
