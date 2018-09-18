@@ -12,17 +12,16 @@ Subcommittee chair: Manjunath Gorentla Venkata
 
 Tuesday 3:00-4:00 PM ET
 
-
-https://bluejeans.com/780378149 
+https://mtimeet.mellanox.com/manjunath/014ZMD5Q
+[Join Skype Meeting](https://mtimeet.mellanox.com/manjunath/014ZMD5Q)     
+[Trouble Joining? Try Skype Web App](https://mtimeet.mellanox.com/manjunath/014ZMD5Q?sl=1)
 
 Just want to dial in on your phone?
+* +1 (408) 9160061 (US West),,30724451#  
+* +1 (978) 4395425 (US East),,30724451#  
 
- * +1.408.740.7256 (US)
- * +1.888.240.2560 (US Toll Free)
- * +1.408.317.9253 (Alternate number)
-
-Global Numbers: http://bluejeans.com/numbers
-* Enter Meeting ID: 780378149
+Global Numbers: https://mtidialin.mellanox.com/?id=30724451
+* Conference ID: 30724451
 * Press #
 
 ## Active Topics 
