@@ -31,7 +31,7 @@ Global Numbers: https://mtidialin.mellanox.com/?id=30724451
 * Threaded collectives 
 * Locks and Threads 
 * Domains 
-* MPI and OpenSHMEM Interoperability [[#191](https://github.com/openshmem-org/specification/issues/191)] [[slides](https://anl.box.com/s/nrlvayblczmlvhnjsoxulw4czopbadz0)]
+* MPI and OpenSHMEM Interoperability [[#243](https://github.com/openshmem-org/specification/issues/243)] [[slides](https://anl.box.com/s/nrlvayblczmlvhnjsoxulw4czopbadz0)]
 * [Interoperability with Fork()](https://github.com/openshmem-org/specification/issues/223)
 
 ## Upcoming Meeting Agenda
