@@ -13,7 +13,8 @@ Subcommittee chair: Manjunath Gorentla Venkata
 Tuesday 3:00-4:00 PM ET
 
 https://mtimeet.mellanox.com/manjunath/014ZMD5Q
-[Join Skype Meeting](https://mtimeet.mellanox.com/manjunath/014ZMD5Q)     
+[Join Skype Meeting](https://mtimeet.mellanox.com/manjunath/014ZMD5Q) 
+    
 [Trouble Joining? Try Skype Web App](https://mtimeet.mellanox.com/manjunath/014ZMD5Q?sl=1)
 
 Just want to dial in on your phone?
