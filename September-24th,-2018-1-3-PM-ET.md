@@ -1,5 +1,5 @@
 # Telecon Info
-[Join online meeting](https://mtimeet.mellanox.com/manjunath/H2Z10F2V)
+Meeting URL : https://mtimeet.mellanox.com/manjunath/H2Z10F2V
 
 [Trouble Joining? Try Skype Web App](https://mtimeet.mellanox.com/manjunath/H2Z10F2V?sl=1)
 
@@ -8,11 +8,13 @@ Join by Phone
 
 * +1 (978) 4395425 (US East)
 
-* +972 747237001,, 9181261#
+* +972 747237001 (Israel)
+
+Conference ID: 9181261 
 
 [Find a local number](https://mtidialin.mellanox.com/)
 
-Conference ID: 9181261 
+
 
 # Agenda (September 24th, 2018, 1-3 PM ET)
 
