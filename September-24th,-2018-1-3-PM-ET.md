@@ -34,7 +34,7 @@ Adding support for NBI put with signal operation
 * [214](https://github.com/openshmem-org/specification/pull/214) -
 Add shmem_wait_until_some and shmem_test_some (Informal Reading)
 * [200](https://github.com/openshmem-org/specification/pull/200) -
-Adding support for NBI put with signal operation (Informal Reading)
+Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var (Informal Reading)
 
 
 # Attendees (List needs update after the roll call)
