@@ -33,7 +33,7 @@ Adding support for NBI put with signal operation
 * Discuss format of the OpenSHMEM SC’18 BOF (Howard/Steve).
 * [214](https://github.com/openshmem-org/specification/pull/214) -
 Add shmem_wait_until_some and shmem_test_some (Informal Reading)
-* [238](https://github.com/openshmem-org/specification/pull/238) -
+* [200](https://github.com/openshmem-org/specification/pull/200) -
 Adding support for NBI put with signal operation (Informal Reading)
 
 
