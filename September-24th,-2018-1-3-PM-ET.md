@@ -27,7 +27,6 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var (Informal Reading)
 * Curtis, Tony	(Stony Brook University)
 * Grossman, Max	(Rice U)
 * Dinan, Jim	(Intel Corp.)
-* Aderholdt, Ferrol (MTSU) 
 * Min Si	(Argonne National Laboratory)
 * Pritchard, Howard	(LANL)
 * Poole, Steve (OSSS)
@@ -43,6 +42,9 @@ Absent
 * ARL
 * Florida State University
 * HPE
+* UTK
+
+Not eligible 
 
 # Votes
 No ballots at this meeting
