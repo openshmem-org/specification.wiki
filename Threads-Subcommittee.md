@@ -54,3 +54,4 @@ Global Numbers: https://mtidialin.mellanox.com/?id=30724451
 * [[WG Meeting 06-26-2018]]
 * [[WG Meeting 08-07-2018]]
 * [[WG Meeting 09-04-2018]]
+* [[WG Meeting 10-02-2018]]
