@@ -48,7 +48,7 @@ Global Numbers: https://mtidialin.mellanox.com/?id=30724451
 
 ## Meeting Minutes / Artifacts
 
-* [[WG Meeting 03-06-2018]]
+* [[Threads WG Meeting 03-06-2018]]
 * [[WG Meeting 03-20-2018]]
 * [[WG Meeting 05-15-2018]]
 * [[WG Meeting 06-26-2018]]
