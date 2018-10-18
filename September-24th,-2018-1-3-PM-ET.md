@@ -6,7 +6,7 @@
 ### Updates from WG chairs
 ### Votes
 * [218](https://github.com/openshmem-org/specification/pull/218) - 
-  Add support for put with signal operation (Special Ballot)
+  Add support for put with signal operation (Special Ballot) - Voting postponed to next specification meeting.
 
  ### Reading
 * [244](https://github.com/openshmem-org/specification/pull/244) -
