@@ -5,6 +5,7 @@
   * [[July 2018 | July 23rd, 2018 1 3 PM ET]]
   * [[August 2018 (F2F) | August 22nd-23rd, 2018]]
   * [[September 2018 | September 24th, 2018 1 3 PM ET]]
+  * [[November 2018 | November 5th, 2018 1 3 PM ET]]
 * Working Groups
   * [[Threads | Threads Subcommittee]]
   * [[RMA | RMA Subcommittee]]
