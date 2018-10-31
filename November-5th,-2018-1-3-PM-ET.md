@@ -1,3 +1,17 @@
+## Meeting Info
+
+https://mtimeet.mellanox.com/manjunath/61MW9P3S
+
+[Join Skype Meeting](https://mtimeet.mellanox.com/manjunath/61MW9P3S)
+    
+Just want to dial in on your phone?
+* +1 (408) 9160061 (US West),,7143594#  
+* +1 (978) 4395425 (US East),,7143594#  
+
+Global Numbers: https://mtidialin.mellanox.com/?id=7143594
+* Conference ID: 7143594
+* Press #
+
 # Agenda (Nov 5th, 2018, 1-3 PM ET)
 
 ### Welcome - Attendance
