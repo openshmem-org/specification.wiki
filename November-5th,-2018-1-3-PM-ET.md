@@ -24,10 +24,10 @@ Add shmem_wait_until_some and shmem_test_some
 
  ### Discussion
 * Discuss schedule for next year meetings
-
 * [254](https://github.com/openshmem-org/specification/pull/254) -
 OpenSHMEM profiling interface (Informal Reading)
-
+* [218](https://github.com/openshmem-org/specification/pull/218) - 		
+  Add support for put with signal operation (Informal special ballot discussion)
 * [194](https://github.com/openshmem-org/specification/pull/194) -
 Replacement for Fortran interface (Updates)
 
