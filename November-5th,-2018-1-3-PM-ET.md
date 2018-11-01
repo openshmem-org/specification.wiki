@@ -18,16 +18,9 @@ Global Numbers: https://mtidialin.mellanox.com/?id=7143594
 ### Updates from WG chairs
 
  ### Votes
-* [218](https://github.com/openshmem-org/specification/pull/218) - 
-  Add support for put with signal operation (Special Ballot)
-* [244](https://github.com/openshmem-org/specification/pull/244) -
-Adding support for NBI put with signal operation
-
  ### Reading
 * [214](https://github.com/openshmem-org/specification/pull/214) -
 Add shmem_wait_until_some and shmem_test_some
-* [200](https://github.com/openshmem-org/specification/pull/200) -
-Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var 
 
  ### Discussion
 * Discuss schedule for next year meetings
