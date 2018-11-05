@@ -55,3 +55,8 @@ Replacement for Fortran interface (Updates)
 
 # Votes
 No votes
+
+# Notes
+ Action items (Manju)
+ - Specification committee meetings from Jan 2019 to November 2019. 
+ - Frequency : Every two months
