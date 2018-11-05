@@ -54,8 +54,4 @@ Replacement for Fortran interface (Updates)
 
 
 # Votes
-
-| PR  | Yes | No | Abstain | Absent |
-|--- | --- | --- | --- |--- |
-|  0 | 0 | 0 | 0 | 0 |
-| 0 |  0 | 0 | 0 | 0 |
+No votes
