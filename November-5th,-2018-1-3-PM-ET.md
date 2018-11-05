@@ -42,7 +42,7 @@ Replacement for Fortran interface (Updates)
 * Pritchard, Howard	(LANL)
 * Hamidouche, Khaled	(AMD)
 * Goswami, Anshuman	(NVIDIA)
-* Park, Nick	(DOD)
+* Pophale, Swaroop (ORNL)
 * Shamis, Pavel (Arm)
 * Ravichandrasekaran, Naveen N	(Cray Inc)
 * Bhattacharya, Subhadeep (Florida State University)
@@ -50,7 +50,7 @@ Replacement for Fortran interface (Updates)
 * Ross, James (ARL)
 * Aderholdt, Ferrol (MTSU)
 * Poole, Stephen (OSSS)
-* Bouteiller, Aurelien	(The University of Tennessee)
+* Ross, James (ARL)
 
 
 # Votes
