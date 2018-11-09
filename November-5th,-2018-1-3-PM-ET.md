@@ -1,17 +1,3 @@
-## Meeting Info
-
-https://mtimeet.mellanox.com/manjunath/61MW9P3S
-
-[Join Skype Meeting](https://mtimeet.mellanox.com/manjunath/61MW9P3S)
-    
-Just want to dial in on your phone?
-* +1 (408) 9160061 (US West),,7143594#  
-* +1 (978) 4395425 (US East),,7143594#  
-
-Global Numbers: https://mtidialin.mellanox.com/?id=7143594
-* Conference ID: 7143594
-* Press #
-
 # Agenda (Nov 5th, 2018, 1-3 PM ET)
 
 ### Welcome - Attendance
@@ -32,12 +18,10 @@ OpenSHMEM profiling interface (Informal Reading)
 Replacement for Fortran interface (Updates)
 
 
-# Attendees per organization (Needs to be updated after the meeting)
-
+# Attendees per organization
 * Gorentla Venkata, Manjunath (Mellanox)
-* Curtis, Tony	(Stony Brook University)
 * Grossman, Max	(Rice U)
-* Ozog, David	(Intel Corp.)
+* Dinan, Jim	(Intel Corp.)
 * Min Si	(Argonne National Laboratory)
 * Pritchard, Howard	(LANL)
 * Hamidouche, Khaled	(AMD)
@@ -45,13 +29,18 @@ Replacement for Fortran interface (Updates)
 * Pophale, Swaroop (ORNL)
 * Shamis, Pavel (Arm)
 * Ravichandrasekaran, Naveen N	(Cray Inc)
-* Bhattacharya, Subhadeep (Florida State University)
-* Raymond, Michael (HPE)
+* Stoffel, Jim  (HPE)
 * Ross, James (ARL)
 * Aderholdt, Ferrol (MTSU)
 * Poole, Stephen (OSSS)
-* Ross, James (ARL)
+* Park, Nick (DOD)
 
+Absentees (Eligible)
+* Curtis, Tony	(Stony Brook University)
+* Bhattacharya, Subhadeep (Florida State University)
+
+Absentees (Not eligible)
+* University of Tennessee, Knoxville
 
 # Votes
 No votes
