@@ -11,7 +11,5 @@
 	
 
 ### [[September 24th, 2018 1-3 PM ET]] (Telecon)
-	
 
-### Nov 5th, 2018 1-3 PM ET (Telecon)
-	
+### [[November 5th, 2018 1 3 PM ET]] (Telecon)	
