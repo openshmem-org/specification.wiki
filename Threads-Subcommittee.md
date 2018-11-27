@@ -53,3 +53,4 @@ Global Numbers: https://mtidialin.mellanox.com/?id=5083594
 * [[Threads WG Meeting 08-07-2018]]
 * [[Threads WG Meeting 09-04-2018]]
 * [[Threads WG Meeting 10-02-2018]]
+* [[Threads WG Meeting 11-27-2018]]
