@@ -39,6 +39,10 @@ The following topics are under active discussion for the next version of the Ope
 
 ## Meeting Minutes
 
+* [[RMA WG 01-03-2019]]
+
+#### 2018 Meetings
+
 * [[RMA WG 02-15-2018]]
 * [[RMA WG 03-01-2018]]
 * [[RMA WG 03-15-2018]]
@@ -62,4 +66,3 @@ The following topics are under active discussion for the next version of the Ope
 * [[RMA WG 11-08-2018]]
 * [[RMA WG 11-29-2018]]
 * [[RMA WG 12-06-2018]]
-* [[RMA WG 12-20-2018]]
