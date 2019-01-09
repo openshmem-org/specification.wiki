@@ -10,6 +10,8 @@
 * [244](https://github.com/openshmem-org/specification/pull/244) - 		
   Add support for NBI put-with-signal operation (+ Special Ballot)
 
+* Vote to change November 11, 2019 meeting date
+
  ### Reading
 * [200](https://github.com/openshmem-org/specification/pull/200) -
 Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
