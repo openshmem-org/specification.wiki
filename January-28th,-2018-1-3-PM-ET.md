@@ -1,0 +1,47 @@
+# Agenda (January 28th, 1-3 PM ET)
+
+### Welcome - Attendance
+### Updates from WG chairs
+
+ ### Votes
+* [218](https://github.com/openshmem-org/specification/pull/218) - 		
+  Add support for put with signal operation (+ Special Ballot)
+
+* [244](https://github.com/openshmem-org/specification/pull/244) - 		
+  Add support for NBI put-with-signal operation (+ Special Ballot)
+
+ ### Reading
+* [200](https://github.com/openshmem-org/specification/pull/200) -
+Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
+
+ ### Discussion
+
+
+# Attendees per organization (To be updated after the meeting)
+* Gorentla Venkata, Manjunath (Mellanox)
+* Grossman, Max	(Rice U)
+* Dinan, Jim	(Intel Corp.)
+* Min Si	(Argonne National Laboratory)
+* Pritchard, Howard	(LANL)
+* Hamidouche, Khaled	(AMD)
+* Goswami, Anshuman	(NVIDIA)
+* Pophale, Swaroop (ORNL)
+* Shamis, Pavel (Arm)
+* Ravichandrasekaran, Naveen N	(Cray Inc)
+* Stoffel, Jim  (HPE)
+* Ross, James (ARL)
+* Aderholdt, Ferrol (MTSU)
+* Poole, Stephen (OSSS)
+* Park, Nick (DOD)
+
+Absentees (Eligible)
+* Curtis, Tony	(Stony Brook University)
+* Bhattacharya, Subhadeep (Florida State University)
+
+Absentees (Not eligible)
+* University of Tennessee, Knoxville
+
+# Votes
+No votes
+
+# Notes
