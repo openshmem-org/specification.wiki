@@ -1,5 +1,17 @@
 # Agenda (January 28th, 1-3 PM ET)
 
+https://mtimeet.mellanox.com/manjunath/FDGCRKZD
+
+[Join Skype Meeting](https://mtimeet.mellanox.com/manjunath/FDGCRKZD) 
+    
+Just want to dial in on your phone?
+* +1 (408) 9160061 (US West),,540822#  
+* +1 (978) 4395425 (US East),,540822#  
+
+Global Numbers: https://mtidialin.mellanox.com/?id=540822
+* Conference ID:  540822
+* Press #
+
 ### Welcome - Attendance
 ### Updates from WG chairs
 
