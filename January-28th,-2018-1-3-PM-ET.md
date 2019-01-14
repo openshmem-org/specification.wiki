@@ -28,6 +28,9 @@ Global Numbers: https://mtidialin.mellanox.com/?id=540822
 * [200](https://github.com/openshmem-org/specification/pull/200) -
 Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 
+* [254](https://github.com/openshmem-org/specification/pull/254) -
+ OpenSHMEM Profiling Interface
+
  ### Discussion
 
 
