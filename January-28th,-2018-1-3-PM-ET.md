@@ -16,6 +16,9 @@ Global Numbers: https://mtidialin.mellanox.com/?id=540822
 ### Updates from WG chairs
 
  ### Votes
+* [214](https://github.com/openshmem-org/specification/pull/214) - 
+  Add shmem_wait_until_some and shmem_test_some (+ Special Ballot)
+
 * [218](https://github.com/openshmem-org/specification/pull/218) - 		
   Add support for put with signal operation (+ Special Ballot)
 
