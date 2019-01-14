@@ -27,6 +27,9 @@ Global Numbers: https://mtidialin.mellanox.com/?id=540822
 
 * Vote to change November 11, 2019 meeting date
 
+* [214](https://github.com/openshmem-org/specification/pull/214) - 
+  Add shmem_wait_until_some and shmem_test_some (+ Special Ballot)
+
  ### Reading
 * [200](https://github.com/openshmem-org/specification/pull/200) -
 Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
