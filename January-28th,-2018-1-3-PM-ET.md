@@ -37,6 +37,10 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 
  ### Discussion
 
+* [247](https://github.com/openshmem-org/specification/pull/247) - NBI AMOs
+* [255](https://github.com/openshmem-org/specification/pull/255) - RM all existing FTN referenced from the main specification
+* [257](https://github.com/openshmem-org/specification/pull/257)- Adding Fortran bind(C) support for basic OpenSHMEM routines
+
 
 # Attendees per organization (To be updated after the meeting)
 * Gorentla Venkata, Manjunath (Mellanox)
