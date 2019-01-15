@@ -7,7 +7,7 @@
   * [[September 2018 | September 24th, 2018 1 3 PM ET]]
   * [[November 2018 | November 5th, 2018 1 3 PM ET]]
 * [[2019 Committee Meetings | 2019 Committee Meetings]]
-  * [[January 2019 | January 28th, 2018 1 3 PM ET]]
+  * [[January 2019 | January 28th, 2019 1 3 PM ET]]
 * Working Groups
   * [[Threads | Threads Subcommittee]]
   * [[RMA | RMA Subcommittee]]
