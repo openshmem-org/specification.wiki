@@ -42,7 +42,7 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 * [257](https://github.com/openshmem-org/specification/pull/257)- Adding Fortran bind(C) support for basic OpenSHMEM routines
 
 
-# Attendees per organization (To be updated after the meeting)
+# Attendees per organization 
 * Gorentla Venkata, Manjunath (Mellanox)
 * Dinan, Jim	(Intel Corp.)
 * Min Si	(Argonne National Laboratory)
