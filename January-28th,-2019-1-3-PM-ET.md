@@ -58,13 +58,14 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 * Aderholdt, Ferrol (MTSU)
 * Poole, Stephen (OSSS)
 * Park, Nick (DOD)
+* Curtis, Tony	(Stony Brook University)
 
 Absentees (Eligible)
-* Curtis, Tony	(Stony Brook University)
-* Bhattacharya, Subhadeep (Florida State University)
+* 
 
 Absentees (Not eligible)
 * University of Tennessee, Knoxville
+* Florida State University
 
 # Votes
 No votes
