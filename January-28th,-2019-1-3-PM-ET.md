@@ -58,9 +58,10 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 * Poole, Stephen (OSSS)
 * Park, Nick (DOD)
 * Curtis, Tony	(Stony Brook University)
+* Grossman, Max	(Rice U)
 
 Absentees (Eligible)
-* Grossman, Max	(Rice U)
+* Arm
 
 Absentees (Not eligible)
 * University of Tennessee, Knoxville
