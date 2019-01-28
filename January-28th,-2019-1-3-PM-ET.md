@@ -70,6 +70,7 @@ Absentees (Not eligible)
 # Votes
 | PR  | Yes | No | Abstain | Absent |
 |--- | --- | --- | --- |--- |
+| Vote to change November 2019 meeting | 15 | 0 | 0 | 1 |
 | [214](https://github.com/openshmem-org/specification/pull/214) (Special Ballot) | 15 | 0 | 0 | 1 |
 
 # Notes
