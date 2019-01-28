@@ -44,7 +44,6 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 
 # Attendees per organization (To be updated after the meeting)
 * Gorentla Venkata, Manjunath (Mellanox)
-* Grossman, Max	(Rice U)
 * Dinan, Jim	(Intel Corp.)
 * Min Si	(Argonne National Laboratory)
 * Pritchard, Howard	(LANL)
@@ -61,7 +60,7 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 * Curtis, Tony	(Stony Brook University)
 
 Absentees (Eligible)
-* 
+* Grossman, Max	(Rice U)
 
 Absentees (Not eligible)
 * University of Tennessee, Knoxville
