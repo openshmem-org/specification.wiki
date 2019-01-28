@@ -68,6 +68,8 @@ Absentees (Not eligible)
 * Florida State University
 
 # Votes
-No votes
+| PR  | Yes | No | Abstain | Absent |
+|--- | --- | --- | --- |--- |
+| [214](https://github.com/openshmem-org/specification/pull/214) (Special Ballot) | 15 | 0 | 0 | 1 |
 
 # Notes
