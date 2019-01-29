@@ -1,4 +1,8 @@
-- Attendees:
+(Thanks Thomas for the notes)
+## Agenda
+Discussion on the tickets/issues : #257, #243
+
+## Attendees:
   - Min S. (ANL)
   - Naveen R. (Cray)
   - Swaroop P. (ORNL)
@@ -9,7 +13,7 @@
   - Akhil L. (NVidia)
   - Rahman
 
-- Fortran Proposal Update (Naveen)
+## Fortran Proposal Update (Naveen)
   - PR# 257 (fixes #249)
     - https://github.com/openshmem-org/specification/issues/249
     - https://github.com/openshmem-org/specification/pull/257
@@ -27,7 +31,7 @@
   - Will try with oshmem
   - Has NAS benchmarks for testing, but may not part of the pull-request. For testing, Naveen will send link for that implementation after the call.
 
-- Interoperability Update (Min)
+## Interoperability Update (Min)
   - PR# 243
     - https://github.com/openshmem-org/specification/issues/243
   - Status of interoperability
