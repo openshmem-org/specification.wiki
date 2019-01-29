@@ -50,7 +50,6 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 * Hamidouche, Khaled	(AMD)
 * Goswami, Anshuman	(NVIDIA)
 * Pophale, Swaroop (ORNL)
-* Shamis, Pavel (Arm)
 * Ravichandrasekaran, Naveen N	(Cray Inc)
 * Stoffel, Jim  (HPE)
 * Ross, James (ARL)
