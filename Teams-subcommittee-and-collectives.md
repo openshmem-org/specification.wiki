@@ -21,6 +21,9 @@ The following topics are under active discussion for the next version of the Ope
 * Teams integration with collective API
 
 ## Meeting Minutes
+
+Up-to-date [Teams WG meeting notes are kept here](https://github.com/gmegan/specification/wiki/Meeting-Notes).
+
 ### June-14-2018
 Anshuman's meeting minutes [google doc](https://docs.google.com/document/d/1H9jYOCQ-NsxhTX_jk-nVjUyTDrusMG2k_3gJEnA4d34/edit)
 Arm notes:
