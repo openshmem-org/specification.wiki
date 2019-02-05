@@ -31,18 +31,9 @@ Global Numbers: https://mtidialin.mellanox.com/?id=5083594
 * Domains 
 * MPI and OpenSHMEM Interoperability [[#243](https://github.com/openshmem-org/specification/issues/243)] [[slides](https://anl.box.com/s/nrlvayblczmlvhnjsoxulw4czopbadz0)]
 * [Interoperability with Fork()](https://github.com/openshmem-org/specification/issues/223)
+* [Support for Fortran with C bindings](https://github.com/openshmem-org/specification/pull/257)
+* [shmem_malloc with hints](https://github.com/openshmem-org/specification/pull/259)
 
-## Upcoming Meeting Agenda
-* Feb 20th: Potential topics for Threads working group
-* March 6th :Locks and Threads 
-  https://github.com/openshmem-org/specification/issues/174
-* March 6th:Domains
-* March 20th : Discussion on Merged Request Handles proposal 
-  https://github.com/openshmem-org/specification/pull/103
-* April 3rd: Threaded Collectives 
-* May 1st: Threaded Collectives; #205
-* May 15th: Merged Request Handles
-* August 7th: MPI and OpenSHMEM Interoperability [[#191](https://github.com/openshmem-org/specification/issues/191)] [[slides](https://anl.box.com/s/nrlvayblczmlvhnjsoxulw4czopbadz0)][[Meeting Notes](https://github.com/openshmem-org/specification/wiki/Threads-WG-Meeting-08-07-2018)]
 
 ## Meeting Minutes / Artifacts
 
