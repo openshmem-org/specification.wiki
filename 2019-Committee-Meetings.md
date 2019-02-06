@@ -13,4 +13,4 @@
 ### September 23rd, 1-3 PM ET (Telecon)
 	
 
-### November 11th, 1-3 PM ET (Telecon)
+### November 11th, 1-3 PM ET (Telecon) (Conflict with Veteran's Day, meeting to be moved)
