@@ -5,7 +5,7 @@
 ### March 25th, 1-3 PM ET (Telecon)
 	
 ### May 20th, 1-3 PM ET (Telecon)
-### May 20th-22nd (F2F)	
+### [[May 20th-22nd]] (F2F)	
 
 ### July 22nd, 1-3 PM ET (Telecon)
 	
