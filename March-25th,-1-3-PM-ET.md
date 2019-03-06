@@ -16,6 +16,10 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 * Vote to change May 20th, 2019 voting time
 
  ### Reading
+
+* [247](https://github.com/openshmem-org/specification/pull/247) -
+Add support for NBI fetching AMOs
+
  ### Discussion
 
 
