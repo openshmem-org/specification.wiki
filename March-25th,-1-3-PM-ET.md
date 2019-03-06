@@ -13,7 +13,7 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 * [254](https://github.com/openshmem-org/specification/pull/254) -
  OpenSHMEM Profiling Interface (+ Special Ballot)
 
-* Vote to change May 20th, 2019 meeting date
+* Vote to change May 20th, 2019 voting time
 
  ### Reading
  ### Discussion
