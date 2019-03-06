@@ -8,7 +8,7 @@
   * [[November 2018 | November 5th, 2018 1 3 PM ET]]
 * [[2019 Committee Meetings | 2019 Committee Meetings]]
   * [[January 2019 | January 28th, 2019 1 3 PM ET]]
-  * [[March 2019 | March 25th, 2019 1 3 PM ET]]
+  * [[March 2019 | March 25th, 1-3 PM ET]]
   * [[May 20-22, 2019 ]] 
 * Working Groups
   * [[Threads | Threads Subcommittee]]
