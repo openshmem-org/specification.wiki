@@ -15,6 +15,9 @@ Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
 
 * Vote to change May 20th, 2019 voting time
 
+* [214](https://github.com/openshmem-org/specification/pull/214) - 
+  Add shmem_wait_until_some and shmem_test_some (+ Special Ballot)
+
  ### Reading
 
 * [247](https://github.com/openshmem-org/specification/pull/247) -
