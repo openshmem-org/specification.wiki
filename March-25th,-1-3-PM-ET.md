@@ -35,6 +35,7 @@ Add support for NBI fetching AMOs
 
  ### Discussion
 
+* Update on the Teams proposal and next steps
 
 # Attendees per organization  (To be updated after the meeting)
 * Gorentla Venkata, Manjunath (Mellanox)
