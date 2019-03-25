@@ -37,7 +37,7 @@ Add support for NBI fetching AMOs
 
 * Update on the Teams proposal and next steps
 
-# Attendees per organization  (To be updated after the meeting)
+# Attendees per organization 
 * Gorentla Venkata, Manjunath (Mellanox)
 * Dinan, Jim	(Intel Corp.)
 * Min Si	(Argonne National Laboratory)
