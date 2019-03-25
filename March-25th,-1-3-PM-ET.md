@@ -18,7 +18,7 @@ Global Numbers: https://mtidialin.mellanox.com/?id=540822
  ### Votes
 
 * [200](https://github.com/openshmem-org/specification/pull/200) -
-Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var
+Add support for multipliers in SHMEM_SYMMETRIC_SIZE env var (+ Special Ballot)
 
 * [254](https://github.com/openshmem-org/specification/pull/254) -
  OpenSHMEM Profiling Interface (+ Special Ballot)
