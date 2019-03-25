@@ -53,7 +53,7 @@ Add support for NBI fetching AMOs
 * Park, Nick (DOD)
 * Curtis, Tony	(Stony Brook University)
 * Grossman, Max	(Rice U)
-* Arm
+* Shamis, Pavel (Arm)
 
 Absentees (Eligible)
 
