@@ -62,5 +62,11 @@ Absentees (Not eligible)
 * Florida State University
 
 # Votes
-
+| Topic | Yes | No | Abstain | Absent |
+|--- | --- | --- | --- |--- |
+| Vote to change May 2019 meeting | 15 | 1 | 0 | 0 |
+| PR [254](https://github.com/openshmem-org/specification/pull/254) (Special Ballot) | 16| 0 | 0 | 0 |
+| PR [254](https://github.com/openshmem-org/specification/pull/254) | 16 | 0 | 0 | 0 |
+| PR [214](https://github.com/openshmem-org/specification/pull/214) (Special Ballot) | 16 | 0 | 0 | 0 |
+| PR [214](https://github.com/openshmem-org/specification/pull/214) (Special Ballot) | 16 | 0 | 0 | 0 |
 # Notes
