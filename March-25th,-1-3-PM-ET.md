@@ -68,5 +68,5 @@ Absentees (Not eligible)
 | PR [254](https://github.com/openshmem-org/specification/pull/254) (Special Ballot) | 16| 0 | 0 | 0 |
 | PR [254](https://github.com/openshmem-org/specification/pull/254) | 16 | 0 | 0 | 0 |
 | PR [214](https://github.com/openshmem-org/specification/pull/214) (Special Ballot) | 16 | 0 | 0 | 0 |
-| PR [214](https://github.com/openshmem-org/specification/pull/214) (Special Ballot) | 16 | 0 | 0 | 0 |
+| PR [214](https://github.com/openshmem-org/specification/pull/214)  | 16 | 0 | 0 | 0 |
 # Notes
