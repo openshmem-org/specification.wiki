@@ -14,7 +14,7 @@ Welcome to the OpenSHMEM specification committee wiki.  This wiki is used to org
 ## Meetings
  ### 2019
  * [[Committee Meetings|2019-Committee-Meetings]]
-
+ * [[F2F Agenda Discussion]]
  ###  2018
  * [[Committee Meetings|2018-Committee-Meetings]]
 
