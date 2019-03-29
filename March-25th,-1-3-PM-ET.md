@@ -1,17 +1,5 @@
 # Agenda (March 25th, 1-3 PM ET)
 
-https://mtimeet.mellanox.com/manjunath/C44MP0Z9
-
-[Join Skype Meeting](https://mtimeet.mellanox.com/manjunath/C44MP0Z9) 
-    
-Just want to dial in on your phone?
-* +1 (408) 9160061 (US West),,4135716#  
-* +1 (978) 4395425 (US East),,4135716#  
-
-Global Numbers: https://mtidialin.mellanox.com/?id=540822
-* Conference ID:  4135716#
-* Press #
-
 ### Welcome - Attendance
 ### Updates from WG chairs
 
