@@ -10,7 +10,7 @@ Straw Poll:
 
 1. Steve (OSSS) - Option 2
 2. Ferrol (MTSU) - Option 2 
-3. Naveen (MTSU) - Option 2
+3. Naveen (Cray) - Option 2
 4. Jim (Intel) - Option 2
 5. Manjunath (Mellanox) Option 2
 6. Max (Rice) - Option 2
