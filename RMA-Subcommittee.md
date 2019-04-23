@@ -50,7 +50,7 @@ The following topics are under active discussion for the next version of the Ope
 * [[RMA WG 03-14-2019]]
 * [[RMA WG 03-28-2019]]
 * [[RMA WG 04-11-2019]]
-
+* [[RMA WG 04-23-2019]]
 
 #### 2018 Meetings
 
