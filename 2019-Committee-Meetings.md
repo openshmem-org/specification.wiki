@@ -4,8 +4,10 @@
 
 ### [[March 2019 | March 25th, 1-3 PM ET]] (Telecon)
 	
-### May 20th, 1-3 PM ET (Telecon)
+~~May 20th, 1-3 PM ET (Telecon)~~ **(Replaced by F2F)**
 ### [[May 20-22, 2019 ]] (F2F)	
+
+### June 26th, Noon-4:30 PM ET (Telecon)
 
 ### July 22nd, 1-3 PM ET (Telecon)
 	
