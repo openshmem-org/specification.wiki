@@ -1,3 +1,7 @@
+# Connection Info 
+
+https://bluejeans.com/384667157
+
 # Agenda (June 26th, Noon-4:30 PM ET)
 
 ### Welcome - Attendance
@@ -29,4 +33,3 @@
 * Ozog,Dave (Intel Corp.)
 * Wasi (Intel Corp.)
 * Linford, John (Arm)
-
