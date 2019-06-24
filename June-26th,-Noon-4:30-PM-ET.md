@@ -35,10 +35,10 @@ To join via phone :
 * Ravichandrasekaran, Naveen N	(Cray Inc)
 * Stoffel, Jim  (HPE)
 * Ross, James (ARL)
-* Aderholdt, Ferrol (MTSU) (Remote)
+* Aderholdt, Ferrol (MTSU)
 * Poole, Stephen (OSSS)
 * Park, Nick (DOD)
-* Wenbin (Stony Brook University)(Remote)
+* Wenbin (Stony Brook University)
 * Grossman, Max	(Rice U)
 * Shamis, Pavel (Arm)
 
