@@ -30,7 +30,7 @@ To join via phone :
 * Fu, Huansong	(Argonne National Laboratory)
 * Pritchard, Howard	(LANL)
 * Hamidouche, Khaled	(AMD)
-* Goswami, Anshuman	(NVIDIA) (Remote)
+* Goswami, Anshuman	(NVIDIA) 
 * Pophale, Swaroop (ORNL)(Remote)
 * Ravichandrasekaran, Naveen N	(Cray Inc)
 * Stoffel, Jim  (HPE)
