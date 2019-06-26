@@ -24,14 +24,14 @@ To join via phone :
 
 * [255](https://github.com/openshmem-org/specification/pull/255) **Remove all Fortran reference from the specification**
 
-# Attendees per organization (To be updated after the meeting)
+# Attendees per organization 
 * Gorentla Venkata, Manjunath (Mellanox)
 * Dinan, Jim	(Intel Corp.)
 * Fu, Huansong	(Argonne National Laboratory)
 * Pritchard, Howard	(LANL)
 * Hamidouche, Khaled	(AMD)
 * Goswami, Anshuman	(NVIDIA) 
-* Pophale, Swaroop (ORNL)(Remote)
+* Pophale, Swaroop (ORNL)
 * Ravichandrasekaran, Naveen N	(Cray Inc)
 * Stoffel, Jim  (HPE)
 * Ross, James (ARL)
@@ -40,10 +40,10 @@ To join via phone :
 * Park, Nick (DOD)
 * Wenbin (Stony Brook University)
 * Grossman, Max	(Rice U)
-* Shamis, Pavel (Arm)
+
 
 # Attendees
 * Lam, Bryant (DOD)
 * Ozog,Dave (Intel Corp.)
 * Wasi (Intel Corp.)
-* Linford, John (Arm)
+* Williams, Brody (LANL)
