@@ -9,7 +9,7 @@
 
 ### [[June 26th | June 26th, Noon 4:30 PM ET]] (Telecon)
 
-### July 22nd, 1-3 PM ET (Telecon)
+### July 22nd, 1-5 PM ET (Telecon)
 	
 
 ### September 23rd, 1-3 PM ET (Telecon)
