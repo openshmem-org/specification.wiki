@@ -24,8 +24,15 @@
 * Grossman, Max	(Rice U)
 
 
-# Attendees
+### Attendees
 * Lam, Bryant (DOD)
 * Ozog,Dave (Intel Corp.)
 * Wasi (Intel Corp.)
 * Williams, Brody (LANL)
+
+### Absentees (Eligible)
+* Arm
+
+### Absentees (Not eligible)
+* University of Tennessee, Knoxville
+* Florida State University
