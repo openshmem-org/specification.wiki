@@ -5,14 +5,14 @@
 ### Votes
 * [267](https://github.com/openshmem-org/specification/pull/267) - Wait/Test Clarifications (+ Special ballot)
 
-* [275](https://github.com/openshmem-org/specification/pull/275) – Add support for Blocking and Non-blocking put-with-signal (+ Special ballot)
-
 * [255](https://github.com/openshmem-org/specification/pull/255) - Remove all Fortran reference from the specification (+ Special ballot)
 
 ### Reading
 * [274](https://github.com/openshmem-org/specification/issues/274) - Add wait/test all/any/some API with "vector" cmp_values
 
-* Teams proposal 
+* Teams proposal : https://github.com/gmegan/specification/wiki
+
+* [275](https://github.com/openshmem-org/specification/pull/275) – Add support for Blocking and Non-blocking put-with-signal (+ Special ballot)
 
 ### Discussion
 * [233](https://github.com/openshmem-org/specification/issues/233) - Relax ordering for blocking Gets
