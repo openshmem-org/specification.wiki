@@ -1,3 +1,5 @@
+
+
 # Agenda (July 22nd, 1-5 PM ET)
 
 ### Welcome - Attendance
@@ -16,6 +18,24 @@
 
 ### Discussion
 * [233](https://github.com/openshmem-org/specification/issues/233) - Relax ordering for blocking Gets
+
+
+# Telecon Info 
+
+Connection information:
+https://bluejeans.com/132849467
+ 
+To join via Room System:\
+Video Conferencing System: bjn.vc -or-199.48.152.152\
+Meeting ID : 132849467
+ 
+To join via phone :
+1)  Dial:
+      +1.888.240.2560 (US Toll Free)\
+      +1.408.317.9253 (US (Primary, San Jose))\
+      +1.408.740.7256 (US (San Jose)) \
+                (see all numbers - http://bluejeans.com/numbers)
+2)  Enter Conference ID : 132849467
 
 # Attendees per organization (Updated after the meeting)
 * Gorentla Venkata, Manjunath (Mellanox)
