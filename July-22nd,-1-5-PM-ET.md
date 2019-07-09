@@ -10,7 +10,7 @@
 ### Reading
 * [274](https://github.com/openshmem-org/specification/issues/274) - Add wait/test all/any/some API with "vector" cmp_values
 
-* Teams proposal : https://github.com/gmegan/specification/wiki
+* Teams proposal ([pdf](https://github.com/gmegan/specification/files/3370697/main_spec.pdf)) : https://github.com/gmegan/specification/wiki
 
 * [275](https://github.com/openshmem-org/specification/pull/275) – Add support for Blocking and Non-blocking put-with-signal (+ Special ballot)
 
