@@ -14,7 +14,7 @@
 
 * Teams proposal ([pdf](https://github.com/gmegan/specification/files/3370697/main_spec.pdf)) : https://github.com/gmegan/specification/wiki
 
-* [275](https://github.com/openshmem-org/specification/pull/275) – Add support for Blocking and Non-blocking put-with-signal (+ Special ballot)
+* [275](https://github.com/openshmem-org/specification/pull/275) – Add support for Blocking and Non-blocking put-with-signal
 
 ### Discussion
 * [233](https://github.com/openshmem-org/specification/issues/233) - Relax ordering for blocking Gets
