@@ -46,7 +46,6 @@ To join via phone :
 * Goswami, Anshuman	(NVIDIA) 
 * Pophale, Swaroop (ORNL)
 * Ravichandrasekaran, Naveen N	(Cray Inc)
-* Stoffel, Jim  (HPE)
 * Ross, James (ARL)
 * Aderholdt, Ferrol (MTSU)
 * Poole, Stephen (OSSS)
@@ -56,13 +55,12 @@ To join via phone :
 
 
 ### Attendees
-* Lam, Bryant (DOD)
 * Ozog,Dave (Intel Corp.)
 * Wasi (Intel Corp.)
-* Williams, Brody (LANL)
 
 ### Absentees (Eligible)
-* Arm
+* LANL
+* HPE
 
 ### Absentees (Not eligible)
 * University of Tennessee, Knoxville
