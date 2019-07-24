@@ -37,11 +37,14 @@
 * Park, Nick (DOD)
 * Wenbin (Stony Brook University)
 * Grossman, Max	(Rice U)
+* Shamis, Pavel (Arm)
 
 
 ### Attendees
 * Ozog,Dave (Intel Corp.)
 * Wasi (Intel Corp.)
+* Megan (Arm)
+* Akhil (NVIDIA)
 
 ### Absentees (Eligible)
 * LANL
