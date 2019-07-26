@@ -13,6 +13,6 @@
 	
 
 ### September 23rd, 1-3 PM ET (Telecon)
-### [[September 24-26, 2019 ]] (F2F)
+### [[September 24-26, 2019 | Sep 24-26, 2019]] (F2F)
 
 ### November 13th, 1-3 PM ET (Telecon) 
