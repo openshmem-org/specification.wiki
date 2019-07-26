@@ -24,9 +24,7 @@
 
 # Attendees per organization 
 * Gorentla Venkata, Manjunath (Mellanox)
-* Dinan, Jim	(Intel Corp.)
 * Fu, Huansong	(Argonne National Laboratory)
-* Pritchard, Howard	(LANL)
 * Hamidouche, Khaled	(AMD)
 * Goswami, Anshuman	(NVIDIA) 
 * Pophale, Swaroop (ORNL)
@@ -35,14 +33,13 @@
 * Aderholdt, Ferrol (MTSU)
 * Poole, Stephen (OSSS)
 * Park, Nick (DOD)
-* Wenbin (Stony Brook University)
+* Tony (Stony Brook University)
 * Grossman, Max	(Rice U)
 * Shamis, Pavel (Arm)
-
+* Wasi (Intel Corp.)
 
 ### Attendees
 * Ozog,Dave (Intel Corp.)
-* Wasi (Intel Corp.)
 * Megan (Arm)
 * Akhil (NVIDIA)
 * Naughton, Thomas (ORNL)
@@ -62,3 +59,6 @@
 | PR [267](https://github.com/openshmem-org/specification/pull/267) (Special Ballot) | 1 | 11 | 1 | 3 |
 | PR [255](https://github.com/openshmem-org/specification/pull/255) | 13 | 13 | 0 | 3 |
 | PR [255](https://github.com/openshmem-org/specification/pull/255) | 13 | 13 | 0 | 3 |
+
+### Notes
+* MTSU attended the meeting after the voting
