@@ -45,6 +45,7 @@
 * Wasi (Intel Corp.)
 * Megan (Arm)
 * Akhil (NVIDIA)
+* Naughton, Thomas (ORNL)
 
 ### Absentees (Eligible)
 * LANL
