@@ -12,6 +12,7 @@
   * [[May 20-22, 2019 ]] 
   * [[June 2019 | June 26th, Noon-4:30 PM ET]] 
   * [[July 2019 | July 22nd, 1-5 PM ET]] 
+  * [[Sep 24-26, 2019 ]] 
 * Working Groups
   * [[Threads | Threads Subcommittee]]
   * [[RMA | RMA Subcommittee]]
