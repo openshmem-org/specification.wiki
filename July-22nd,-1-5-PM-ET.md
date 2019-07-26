@@ -22,7 +22,7 @@
 
 # Telecon Info 
 
-# Attendees per organization (Updated after the meeting)
+# Attendees per organization 
 * Gorentla Venkata, Manjunath (Mellanox)
 * Dinan, Jim	(Intel Corp.)
 * Fu, Huansong	(Argonne National Laboratory)
