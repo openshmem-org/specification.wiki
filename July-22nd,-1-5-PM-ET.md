@@ -54,3 +54,11 @@
 ### Absentees (Not eligible)
 * University of Tennessee, Knoxville
 * Florida State University
+
+
+# Votes
+| Topic | Yes | No | Abstain | Absent |
+|--- | --- | --- | --- |--- |
+| PR [267](https://github.com/openshmem-org/specification/pull/267) (Special Ballot) | 1 | 11 | 1 | 3 |
+| PR [255](https://github.com/openshmem-org/specification/pull/255) | 13 | 13 | 0 | 3 |
+| PR [255](https://github.com/openshmem-org/specification/pull/255) | 13 | 13 | 0 | 3 |
