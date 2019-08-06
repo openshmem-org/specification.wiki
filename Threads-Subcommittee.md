@@ -37,10 +37,12 @@ Global Numbers: https://mtidialin.mellanox.com/?id=5083594
 
 ## Meeting Minutes / Artifacts
 ### 2019 Meetings
-* [[Threads WG Meeting 1-08-2019]]
-* [[Threads WG Meeting 1-29-2019]]
-* [[Threads WG Meeting 3-19-2019]]
+
 * [[Threads WG Meeting 8-06-2019]]
+* [[Threads WG Meeting 3-19-2019]]
+* [[Threads WG Meeting 1-29-2019]]
+* [[Threads WG Meeting 1-08-2019]]
+
 ### 2018 Meetings
 * [[Threads WG Meeting 03-06-2018]]
 * [[Threads WG Meeting 03-20-2018]]
