@@ -9,6 +9,20 @@
 
 
 # Telecon Info 
+https://bluejeans.com/825611085
+ 
+To join via Room System:\
+Video Conferencing System: bjn.vc -or-199.48.152.152\
+Meeting ID : 825611085
+ 
+To join via phone :
+1)  Dial:
+* +1.408.740.7256 (United States);
+* +1.888.240.2560 (US Toll Free); or
+* +1.408.317.9253 (Alternate number)
+* (see all numbers - http://bluejeans.com/numbers)
+2)  Enter Conference ID : 825611085
+
 
 # Attendees per organization (To be updated after the meeting)
 * Gorentla Venkata, Manjunath (Mellanox)
