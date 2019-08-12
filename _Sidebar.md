@@ -11,7 +11,8 @@
   * [[March 2019 | March 25th, 1-3 PM ET]]
   * [[May 20-22, 2019 ]] 
   * [[June 2019 | June 26th, Noon-4:30 PM ET]] 
-  * [[July 2019 | July 22nd, 1-5 PM ET]] 
+  * [[July 2019 | July 22nd, 1-5 PM ET]]
+  * [[August 2019 | August 22nd, 1-5 PM ET]]  
   * [[Sep 24-26, 2019 ]] 
 * Working Groups
   * [[Threads | Threads Subcommittee]]
