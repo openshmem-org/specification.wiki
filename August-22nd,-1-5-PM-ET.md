@@ -46,4 +46,8 @@ To join via phone :
 * Akhil (NVIDIA)
 * Naughton, Thomas (ORNL)
 
-
+### Notes
+Three highlights from the meeting. 
+1. We had a successful reading of Team proposal. 
+2. We will cancel Sep 23rd telecon meeting (this will be confirmed after the poll).
+3. The F2F meeting will have a call-in facility, and voting via call-in will be allowed. 
