@@ -7,44 +7,34 @@
 
 * Teams proposal ([pdf](https://github.com/gmegan/specification/files/3370697/main_spec.pdf)) : https://github.com/gmegan/specification/wiki
 
-
-# Telecon Info 
-https://bluejeans.com/825611085
- 
-To join via Room System:\
-Video Conferencing System: bjn.vc -or-199.48.152.152\
-Meeting ID : 825611085
- 
-To join via phone :
-1)  Dial:
-* +1.408.740.7256 (United States);
-* +1.888.240.2560 (US Toll Free); or
-* +1.408.317.9253 (Alternate number)
-* (see all numbers - http://bluejeans.com/numbers)
-2)  Enter Conference ID : 825611085
-
-
 # Attendees per organization (To be updated after the meeting)
 * Gorentla Venkata, Manjunath (Mellanox)
-* Fu, Huansong	(Argonne National Laboratory)
-* Hamidouche, Khaled	(AMD)
-* Goswami, Anshuman	(NVIDIA) 
+* Si, Min	(Argonne National Laboratory)
 * Pophale, Swaroop (ORNL)
 * Ravichandrasekaran, Naveen N	(Cray Inc)
 * Ross, James (ARL)
-* Aderholdt, Ferrol (MTSU)
-* Poole, Stephen (OSSS)
-* Park, Nick (DOD)
-* Tony (Stony Brook University)
+* Lam, Bryant (DOD)
+* Abdullah (Stony Brook University)
 * Grossman, Max	(Rice U)
-* Shamis, Pavel (Arm)
 * Wasi (Intel Corp.)
+* Akhil (NVIDIA)
+* Megan (Arm)
+* Howard (LANL)
 
 ### Attendees
 * Ozog,Dave (Intel Corp.)
-* Megan (Arm)
-* Akhil (NVIDIA)
-* Naughton, Thomas (ORNL)
+* Shamis, Pavel (Arm)
+
+### Absentees
+* Hamidouche, Khaled	(AMD)
+* OSSS
+* Aderholdt, Ferrol (MTSU)
+* HPE
+
+### Absentees (Not Eligible)
+* FSU
+* UTK
+
 
 ### Notes
 Three highlights from the meeting. 
