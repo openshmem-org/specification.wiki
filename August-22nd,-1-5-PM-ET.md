@@ -26,9 +26,9 @@
 * Shamis, Pavel (Arm)
 
 ### Absentees
-* Hamidouche, Khaled	(AMD)
+* AMD
 * OSSS
-* Aderholdt, Ferrol (MTSU)
+* MTSU
 * HPE
 
 ### Absentees (Not Eligible)
