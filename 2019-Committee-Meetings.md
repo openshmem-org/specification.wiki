@@ -12,7 +12,7 @@
 ### [[July 22nd | July 22nd, 1-5 PM ET]] (Telecon)
 	
 ### [[August 22nd | August 22nd, 1-5 PM ET]] (Telecon)
-### September 23rd, 1-3 PM ET (Telecon)
+~~September 23rd, 1-3 PM ET (Telecon)~~
 ### [[September 24-26, 2019 | Sep 24-26, 2019]] (F2F)
 
 ### November 13th, 1-3 PM ET (Telecon) 
