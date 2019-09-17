@@ -2,8 +2,8 @@ Participants: Manju, Dave, Min, Naveen, Bryant(?)
 
 ### Agenda
 Continue reading for MPI and OpenSHMEM Interoperability proposal
-- Proposal PR: [https://github.com/minsii/openshmem-specification/pull/2](https://github.com/minsii/openshmem-specification/pull/2)
-- Slides (for thread safety discussion): [https://anl.box.com/s/zudmi0yrc6pcuv97ip2jfjr198tz3jtb](https://anl.box.com/s/zudmi0yrc6pcuv97ip2jfjr198tz3jtb)
+- Proposal PR: https://github.com/minsii/openshmem-specification/pull/2
+- Slides (for thread safety discussion): https://anl.box.com/s/g5vwntai5jt8y6xz7qp43hityhwxqum6
 ### Note
 - Section 1.6:
     + add context to connect the paragraph (where we say we do not support progress for MPI) and the note to implementors (where we say we should support in implementations).
