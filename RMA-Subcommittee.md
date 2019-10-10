@@ -60,6 +60,8 @@ The following topics are under active discussion for the next version of the Ope
 * [[RMA WG 08-01-2019]]
 * [[RMA WG 08-08-2019]]
 * [[RMA WG 09-19-2019]]
+* [[RMA WG 10-10-2019]]
+
 #### 2018 Meetings
 
 * [[RMA WG 02-15-2018]]
