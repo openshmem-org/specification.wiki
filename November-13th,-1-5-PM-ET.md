@@ -21,13 +21,13 @@
 * [195](https://github.com/openshmem-org/specification/pull/195) Memory Spaces – Team-based Symmetric Heap
 
 
-# Attendees per organization 
+# Attendees per organization (To be updated after the meeting)
 * Gorentla Venkata, Manjunath (Mellanox)
 * Dinan, Jim	(Intel Corp.)
 * Min Si	(Argonne National Laboratory)
 * Pritchard, Howard	(LANL)
 * Hamidouche, Khaled	(AMD)
-* Goswami, Anshuman	(NVIDIA)
+* Langer, Akhil	(NVIDIA)
 * Pophale, Swaroop (ORNL)
 * Ravichandrasekaran, Naveen N	(Cray Inc)
 * Stoffel, Jim  (HPE)
@@ -36,7 +36,7 @@
 * Poole, Stephen (OSSS)
 * Park, Nick (DOD)
 * Curtis, Tony	(Stony Brook University)
-* Grossman, Max	(Rice U)
+* Grossman, Max	(Georgia Tech)
 * Shamis, Pavel (Arm)
 
 Absentees (Eligible)
