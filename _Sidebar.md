@@ -14,6 +14,7 @@
   * [[July 2019 | July 22nd, 1-5 PM ET]]
   * [[August 2019 | August 22nd, 1-5 PM ET]]  
   * [[Sep 24-26, 2019 ]]
+  * [[November 2019 | Nov 13th, 1-5 PM ET]]
 * [[2020 Committee Meetings | 2020 Committee Meetings]] 
 * Working Groups
   * [[Threads | Threads Subcommittee]]
