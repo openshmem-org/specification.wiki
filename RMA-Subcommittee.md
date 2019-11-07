@@ -10,7 +10,7 @@ Subcommittee chair: Jim Dinan, email: james-dot-dinan at intel-dot-com
 
 ## Meeting Information
 
-Bi-Weekly on Thursdays, 1-2PM ET starting on Feb. 15, 2018.
+Bi-Weekly on Thursdays, 1-2PM ET starting on Nov. 7, 2019.
 
 Connection information:
 https://bluejeans.com/502263038
