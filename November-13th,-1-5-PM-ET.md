@@ -1,20 +1,3 @@
-# Bluejeans Info 
-
-Connection information:
-https://bluejeans.com/528375351
- 
-To join via Room System:\
-Video Conferencing System: bjn.vc -or-199.48.152.152\
-Meeting ID : 528375351
- 
-To join via phone :
-1)  Dial:
-     * +1.408.740.7256 (United States);
-     * +1.888.240.2560 (US Toll Free); or
-     * +1.408.317.9253 (Alternate number)\
-       (see all numbers - http://bluejeans.com/numbers)
-2)  Enter Conference ID : 528375351
-
 # Agenda (November 13th, 1-5 PM ET)
 
 ### Welcome - Attendance
