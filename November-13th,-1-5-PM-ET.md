@@ -64,3 +64,9 @@ Attendees
 * Raymond, Michael (HPE)
 * Wasi (Intel)
 * Ozog, David (Intel)
+
+# Votes
+| Topic | Yes | No | Abstain | Absent |
+|--- | --- | --- | --- |--- |
+| PR [259](https://github.com/openshmem-org/specification/pull/275) (Special Ballot) | 11| 0 | 0 | 0 |
+| PR [259](https://github.com/openshmem-org/specification/pull/275) | 11 | 0 | 0 | 0 |
