@@ -45,17 +45,17 @@ To join via phone :
 * Poole, Wendy	(LANL)
 * Hamidouche, Khaled	(AMD)
 * Ravichandrasekaran, Naveen N	(Cray Inc)
-* Ross, James (ARL)
 * Aderholdt, Ferrol (MTSU)
 * Poole, Stephen (OSSS)
 * Park, Nick (DOD)
 * Grossman, Max	(Georgia Tech)
-* Grodowitz, Mgegan (Arm)
+* Grodowitz, Megan (Arm)
 
 Absentees (Eligible)
 * Langer, Akhil	(NVIDIA)
 * Curtis, Tony	(Stony Brook University)
 * ORNL
+* Ross, James (ARL)
 
 
 Attendees
