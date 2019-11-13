@@ -38,7 +38,7 @@ To join via phone :
 * [195](https://github.com/openshmem-org/specification/pull/195) Memory Spaces – Team-based Symmetric Heap
 
 
-# Attendees per organization (To be updated after the meeting)
+# Attendees per organization 
 * Gorentla Venkata, Manjunath (Mellanox)
 * Dinan, Jim	(Intel Corp.)
 * Min Si	(Argonne National Laboratory)
