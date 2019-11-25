@@ -17,8 +17,9 @@ https://mtimeet.mellanox.com/manjunath/WM6Y0D39
 [Join Skype Meeting](https://mtimeet.mellanox.com/manjunath/WM6Y0D39) 
     
 Just want to dial in on your phone?
-* +1 (408) 9160061 (US West),,5083594#  
-* +1 (978) 4395425 (US East),,5083594#  
+* +1 (888) 3314421 (US Toll Free)‬,,5083594#
+* +1 (408) 9160061 (US West),,5083594#
+* +1 (978) 4395425 (US East),,5083594#
 
 Global Numbers: https://mtidialin.mellanox.com/?id=5083594
 * Conference ID:  5083594
