@@ -5,9 +5,12 @@
 
  ### Votes
 
-
+* [291](https://github.com/openshmem-org/specification/pull/291) - Clarify reduction src/dest overlap text  (+ Special ballot)
+* [276](https://github.com/openshmem-org/specification/pull/276) - Update Symmetric Pointer Text (+ Special ballot)
 
  ### Reading
+* [315](https://github.com/openshmem-org/specification/pull/315) - Per PE Fence interface 
+* [316](https://github.com/openshmem-org/specification/pull/316) -  Per PE Quiet interface
  ### Discussion
 
 
