@@ -12,6 +12,7 @@
  ### Reading
 * [315](https://github.com/openshmem-org/specification/pull/315) - Per PE Fence interface 
 * [316](https://github.com/openshmem-org/specification/pull/316) -  Per PE Quiet interface
+* [322](https://github.com/openshmem-org/specification/pull/322) -  Realloc semantics for shmem_malloc_with_hints routine
  ### Discussion
 
 
