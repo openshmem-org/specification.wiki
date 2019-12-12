@@ -20,3 +20,4 @@
 
 # General Conclusion
 - Looks like decoupling spaces and memory kinds concepts are useful
+
