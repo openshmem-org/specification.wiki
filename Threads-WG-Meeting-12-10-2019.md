@@ -21,3 +21,5 @@
 # General Conclusion
 - Looks like decoupling spaces and memory kinds concepts are useful
 
+# Slides
+[Slides used for the discussion are available as part of this comment](https://github.com/openshmem-org/specification/issues/195#issuecomment-565132497)
