@@ -8,6 +8,9 @@
 * [291](https://github.com/openshmem-org/specification/pull/291) - Clarify reduction src/dest overlap text  (+ Special ballot)
 * [276](https://github.com/openshmem-org/specification/pull/276) - Update Symmetric Pointer Text (+ Special ballot)
 * [304](https://github.com/openshmem-org/specification/pull/304) - Annex - interoperability with other programming models (+ Special ballot)
+* [305](https://github.com/openshmem-org/specification/pull/305) - Revisions to Team creation and error handling (+ Special ballot)
+* [306](https://github.com/openshmem-org/specification/pull/306) - Atomicity domains
+* [309](https://github.com/openshmem-org/specification/pull/309) - Updates to team-based broadcast and active set broadcast text
 
  ### Reading
 * [315](https://github.com/openshmem-org/specification/pull/315) - Per PE Fence interface 
