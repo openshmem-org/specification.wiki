@@ -38,22 +38,40 @@
 * Ravichandrasekaran, Naveen N	(HPE)
 * Poole, Stephen (OSSS)
 * Park, Nick (DOD)
-* Grossman, Max	(Georgia Tech)
-* Shamis, Pavel (Arm)
 * Ozog, David (Intel)
 * Ross, James (ARL)
 * Curtis, Tony	(Stony Brook University)
+* Aderholdt, Ferrol (MTSU)
+* Dinan, Jim	(NVIDIA)
+
 
 Absentees (Eligible)
 * ORNL
-* Aderholdt, Ferrol (MTSU)
+* Grossman, Max	(Georgia Tech)
+* Shamis, Pavel (Arm)
 
 Not Eligible
 * Cray
 * Rice
 
 Attendees
-* Dinan, Jim	(NVIDIA)
 * Lam, Bryant (DOD)
-* Wasi (Intel)
 * Howard (LANL)
+* Michael (HPE)
+
+
+# Votes
+| Topic | Yes | No | Abstain | Absent |
+|--- | --- | --- | --- |--- |
+| PR [291](https://github.com/openshmem-org/specification/pull/291) (Special Ballot) | 12| 0 | 0 | 0 |
+| PR [291](https://github.com/openshmem-org/specification/pull/291) | 12 | 0 | 0 | 0 |
+| PR [276](https://github.com/openshmem-org/specification/pull/276) (Special Ballot) | 12| 0 | 0 | 0 |
+| PR [276](https://github.com/openshmem-org/specification/pull/276) | 12 | 0 | 0 | 0 |
+| PR [304](https://github.com/openshmem-org/specification/pull/304) (Special Ballot) | 12| 0 | 0 | 0 |
+| PR [304](https://github.com/openshmem-org/specification/pull/304) | 12 | 0 | 0 | 0 |
+| PR [305](https://github.com/openshmem-org/specification/pull/305) (Special Ballot) | 11| 0 | 0 | 1 |
+| PR [305](https://github.com/openshmem-org/specification/pull/305) | 11 | 0 | 0 | 1 |
+| PR [306](https://github.com/openshmem-org/specification/pull/306) | 11| 0 | 0 | 1 |
+| PR [309](https://github.com/openshmem-org/specification/pull/309) | 11 | 0 | 0 | 1 |
+
+AMD left the meeting after the first hour. So, their votes on 305, 306, and 309 are recorded as absent.
