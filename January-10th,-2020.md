@@ -30,7 +30,7 @@
  ### Discussion
 * [315](https://github.com/openshmem-org/specification/pull/315) - Per PE Fence interface 
 
-# Attendees per organization (To be updated after the meeting)
+# Attendees per organization 
 * Gorentla Venkata, Manjunath (Mellanox)
 * Min Si	(Argonne National Laboratory)
 * Poole, Wendy	(LANL)
