@@ -23,37 +23,37 @@
 * [309](https://github.com/openshmem-org/specification/pull/309) - Updates to team-based broadcast and active set broadcast text
 
  ### Reading
-* [315](https://github.com/openshmem-org/specification/pull/315) - Per PE Fence interface 
 * [316](https://github.com/openshmem-org/specification/pull/316) -  Per PE Quiet interface
 * [322](https://github.com/openshmem-org/specification/pull/322) -  Realloc semantics for shmem_malloc_with_hints routine
 * [325](https://github.com/openshmem-org/specification/pull/325) -  Clarify SHMEM_TEAM_SHARED membership via shmem_ptr 
 
  ### Discussion
-
+* [315](https://github.com/openshmem-org/specification/pull/315) - Per PE Fence interface 
 
 # Attendees per organization (To be updated after the meeting)
 * Gorentla Venkata, Manjunath (Mellanox)
-* Dinan, Jim	(Intel Corp.)
 * Min Si	(Argonne National Laboratory)
 * Poole, Wendy	(LANL)
 * Hamidouche, Khaled	(AMD)
-* Ravichandrasekaran, Naveen N	(Cray Inc)
-* Aderholdt, Ferrol (MTSU)
+* Ravichandrasekaran, Naveen N	(HPE)
 * Poole, Stephen (OSSS)
 * Park, Nick (DOD)
 * Grossman, Max	(Georgia Tech)
-* Grodowitz, Megan (Arm)
+* Shamis, Pavel (Arm)
+* Ozog, David (Intel)
+* Ross, James (ARL)
+* Curtis, Tony	(Stony Brook University)
 
 Absentees (Eligible)
-* Langer, Akhil	(NVIDIA)
-* Curtis, Tony	(Stony Brook University)
 * ORNL
-* Ross, James (ARL)
+* Aderholdt, Ferrol (MTSU)
 
+Not Eligible
+* Cray
+* Rice
 
 Attendees
+* Dinan, Jim	(NVIDIA)
 * Lam, Bryant (DOD)
-* Shamis, Pavel (Arm)
-* Raymond, Michael (HPE)
 * Wasi (Intel)
-* Ozog, David (Intel)
+* Howard (LANL)
