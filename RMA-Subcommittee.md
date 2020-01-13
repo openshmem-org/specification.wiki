@@ -6,11 +6,11 @@ Remote memory access (RMA) routines and atomic memory operations (AMO).
 
 Mailing list: TBD
 
-Subcommittee chair: Jim Dinan, email: james-dot-dinan at intel-dot-com
+Subcommittee chair: Jim Dinan, email: jdinan at nvidia-dot-com
 
 ## Meeting Information
 
-Bi-Weekly on Thursdays, 1-2PM ET starting on Nov. 7, 2019.
+Bi-Weekly on Thursdays, 1-2PM ET starting on January.
 
 Connection information:
 https://bluejeans.com/502263038
