@@ -10,7 +10,7 @@ Subcommittee chair: Jim Dinan, email: jdinan at nvidia-dot-com
 
 ## Meeting Information
 
-Bi-Weekly on Thursdays, 1-2PM ET starting on January.
+Bi-Weekly on Thursdays, 1-2PM ET starting on January 23, 2020.
 
 Connection information:
 https://bluejeans.com/502263038
