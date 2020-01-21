@@ -37,6 +37,8 @@ Global Numbers: https://mtidialin.mellanox.com/?id=5083594
 
 
 ## Meeting Minutes / Artifacts
+### 2020 Meetings
+* [[Threads WG Meeting 21-01-2020]]
 ### 2019 Meetings
 * [[Threads WG Meeting 12-10-2019]]
 * [[Threads WG Meeting 9-17-2019]]
