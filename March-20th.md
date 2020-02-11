@@ -1,5 +1,6 @@
 * Meeting time: March 20th, 1-5 PM ET
 * Meeting location: Telecon
+* Meeting type: Release Candidate Meeting (RCM)
 
 ### Calling information
 #### Join via app or web : https://bluejeans.com/167954890 
