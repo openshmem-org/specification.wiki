@@ -10,7 +10,7 @@ Subcommittee chair: Manjunath Gorentla Venkata
 
 ## Bi-Weekly Meeting Information
 
-Tuesday 2:00-3:00 PM ET
+Tuesday 3:00-4:00 PM ET
 
 https://mtimeet.mellanox.com/manjunath/WM6Y0D39
 
