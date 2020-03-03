@@ -1,5 +1,5 @@
 ### Participants : 
-Manju, Naveen, Nick, Jim, Wasi, Dave
+Naveen, Nick, Jim, Wasi, Dave, Manju
 
 ### Agenda
 1. Integration of spaces with Teams/Contexts:  https://github.com/openshmem-org/specification/issues/361
