@@ -17,9 +17,23 @@
 
 # Agenda
 
-### Welcome - Attendance
-### Updates from WG chairs
-### Status updates from Section Committee chairs
+#### Welcome - Attendance
+#### Updates from WG chairs
+#### Update from Doc Editor
+#### Reading Section Changes 
+  * Front Matter (Michael)
+  * Library Setup, Threads and Memory (Manju)
+  * Teams and Contexts (Jim)
+  * RMA, AMO, and Signals (Pasha)
+  * Synchronization, Ordering, and Locking (Naveen)
+  * Back Matter (Bryant)
+  * Whole Document Edits (Nick)
+
+  * Collectives (Nick) ?
+  * Profiling (John L) ?
+
+#### Votes 
+* Current draft and issue list
 
 # Attendance
 
