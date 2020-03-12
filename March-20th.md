@@ -28,9 +28,10 @@
   * Synchronization, Ordering, and Locking (Naveen)
   * Back Matter (Bryant)
   * Whole Document Edits (Nick)
-
+#### Expected RC2 Issues
   * Collectives (Nick) ?
-  * Profiling (John L) ?
+  * Profiling (John L/Wasi) ?
+  * [Team Examples](https://github.com/jdinan/specification/pull/11)
 
 #### Votes 
 * Current draft and issue list
