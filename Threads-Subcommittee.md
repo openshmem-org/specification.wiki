@@ -12,18 +12,23 @@ Subcommittee chair: Manjunath Gorentla Venkata
 
 Tuesday 3:00-4:00 PM ET
 
-https://mtimeet.mellanox.com/manjunath/WM6Y0D39
+Connection information:
+https://bluejeans.com/502263038
+ 
+To join via Room System:\
+Video Conferencing System: bjn.vc -or-199.48.152.152\
+Meeting ID : 502263038
+ 
+To join via phone :
+1)  Dial:
+                +1.408.740.7256 (United States);
+                +1.888.240.2560 (US Toll Free); or
+                +1.408.317.9253 (Alternate number)\
+                (see all numbers - http://bluejeans.com/numbers)
+2)  Enter Conference ID : 502263038
 
-[Join Skype Meeting](https://mtimeet.mellanox.com/manjunath/WM6Y0D39) 
-    
-Just want to dial in on your phone?
-* +1 (888) 3314421 (US Toll Free)‬,,5083594#
-* +1 (408) 9160061 (US West),,5083594#
-* +1 (978) 4395425 (US East),,5083594#
 
-Global Numbers: https://mtidialin.mellanox.com/?id=5083594
-* Conference ID:  5083594
-* Press #
+
 
 ## Active Topics 
 * Merged Request Handles
