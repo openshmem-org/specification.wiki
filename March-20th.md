@@ -25,6 +25,7 @@
   * Library Setup, Threads and Memory (Manju)
   * Teams and Contexts (Jim)
   * RMA, AMO, and Signals (Pasha)
+  * Collectives (Nick)
   * Synchronization, Ordering, and Locking (Naveen)
   * Back Matter (Bryant)
   * Whole Document Edits (Nick)
