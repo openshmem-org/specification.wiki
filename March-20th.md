@@ -32,7 +32,8 @@
   * Collectives (Nick) ?
   * Profiling (John L/Wasi) ?
   * [Team Examples](https://github.com/jdinan/specification/pull/11)
-
+#### Miscellaneous
+  * [Update to Examples' Formatting](https://github.com/openshmem-org/specification/pull/398)
 #### Votes 
 * Current draft and issue list
 
