@@ -30,7 +30,7 @@
   * Back Matter (Bryant)
   * Whole Document Edits (Nick)
 #### Expected RC2 Issues
-  * Collectives (Nick) ?
+  * Collectives: [RC2 diff (so far)](https://github.com/openshmem-org/specification/pull/364/files/d9377a390d17382edff9658c0d13fc45920da066..c6b1204cb1f283a226562c8f27c56bedc4ca4aa4) (Nick)
   * Profiling (John L/Wasi) ?
   * [Team Examples](https://github.com/jdinan/specification/pull/11)
 #### Miscellaneous
