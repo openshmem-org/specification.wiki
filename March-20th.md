@@ -6,14 +6,25 @@
 
 ### Calling information
 
-#### Join via app or web : https://bluejeans.com/442620923 
-#### Join via phone 
-1. Dial: 
-    * +1.408.740.7256 (United States)
-    * +1.888.240.2560 (US Toll Free)
-    * or +1.408.317.9253 (Alternate number)
-    * (see all numbers - http://bluejeans.com/numbers)
-2. Enter Conference ID : 442620923 
+Meeting number (access code): 921 676 924
+Meeting password: eT5RgAMsb22
+ 
+Friday, March 20, 2020
+11:00 am  |  (UTC-07:00) Pacific Time (US & Canada)  |  12 hrs
+ 
+[Join meeting](https://nvmeet.webex.com/nvmeet/j.php?MTID=m60a1da1b8c7a08786a430476de7f0ddd)
+ 
+Join by phone
+Tap to call in from a mobile device (attendees only)
++1-415-655-0003 US Toll
+Global call-in numbers  |  Toll-free calling restrictions
+ 
+Join from a video system or application
+Dial 921676924@nvmeet.webex.com
+You can also dial 173.243.2.68 and enter your meeting number.
+ 
+Join using Microsoft Lync or Microsoft Skype for Business
+Dial 921676924.nvmeet@lync.webex.com
 
 # Agenda
 
