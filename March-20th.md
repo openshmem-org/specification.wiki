@@ -38,7 +38,8 @@
 #### Votes 
 * Current draft and issue list
 
-# Attendees per organization 
+# Attendees per organization (Updated after the meeting)
+* Poole, Steve (OSSS)
 * Gorentla Venkata, Manjunath (Mellanox)
 * Poole, Wendy	(LANL)
 * Hamidouche, Khaled	(AMD)
