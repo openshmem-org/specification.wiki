@@ -25,7 +25,7 @@
   * Library Setup, Threads and Memory (Manju)
   * Teams and Contexts (Jim)
   * RMA, AMO, and Signals (Pasha)
-  * Collectives (Nick)
+  * Collectives: [RC1 diff](https://github.com/openshmem-org/specification/pull/364/files/d9377a390d17382edff9658c0d13fc45920da066) (Nick)
   * Synchronization, Ordering, and Locking (Naveen)
   * Back Matter (Bryant)
   * Whole Document Edits (Nick)
