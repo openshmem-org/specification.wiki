@@ -38,9 +38,24 @@
 #### Votes 
 * Current draft and issue list
 
-# Attendance
+# Attendees per organization 
+* Gorentla Venkata, Manjunath (Mellanox)
+* Poole, Wendy	(LANL)
+* Hamidouche, Khaled	(AMD)
+* Ravichandrasekaran, Naveen N	(HPE)
+* Park, Nick (DOD)
+* Ozog, David (Intel)
+* Dinan, Jim	(NVIDIA)
+* Shamis, Pavel (Arm)
+* Grossman, Max (Georgia Tech)
+* Raymond, Michael (HPE)
+* Si, Min (ANL)
+* Curtis, Tony	(Stony Brook University)
+* Ross, James (ARL)
+* Aderholdt, Ferrol (MTSU)
 
 ## Absentees (Eligible)
+
 ## Not Eligible
 ## Attendees
 
