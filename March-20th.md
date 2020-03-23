@@ -60,15 +60,23 @@ Dial 921676924.nvmeet@lync.webex.com
 * Dinan, Jim	(NVIDIA)
 * Shamis, Pavel (Arm)
 * Grossman, Max (Georgia Tech)
-* Raymond, Michael (HPE)
 * Si, Min (ANL)
-* Curtis, Tony	(Stony Brook University)
 * Ross, James (ARL)
-* Aderholdt, Ferrol (MTSU)
+
 
 ## Absentees (Eligible)
+* Aderholdt, Ferrol (MTSU)
+* Curtis, Tony	(Stony Brook University)
 
 ## Not Eligible
 ## Attendees
+* Raymond, Michael (HPE)
+* Lam, Bryant (DOD)
+* Wasi (Intel)
+* Desai, Rugal (?)
+
 
 # Votes
+| Topic | Yes | No | Abstain | Absent |
+|--- | --- | --- | --- |--- |
+| Move to FRM | 3| 9 | 0 | 0 |
