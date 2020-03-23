@@ -49,7 +49,7 @@ Dial 921676924.nvmeet@lync.webex.com
 #### Votes 
 * Current draft and issue list
 
-# Attendees per organization (Updated after the meeting)
+# Attendees per organization 
 * Poole, Steve (OSSS)
 * Gorentla Venkata, Manjunath (Mellanox)
 * Poole, Wendy	(LANL)
