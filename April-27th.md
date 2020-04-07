@@ -6,25 +6,12 @@
 
 ### Calling information
 
-Meeting number (access code): 921 676 924
-Meeting password: eT5RgAMsb22
- 
-Monday, April 27th, 2020
-11:00 am  |  (UTC-07:00) Pacific Time (US & Canada)  |  12 hrs
- 
-[Join meeting](https://nvmeet.webex.com/nvmeet/j.php?MTID=m60a1da1b8c7a08786a430476de7f0ddd)
- 
-Join by phone
-Tap to call in from a mobile device (attendees only)
-+1-415-655-0003 US Toll
-Global call-in numbers  |  Toll-free calling restrictions
- 
-Join from a video system or application
-Dial 921676924@nvmeet.webex.com
-You can also dial 173.243.2.68 and enter your meeting number.
- 
-Join using Microsoft Lync or Microsoft Skype for Business
-Dial 921676924.nvmeet@lync.webex.com
+* [Join meeting](https://nvmeet.webex.com/nvmeet/j.php?MTID=mfd5ddc0b17d16d10155d222faa9d31ca)
+* Meeting number (access code): 926 317 706
+* Meeting password: pSPphvPS633
+* Join by phone: +1-415-655-0003 US Toll
+* [Global call-in numbers](https://nvmeet.webex.com/nvmeet/globalcallin.php?MTID=m727b5f28fe1100910b99c63c5b99b25c)  |  [Toll-free calling restrictions](https://www.webex.com/pdf/tollfree_restrictions.pdf)
+* Need help? Go to http://help.webex.com
 
 # Agenda
 
