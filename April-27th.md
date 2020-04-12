@@ -28,6 +28,8 @@
   * Back Matter (Bryant)
   * Whole Document Edits (Nick)
 #### Votes 
+* Include Copyright Notice (Special Ballot)
+* [License](https://github.com/openshmem-org/specification/issues/313)
 * Current draft and issue list
 
 # Attendees per organization (To be updated after the meeting)
