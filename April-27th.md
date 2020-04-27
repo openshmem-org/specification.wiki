@@ -32,6 +32,9 @@
 * [License](https://github.com/openshmem-org/specification/issues/313)
 * Current draft and issue list
 
+#### Upcoming Meetings
+* Schedule meetings for rest of the year
+
 # Attendees per organization (To be updated after the meeting)
 * Poole, Steve (OSSS)
 * Gorentla Venkata, Manjunath (Mellanox)
