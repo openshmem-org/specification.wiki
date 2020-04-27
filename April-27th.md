@@ -43,7 +43,7 @@
 * Current draft and issue list
 
 #### Upcoming Meetings
-* Schedule meetings for rest of the year
+* OpenSHMEM 1.6 - Schedule meetings for rest of the year
 
 # Attendees per organization (To be updated after the meeting)
 * Poole, Steve (OSSS)
