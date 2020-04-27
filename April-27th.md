@@ -48,7 +48,7 @@
 #### Discussion
 * [Unofficial review of document edits](https://github.com/jdinan/specification/pull/20)
 
-# Attendees per organization (To be updated after the meeting)
+# Attendees per organization
 * Poole, Steve (OSSS)
 * Gorentla Venkata, Manjunath (Mellanox)
 * Poole, Wendy	(LANL)
@@ -72,10 +72,10 @@
 * Raymond, Michael (HPE)
 * Lam, Bryant (DOD)
 * Wasi (Intel)
-* Desai, Rugal (?)
+* Desai, Rugal (Intel)
 
 
 # Votes
 | Topic | Yes | No | Abstain | Absent |
 |--- | --- | --- | --- |--- |
-| Move to FRM | -| - | - | - |
+| Move to FRM | 13| 0 | 0 | 0 |
