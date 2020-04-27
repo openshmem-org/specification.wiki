@@ -45,6 +45,9 @@
 #### Upcoming Meetings
 * OpenSHMEM 1.6 - Schedule meetings for rest of the year
 
+#### Discussion
+* [Unofficial review of document edit](https://github.com/jdinan/specification/pull/20)
+
 # Attendees per organization (To be updated after the meeting)
 * Poole, Steve (OSSS)
 * Gorentla Venkata, Manjunath (Mellanox)
