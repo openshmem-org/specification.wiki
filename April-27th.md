@@ -45,11 +45,11 @@
 * Grossman, Max (Georgia Tech)
 * Si, Min (ANL)
 * Ross, James (ARL)
+* Curtis, Tony	(Stony Brook University)
 
 
 ## Absentees (Eligible)
 * Aderholdt, Ferrol (MTSU)
-* Curtis, Tony	(Stony Brook University)
 
 ## Not Eligible
 ## Attendees
