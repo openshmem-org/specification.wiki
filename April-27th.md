@@ -46,7 +46,7 @@
 * OpenSHMEM 1.6 - Schedule meetings for rest of the year
 
 #### Discussion
-* [Unofficial review of document edit](https://github.com/jdinan/specification/pull/20)
+* [Unofficial review of document edits](https://github.com/jdinan/specification/pull/20)
 
 # Attendees per organization (To be updated after the meeting)
 * Poole, Steve (OSSS)
