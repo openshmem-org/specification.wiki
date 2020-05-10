@@ -3,3 +3,6 @@
 ### [[March 20th, 2020 | March 20th]] (Telecon)
 ### [[April 27th, 2020 | April 27th]] (Telecon)	
 ### [[June 8th, 2020 | June 8th]] (Telecon)
+### [[August 7th, 2020 | August 7th]] (Telecon)
+### [[October 9th, 2020 | October 9th]] (Telecon)
+### [[December 2nd, 2020 | December 2nd, 2020]] (Telecon)
