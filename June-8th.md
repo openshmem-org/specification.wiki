@@ -13,10 +13,15 @@
 #### OpenSHMEM 1.5 Changes
 
 #### Votes 
-* Ratify OpenSHMEM 1.5
+
+- [PR #435](https://github.com/openshmem-org/specification/pull/435) - Remove confusing "for example" from AMO description 
+- [PR #434](https://github.com/openshmem-org/specification/pull/434) - Behavior is undefined if destroying a predef team 
+- [PR #433](https://github.com/openshmem-org/specification/pull/433) - Update pmodel overview with team and pws info 
+- [PR #428](https://github.com/openshmem-org/specification/pull/428) - Add permission to copy statement 
+- [PR #331](https://github.com/openshmem-org/specification/pull/331) - Clarify 2D split behavior when xrange > parent size 
+- Ratify OpenSHMEM 1.5
 
 #### OpenSHMEM 1.6 Topics (Discussion)
-* OpenSHMEM 1.6 - Schedule meetings for rest of the year
 # Attendees per organization (To be updated after the meeting)
 * Poole, Steve (OSSS)
 * Gorentla Venkata, Manjunath (Mellanox)
