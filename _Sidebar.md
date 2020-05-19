@@ -20,7 +20,7 @@
   * [[Feb 2020 | Feb 4-6th, 2020]]
   * [[March 2020 | March 20th]]
   * [[April 2020 | April 27th]]
-  * June 2020
+  * [[June 2020 | June 8th]]
   * August 2020
   * October 2020
   * December 2020
