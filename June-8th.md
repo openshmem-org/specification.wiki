@@ -20,6 +20,7 @@
 - [PR #428](https://github.com/openshmem-org/specification/pull/428) - Add permission to copy statement 
 - [PR #331](https://github.com/openshmem-org/specification/pull/331) - Clarify 2D split behavior when xrange > parent size 
 - [PR #426](https://github.com/openshmem-org/specification/pull/426) - Clarify undefined-behavior entry for concurrent use of teams
+- Doc Edit changes 
 - Ratify OpenSHMEM 1.5
 
 #### OpenSHMEM 1.6 Topics (Discussion)
