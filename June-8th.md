@@ -54,7 +54,7 @@
 * Raymond, Michael (HPE)
 * Lam, Bryant (DOD)
 * Wasi (Intel)
-* Desai, Rugal (Intel)
+* Desai, Rujal (Intel)
 
 
 # Votes
