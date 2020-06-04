@@ -73,7 +73,7 @@ Dial 921676924.nvmeet@lync.webex.com
 * Raymond, Michael (HPE)
 * Lam, Bryant (DOD)
 * Wasi (Intel)
-* Desai, Rugal (?)
+* Desai, Rujal (Intel)
 
 
 # Votes
