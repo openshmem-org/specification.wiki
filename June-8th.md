@@ -30,6 +30,16 @@
 - Ratify OpenSHMEM 1.5
 
 #### OpenSHMEM 1.6 Topics (Discussion)
+
+* Memory model (Akhil)
+* Various misc items (Jim)
+* Memory models (Naveen)
+* Per-PE fence and Quiet (Manju)
+  - https://github.com/openshmem-org/specification/pull/316
+  - https://github.com/openshmem-org/specification/pull/315
+* Bundled RMA operations (Manju)
+
+
 # Attendees per organization (To be updated after the meeting)
 * Poole, Steve (OSSS)
 * Gorentla Venkata, Manjunath (Mellanox)
