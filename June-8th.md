@@ -33,7 +33,7 @@
 
 * Memory model (Akhil)
 * Various misc items (Jim)
-* Memory models (Naveen)
+* Memory spaces (Naveen)
 * Per-PE fence and Quiet (Manju)
   - https://github.com/openshmem-org/specification/pull/316
   - https://github.com/openshmem-org/specification/pull/315
