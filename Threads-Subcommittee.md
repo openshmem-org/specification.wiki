@@ -10,22 +10,12 @@ Subcommittee chair: Manjunath Gorentla Venkata
 
 ## Bi-Weekly Meeting Information
 
-Tuesday 3:00-4:00 PM ET
+[Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTFiOWJiZjItYjkwYy00NmFhLTllNDQtODJjMjQ2NzJlMzg4%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
 
-Connection information:
-https://bluejeans.com/502263038
- 
-To join via Room System:\
-Video Conferencing System: bjn.vc -or-199.48.152.152\
-Meeting ID : 502263038
- 
-To join via phone :
-1)  Dial:
-                +1.408.740.7256 (United States);
-                +1.888.240.2560 (US Toll Free); or
-                +1.408.317.9253 (Alternate number)\
-                (see all numbers - http://bluejeans.com/numbers)
-2)  Enter Conference ID : 502263038
+* +1 425-659-5232   United States, Seattle (Toll) 
+* (844) 612-0969   United States (Toll-free) 
+* Conference ID: 850 800 983# 
+
 
 
 
