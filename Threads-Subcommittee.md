@@ -1,6 +1,6 @@
 ## Topic Areas
 
-Threads Subcommittee
+OpenSHMEM Working Group1/Threads Subcommittee
 
 ## Organization and Contact Information
 
@@ -8,7 +8,7 @@ Mailing list: multithreading-subcommittee@openshmem.org
 
 Subcommittee chair: Manjunath Gorentla Venkata
 
-## Bi-Weekly Meeting Information
+## Bi-Weekly Meeting Information (Thursday 9-10 AM ET)
 
 [Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTFiOWJiZjItYjkwYy00NmFhLTllNDQtODJjMjQ2NzJlMzg4%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
 
