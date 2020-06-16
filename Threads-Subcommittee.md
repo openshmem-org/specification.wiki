@@ -21,15 +21,9 @@ Subcommittee chair: Manjunath Gorentla Venkata
 
 
 ## Active Topics 
-* Merged Request Handles
-* Threaded collectives 
-* Locks and Threads 
-* Domains 
-* MPI and OpenSHMEM Interoperability [[#243](https://github.com/openshmem-org/specification/issues/243)] [[slides](https://anl.box.com/s/nrlvayblczmlvhnjsoxulw4czopbadz0)]
-* [Interoperability with Fork()](https://github.com/openshmem-org/specification/issues/223)
-* [Support for Fortran with C bindings](https://github.com/openshmem-org/specification/pull/257)
-* [shmem_malloc with hints](https://github.com/openshmem-org/specification/pull/259)
-
+* Memory spaces
+* Per-PE Fence/Quiet 
+* MPI and OpenSHMEM Interoperability
 
 ## Meeting Minutes / Artifacts
 ### 2020 Meetings
