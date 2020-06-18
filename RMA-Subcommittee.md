@@ -35,7 +35,7 @@ The following topics are under active discussion for the next version of the Ope
 
 * [[RMA WG 06-18-2020]]
 
-## OpenSHMEM 1.5 Meeting Minutes
+### 2019 Meeting Minutes
 
 * [[RMA WG 01-03-2019]]
 * [[RMA WG 01-17-2019]]
@@ -57,7 +57,7 @@ The following topics are under active discussion for the next version of the Ope
 * [[RMA WG 09-19-2019]]
 * [[RMA WG 10-10-2019]]
 
-#### 2018 Meetings
+### 2018 Meetings
 
 * [[RMA WG 02-15-2018]]
 * [[RMA WG 03-01-2018]]
