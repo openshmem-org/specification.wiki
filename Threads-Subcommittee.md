@@ -19,14 +19,12 @@ Bi-Weekly on Thursday, 12-1PM ET starting on June 25th, 2020.
 * (844) 612-0969   United States (Toll-free) 
 * Conference ID: 850 800 983# 
 
-
-
-
-
 ## Active Topics 
 * Memory spaces
 * Per-PE Fence/Quiet 
 * MPI and OpenSHMEM Interoperability
+* Nonblocking Collectives
+* Alltoallv
 
 ## Meeting Minutes / Artifacts
 ### 2020 Meetings
