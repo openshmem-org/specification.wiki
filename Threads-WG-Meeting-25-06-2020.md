@@ -11,13 +11,14 @@
 [[ Spaces: High-level idea and API]]
 
 ### Alltoallv
-- Need to think about how to support for other “v” collectives
+* Need to brainstorm, if there is a need to support other “v” collectives
+* Next steps: Solidify use cases 
 
 ### Non-blocking Collectives
-- Dave and Manju to work together on the ticket
-- Non-blocking all reduce is used by DL workloads
-- Non-blocking alltoall might be useful for the users
-Next steps: Solidify the use cases
+* Dave and Manju to work together on the ticket
+* Non-blocking all reduce is used by DL workloads
+* Non-blocking alltoall might be useful for the users
+* Next steps: Solidify use cases 
 
 ### MPI Interoperability 
 * shmem_pe_accesible and shmem_addr_accessible  (Min)
