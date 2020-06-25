@@ -52,8 +52,14 @@
 * Lam, Bryant (DOD)
 * Wasi (Intel)
 * Desai, Rujal (Intel)
+* Oscar Hernandez (ORNL)
+* Howard Pritchard (LANL)
+* Akhil Langer (NVIDIA)
 
 ** Had meeting conflict with most of the votes and was absent for all votes except the ratification vote. 
+
+## Present but not eligible to vote
+ORNL
 
 # Votes
 | Topic | Yes | No | Abstain | Absent |
