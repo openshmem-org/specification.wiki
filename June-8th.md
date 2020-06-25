@@ -5,11 +5,6 @@
 * Meeting type: Final Ratification Meeting (FRM)
 
 ### Calling information
-[Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzI2OGZhZDItNzAxOC00NDEyLThjMzMtMjBhNjA0ZjQ0NWU0%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
-* +1 425-659-5232   United States, Seattle (Toll) 
-* (844) 612-0969   United States (Toll-free) 
-* Conference ID: 895 408 550# 
-
 
 # Agenda
 
@@ -40,9 +35,9 @@
 * Bundled RMA operations (Manju)
 
 
-# Attendees per organization (To be updated after the meeting)
+# Attendees 
 * Poole, Steve (OSSS)
-* Gorentla Venkata, Manjunath (Mellanox)
+* Gorentla Venkata, Manjunath (NVIDIA)
 * Poole, Wendy	(LANL)
 * Hamidouche, Khaled	(AMD)
 * Ravichandrasekaran, Naveen N	(HPE)
@@ -53,21 +48,20 @@
 * Grossman, Max (Georgia Tech)
 * Si, Min (ANL)
 * Ross, James (ARL)
-* Curtis, Tony	(Stony Brook University)
-
-
-## Absentees (Eligible)
-* Aderholdt, Ferrol (MTSU)
-
-## Not Eligible
-## Attendees
-* Raymond, Michael (HPE)
+* Curtis, Tony	(Stony Brook University)<sup>**</sup>
 * Lam, Bryant (DOD)
 * Wasi (Intel)
 * Desai, Rujal (Intel)
 
+** Had meeting conflict with most of the votes and was absent for all votes except the ratification vote. 
 
 # Votes
 | Topic | Yes | No | Abstain | Absent |
 |--- | --- | --- | --- |--- |
-| Ratify OpenSHMEM 1.5 | -| - | - | - |
+| PR 426 | 12| 0 | 0 | 1 |
+| PR 428 | 12| 0 | 0 | 1 |
+| PR 331 | 12| 0 | 0 | 1 |
+| PR 433 | 12| 0 | 0 | 1 |
+| PR 434 | 12| 0 | 0 | 1 |
+| PR 435 | 12| 0 | 0 | 1 |
+| Ratify OpenSHMEM 1.5 | 13| 0 | 0 | 0 |
