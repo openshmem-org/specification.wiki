@@ -28,6 +28,7 @@ Bi-Weekly on Thursday, 12-1PM ET starting on June 25th, 2020.
 
 ## Meeting Minutes / Artifacts
 ### 2020 Meetings
+* [[Threads WG Meeting 09-07-2020]]
 * [[Threads WG Meeting 25-06-2020]]
 * [[Threads WG Meeting 21-01-2020]]
 * [[Threads WG Meeting 03-03-2020]]
