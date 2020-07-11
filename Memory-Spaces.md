@@ -60,6 +60,7 @@ typedef struct {
    int                    num_contexts;
    // space-specific configurations
    shmem_space_t        **spaces;
+   shmem_team_t          *teams;
    shmem_space_config_t **space_configs;
    int                    num_spaces;
 } shmem_team_config_t;
@@ -68,6 +69,21 @@ typedef struct {
 2. Space can be created on only a single Team
 3. All Teams split from a parent team, inherits the spaces created on the parent Team. Spaces from the parent team can be used only for RMA, AMO, and Collectives. They cannot be used for memory allocation operations.
 4. We need to inherit a new Team-split API called ```shmem_team_duplicate``` to provide similar access guarantees on the spaces to the child Team as the parent Team
+5. The Teams input in the configuration denotes the team to which the space belongs. For strided-split, there is no need for this configuration option, while for a 2D-split there can be only one parent to the space. Hence, users need to set, whether the space belongs to the x-axis/y-axis team
+
+Cons:
+1. We are introducing a new parent-child team hierarchy. To use the parent-teams space for RMA/AMO in the child-team, the parent-team has to be kept active through-out the lifetime of the child-team.
+2. We need to introduce a new ```shmem_team_duplicate``` to share a space between two child-teams from the same-parent.
+Previously, we allowed the following sequence of creation:
+```
+parent_team->child_1 
+parent_team->child_2
+// where child_1 and child_2 have the same set of PEs and can be used for multithreaded collectives.
+```
+Now, we need the following sequence:
+```
+parent_team->child_1->child_2
+```
 
 ##### Space-based Context Creation
 ```c
