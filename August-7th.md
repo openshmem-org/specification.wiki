@@ -40,6 +40,3 @@
 * Oscar Hernandez (ORNL)
 * Howard Pritchard (LANL)
 * Akhil Langer (NVIDIA)
-
-## Present but not eligible to vote
-ORNL
