@@ -1,6 +1,6 @@
 ### Related Issue: 
-Memory Spaces and support for different kinds of memory [#195](https://github.com/openshmem-org/specification/issues/195)
-[Initial High-level Ideas and APIs](https://github.com/openshmem-org/specification/wiki/Spaces%3A-High-level-idea-and-API)
+1. Memory Spaces and support for different kinds of memory [#195](https://github.com/openshmem-org/specification/issues/195)
+2. [Initial High-level Ideas and APIs](https://github.com/openshmem-org/specification/wiki/Spaces%3A-High-level-idea-and-API)
 
 ### What is Memory Space?
 Spaces are Team-based symmetric heaps. As off OpenSHMEM-1.5, we have a single symmetric heap implicitly created by the OpenSHMEM implementation based on the size input from the users through the ```SHMEM_SYMMETRIC_SIZE``` environment variable.
