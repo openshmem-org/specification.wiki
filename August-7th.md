@@ -16,7 +16,7 @@
 
 #### Discussion
 
-* [Memory Spaces proposal](https://github.com/openshmem-org/specification/wiki/Spaces%3A-High-level-idea-and-API)
+* [Memory Spaces proposal](https://github.com/openshmem-org/specification/wiki/Memory-Spaces)
 * Performance counters proposal
 * User-level threading 
 
