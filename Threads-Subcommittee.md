@@ -13,11 +13,10 @@ Subcommittee chair: Manjunath Gorentla Venkata
 Bi-Weekly on Thursday, 12-1PM ET starting on June 25th, 2020.
 
 
-[Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTFiOWJiZjItYjkwYy00NmFhLTllNDQtODJjMjQ2NzJlMzg4%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
+[Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NmMwNTEwYzctZDA4Ni00YTI3LThjNTktZTEwMWJmN2FiMDFk%40thread.v2/0?context=%7b%22Tid%22%3a%2243083d15-7273-40c1-b7db-39efd9ccc17a%22%2c%22Oid%22%3a%222bdb8cd3-8339-409a-810f-b468be64e0f2%22%7d)
 
-* +1 425-659-5232   United States, Seattle (Toll) 
-* (844) 612-0969   United States (Toll-free) 
-* Conference ID: 850 800 983# 
+* +1 949-570-1120   United States, Irvine (Toll)
+* Conference ID: 213 324 68#
 
 ## Active Topics 
 * [[Memory spaces]]
