@@ -22,7 +22,7 @@ Bi-Weekly on Thursday, 12-1PM ET starting on June 25th, 2020.
 * [[Memory spaces]]
 * Per-PE Fence/Quiet 
 * MPI and OpenSHMEM Interoperability
-* Nonblocking Collectives
+* [Nonblocking Collectives](https://github.com/manjugv/osh_public_docs/blob/master/gorentla_nb_collectives_osh.pdf)
 * Alltoallv
 
 ## Meeting Minutes / Artifacts
