@@ -25,23 +25,17 @@
 * Performance counters proposal
 * User-level threading 
 
-# Attendees (To be updated after the meeting) 
+# Attendees 
 * Poole, Steve (OSSS)
-* Gorentla Venkata, Manjunath (NVIDIA)
 * Poole, Wendy	(LANL)
-* Hamidouche, Khaled	(AMD)
 * Ravichandrasekaran, Naveen N	(HPE)
 * Park, Nick (DOD)
 * Ozog, David (Intel)
 * Dinan, Jim	(NVIDIA)
-* Shamis, Pavel (Arm)
 * Grossman, Max (Georgia Tech)
 * Si, Min (ANL)
 * Ross, James (ARL)
-* Curtis, Tony	(Stony Brook University)<sup>**</sup>
+* Curtis, Tony	(Stony Brook University)
 * Lam, Bryant (DOD)
 * Wasi (Intel)
 * Desai, Rujal (Intel)
-* Oscar Hernandez (ORNL)
-* Howard Pritchard (LANL)
-* Akhil Langer (NVIDIA)
