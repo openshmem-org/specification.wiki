@@ -1,9 +1,11 @@
 ### Related Issue: 
 1. Memory Spaces and support for different kinds of memory [#195](https://github.com/openshmem-org/specification/issues/195)
 2. [Initial High-level Ideas and APIs](https://github.com/openshmem-org/specification/wiki/Spaces%3A-High-level-idea-and-API)
+3. [Basic example](https://docs.google.com/document/d/1HkqfBTxmhDkzTaCFa-RgGz3sd-AN5R649n9yHXsSBhA/edit?usp=sharing)
+4. [Proposal Presentation:1 Relationship between Spaces, Contexts, and Teams](https://drive.google.com/file/d/1Xu-usBbX0Dxpr3Ge_NKsZ6AitMFbZc4_/view?usp=sharing)
 
 ### What is Memory Space?
-Spaces are Team-based symmetric heaps. As off OpenSHMEM-1.5, we have a single symmetric heap implicitly created by the OpenSHMEM implementation based on the size input from the users through the ```SHMEM_SYMMETRIC_SIZE``` environment variable.
+Spaces are Team-based symmetric heaps. In OpenSHMEM-1.5, we have a single symmetric heap implicitly created by the OpenSHMEM implementation based on the size as input from the users through the ```SHMEM_SYMMETRIC_SIZE``` environment variable.
 
 ### What does Memory Space address?
 1. Emerging system architectures support different kinds of memory, hence we need to allow users to provide more information to OpenSHMEM implementation while creating a symmetric heap. Information might include memory traits like symmetric heap size, type of memory, NUMA details, hugepage usage, and information specific to special type of memory like FAM, HBM.
@@ -28,14 +30,15 @@ The proposal is divided into three sub-categories.
 * Category:3 - Extend FAM usage as a flat-memory
 
 #### Category:1
+Refer [Presentation](https://drive.google.com/file/d/1Xu-usBbX0Dxpr3Ge_NKsZ6AitMFbZc4_/view?usp=sharing) for more details.
 The core Memory Space syntax and semantics includes deciding the following:
 1. Team-Context-Space relationship
-2. Relationship of the spaces associated with the parent team on through which a child team is split
+2. Relationship of the spaces associated with the parent team through which a child team is split
 3. Memory management operations like ```malloc, calloc, align```, and ```free```
 
-To support the above user-cases, we need to support the following team - space relationships:
-1. Multiple spaces per team (space for each memory kind)
-2. Multiple teams per space (multithreaded collectives)
+To support the above use-cases, we need to support the following team - space relationships:
+1. Multiple spaces per team (example: space for each memory kind)
+2. Multiple teams per space (example: multithreaded collectives)
 
 Parent-Child Team relationship with respect to the spaces associated with the parent team
 1. Child teams should be able to access the parent team's space
@@ -58,32 +61,33 @@ typedef struct {
 ##### Memory Space Creation Operation
 ```c
 typedef struct {
+   // existing team configuration parameters
    int                    num_contexts;
-   // space-specific configurations
-   shmem_space_t        **spaces;
-   shmem_team_t          *teams;
-   shmem_space_config_t **space_configs;
+   // new space-specific configurations
+   shmem_space_t        * spaces;
+   shmem_space_config_t * space_configs;
+   shmem_team_t         * team_select;
    int                    num_spaces;
 } shmem_team_config_t;
 ```
-1. Spaces are created and destroyed with the Teams
-2. Space can be created on only a single Team
-3. All Teams split from a parent team, inherits the spaces created on the parent Team. Spaces from the parent team can be used only for RMA, AMO, and Collectives. They cannot be used for memory allocation operations.
-4. We need to inherit a new Team-split API called ```shmem_team_duplicate``` to provide similar access guarantees on the spaces to the child Team as the parent Team
-5. The Teams input in the configuration denotes the team to which the space belongs. For strided-split, there is no need for this configuration option, while for a 2D-split there can be only one parent to the space. Hence, users need to set, whether the space belongs to the x-axis/y-axis team
+1. Spaces are created and destroyed with the Teams during the ```shmem_team_split_strided``` and ```shmem_team_split_2d``` operations
+2. A Space can be created on only a single Team
+3. All Teams split from a parent team, inherits the spaces accessible on the parent Team. Spaces from the parent team can be used only for RMA, AMO, and Collectives. They cannot be used for memory allocation operations.
+4. The ```team_select``` input in the configuration denotes the team to which the space belongs. For strided-split, there is no need for this configuration option, while for a 2D-split there can be only one parent to the space. Hence, users need to set, whether the space belongs to the x-axis/y-axis team
+5. EXTRA (separate proposal): We need to inherit a new Team-split API called ```shmem_team_duplicate``` to provide similar access guarantees on the spaces to the child Team as the parent Team
 
 Cons:
 1. We are introducing a new parent-child team hierarchy. To use the parent-teams space for RMA/AMO in the child-team, the parent-team has to be kept active through-out the lifetime of the child-team.
 2. We need to introduce a new ```shmem_team_duplicate``` to share a space between two child-teams from the same-parent.
 Previously, we allowed the following sequence of creation:
 ```
-parent_team->child_1 
-parent_team->child_2
+parent_team(team_split)->child_1 
+parent_team(team_split)->child_2
 // where child_1 and child_2 have the same set of PEs and can be used for multithreaded collectives.
 ```
 Now, we need the following sequence:
 ```
-parent_team->child_1->child_2
+parent_team(team_split)->child_1->(team_duplicate)child_2
 ```
 
 ##### Space-based Context Creation
