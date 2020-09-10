@@ -1,4 +1,4 @@
-### Related Issue: 
+### Related Links: 
 1. Memory Spaces and support for different kinds of memory [#195](https://github.com/openshmem-org/specification/issues/195)
 2. ~**OLD PROPOSAL**: [Initial High-level Ideas and APIs](https://github.com/openshmem-org/specification/wiki/Spaces%3A-High-level-idea-and-API)~
 3. [Basic example](https://docs.google.com/document/d/1HkqfBTxmhDkzTaCFa-RgGz3sd-AN5R649n9yHXsSBhA/edit?usp=sharing)
