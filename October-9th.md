@@ -12,4 +12,12 @@
 #### Updates from WG chairs
 
 #### Votes 
+
+### Reading
+[[452]](https://github.com/openshmem-org/specification/pull/452) Clarifying Team Collectives
+
+### Discussion
+* User level threads for OpenSHMEM
+* Memory spaces [link](https://github.com/openshmem-org/specification/wiki/Memory-Spaces)
+
 # Attendees 
