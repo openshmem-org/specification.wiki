@@ -11,6 +11,8 @@
 * +1 949-570-1120   United States, Irvine (Toll)
 * Conference ID: 752 200 044#
 
+* [More local numbers](https://dialin.teams.microsoft.com/c58d41ec-314f-4761-9381-98dfc4066d1b?id=752200044)
+
 # Agenda
 
 #### Welcome - Attendance
