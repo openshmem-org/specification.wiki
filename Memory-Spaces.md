@@ -5,6 +5,7 @@
 4. [Proposal Presentation:1 Relationship between Spaces, Contexts, and Teams](https://drive.google.com/file/d/1Xu-usBbX0Dxpr3Ge_NKsZ6AitMFbZc4_/view?usp=sharing)
 5. User examples:
    - [Simple distributed sort](https://gist.github.com/nspark/78f5fc2783ddacb3dead74ee0af62435)
+6. [WG Meeting Notes](https://docs.google.com/spreadsheets/d/1tKyPFnNRByTQXNmg6sbX_-NRCQcHpSCqLtZlzhkz4oE/edit?usp=sharing)
 
 ### What is Memory Space?
 Spaces are Team-based symmetric heaps. In OpenSHMEM-1.5, we have a single symmetric heap implicitly created by the OpenSHMEM implementation based on the size as input from the users through the ```SHMEM_SYMMETRIC_SIZE``` environment variable.
