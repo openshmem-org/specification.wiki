@@ -25,6 +25,6 @@
 
 ### Discussion
 * User level threads for OpenSHMEM
-* Memory spaces [link](https://github.com/openshmem-org/specification/wiki/Memory-Spaces)
+* Memory spaces [[wiki page]](https://github.com/openshmem-org/specification/wiki/Memory-Spaces) [[slides]](https://docs.google.com/presentation/d/1VIguDGkv1XGCX0W1LHYAIcrYKSCgnVHkgOqmVqYckeo/edit?usp=sharing)
 
 # Attendees 
