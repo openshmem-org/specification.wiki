@@ -2,10 +2,11 @@
 1. Memory Spaces and support for different kinds of memory [#195](https://github.com/openshmem-org/specification/issues/195)
 2. ~**OLD PROPOSAL**: [Initial High-level Ideas and APIs](https://github.com/openshmem-org/specification/wiki/Spaces%3A-High-level-idea-and-API)~
 3. [Basic example](https://docs.google.com/document/d/1HkqfBTxmhDkzTaCFa-RgGz3sd-AN5R649n9yHXsSBhA/edit?usp=sharing)
-4. [Proposal Presentation:1 Relationship between Spaces, Contexts, and Teams](https://drive.google.com/file/d/1Xu-usBbX0Dxpr3Ge_NKsZ6AitMFbZc4_/view?usp=sharing) August, 2020 - OpenSHMEM Specification Meeting Updates
-5. User examples:
+4. [August, 2020 - OpenSHMEM spec Meeting Updates](https://drive.google.com/file/d/1Xu-usBbX0Dxpr3Ge_NKsZ6AitMFbZc4_/view?usp=sharing) 
+5. [October, 2020 - OpenSHMEM spec Meeting Updates](https://docs.google.com/presentation/d/1VIguDGkv1XGCX0W1LHYAIcrYKSCgnVHkgOqmVqYckeo/edit?usp=sharing)
+6. User examples:
    - [Simple distributed sort](https://gist.github.com/nspark/78f5fc2783ddacb3dead74ee0af62435)
-6. [WG Meeting Notes](https://docs.google.com/spreadsheets/d/1tKyPFnNRByTQXNmg6sbX_-NRCQcHpSCqLtZlzhkz4oE/edit?usp=sharing)
+7. [WG Meeting Notes](https://docs.google.com/spreadsheets/d/1tKyPFnNRByTQXNmg6sbX_-NRCQcHpSCqLtZlzhkz4oE/edit?usp=sharing)
 
 ### What is Memory Space?
 Spaces are Team-based symmetric heaps. In OpenSHMEM-1.5, we have a single symmetric heap implicitly created by the OpenSHMEM implementation based on the size as input from the users through the ```SHMEM_SYMMETRIC_SIZE``` environment variable.
