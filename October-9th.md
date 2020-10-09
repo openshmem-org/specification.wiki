@@ -28,3 +28,26 @@
 * Memory spaces [[wiki page]](https://github.com/openshmem-org/specification/wiki/Memory-Spaces) [[slides]](https://docs.google.com/presentation/d/1VIguDGkv1XGCX0W1LHYAIcrYKSCgnVHkgOqmVqYckeo/edit?usp=sharing)
 
 # Attendees 
+
+* Wendy (LANL)
+* Stephen Poole (OSSS) 
+* Manjunath Gorentla Venkata (NVIDIA)
+* Bob Cernohous (HPE)
+* James A Ross (ARL)
+* Jim Dinan (NVIDIA)
+* Anthony R Curtis (SUNY)
+* Roberto Gioiosa (PNNL)
+* Max  Grossman (Georgia Tech)
+* Naveen Ravi (HPE)
+* Nick (DOD)
+* David M Ozog (Intel)
+* Bryant Lam (DOD)
+* Khaled Hamidouche (AMD)
+* Min Si (ANL)
+* Michael Curry (NSF SHREC)
+* Sharad  Singhal (HPE Labs) 
+* David  Emberson 
+* Pavel Shamis (Arm)
+* Megan Grodowitz (Arm)
+* Ryan D  Friese (PNNL)
+* Md Rahman (Intel)
