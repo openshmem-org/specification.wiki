@@ -44,7 +44,7 @@
 * Min Si (ANL)
 * Michael Curry (NSF SHREC)
 * Sharad  Singhal (HPE Labs) 
-* David  Emberson 
+* David  Emberson (HPE)
 * Pavel Shamis (Arm)
 * Megan Grodowitz (Arm)
 * Ryan D  Friese (PNNL)
