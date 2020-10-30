@@ -6,7 +6,7 @@ Welcome to the OpenSHMEM specification committee wiki.  This wiki is used to org
 
 ## Current OpenSHMEM Specification Subcommittees:
  * [[Threads Subcommittee]] - Chair: Manjunath Gorentla Venkata
- * [[RMA Subcommittee]] - Chair: Jim Dinan
+ * [[RMA Subcommittee]] - Chair: Min Si
 
 ## Inactive Subcommittees
  * [[Teams Subcommittee|Teams-subcommittee-and-collectives]] - Chair: Pavel Shamis
