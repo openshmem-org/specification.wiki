@@ -22,11 +22,11 @@ Bi-Weekly on Monday, 11AM-12PM ET starting on September 21, 2020.
 The following topics are under active discussion for the next version of the OpenSHMEM specification:
 1. Memory model clarifications (Akhil + Jim)
 1. Performance variables (Wasi)
-1. Bundled communication (Jim)
-1. SHMEM_TEAM_PTR (Jim)
-1. Block interleaved communication (Jim)
-1. Noncontiguous communication (more general than ibput) (Jim)
-1. Signal operation (Jim + Naveen)
+1. Bundled communication (Jim) #189
+1. SHMEM_TEAM_PTR (Jim) #319
+1. Block interleaved communication (Jim) #448
+1. Noncontiguous communication (more general than ibput) (Jim) #365
+1. Signal operation (Jim + Naveen) #382
 1. Extending OpenSHMEM for GPUs (Jim, Khaled, Min, et al.)
 1. User-level threading integration/support (Wasi)
 
