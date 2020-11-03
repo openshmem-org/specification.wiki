@@ -37,6 +37,7 @@ The following topics are under active discussion for the next version of the Ope
 ## Meeting Minutes
 
 * [[RMA WG 06-18-2020]]
+* [[RMA WG 11-02-2020]]
 
 ### 2019 Meeting Minutes
 
