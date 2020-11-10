@@ -23,7 +23,7 @@
   * [[June 2020 | June 8th]]
   * [[August 2020| August 7th]]
   * [[October 2020| October 9th]]
-  * December 2020
+  * [[December 2020 | December 2nd, 2020]]
 * [[2021 Committee Meetings | 2021 Committee Meetings]] 
 * Working Groups
   * [[Threads | Threads Subcommittee]]
