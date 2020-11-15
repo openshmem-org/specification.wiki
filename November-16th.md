@@ -22,5 +22,5 @@
 * Sharad Singhal - An update on OpenFAM
 * Mark Raugas - RUST + OpenSHMEM
 * Naveen Ravi - An update on Cray OpenSHMEMX
-* Roberto Gioiosa - An Introduction to Lamellar
+* Ryan Friese - An Introduction to Lamellar
 * Min Si - OpenSHMEM over MPI: A Performance Contender
