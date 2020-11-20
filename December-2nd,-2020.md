@@ -21,10 +21,8 @@
 #### Updates from WG chairs
 
 #### Votes 
-
-#### Reading
-
 #### Discussion
 
 * 2021 Meetings
-* [456](https://github.com/openshmem-org/specification/pull/456) NonBlocking Collectives
+* [Memory Spaces](https://drive.google.com/file/d/1z1NTmTq6u9Cu_ge6LyjitJsfmWAKDoSX/view)
+* [[456](https://github.com/openshmem-org/specification/pull/456)] NonBlocking Collectives
