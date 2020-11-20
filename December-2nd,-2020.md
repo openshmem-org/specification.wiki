@@ -17,3 +17,4 @@
 #### Discussion
 
 * 2021 Meetings
+* [456](https://github.com/openshmem-org/specification/pull/456) NonBlocking Collectives
