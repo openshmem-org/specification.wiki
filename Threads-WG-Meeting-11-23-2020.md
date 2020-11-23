@@ -6,7 +6,7 @@
 * Min Si
 
 ### Per-PE Quiet Discussion
-* This functionality is useful for non-all2all communication patterns.
+* For non-all2all, this enables the users to quiet and order between PEs which are involved in the communication. 
 * Example Use-cases: stencil/halo exchange patterns and Random access patterns (where all PEs are not necessarily involved in the communication).
 * https://github.com/openshmem-org/specification/pull/316
 
