@@ -1,1 +1,5 @@
-March 2021 (Face-to-Face) (Location and Date TBD)
+* February 26th (Telecon)
+* April 30th (Telecon)
+* June 25th (Telecon)
+* August 27th (Telecon)
+* October 29th (Telecon)
