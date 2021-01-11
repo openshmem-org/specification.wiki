@@ -22,8 +22,8 @@ Bi-Weekly on Monday, 11AM-12PM ET starting on September 21, 2020.
 The following topics are under active discussion for the next version of the OpenSHMEM specification:
 1. Memory model clarifications (Akhil + Jim)
 1. Performance variables (Wasi) [#295](https://github.com/openshmem-org/specification/issues/295)
-1. Bundled communication (Jim) [#189](https://github.com/openshmem-org/specification/issues/189)
-1. SHMEM_TEAM_PTR (Jim) [#319](https://github.com/openshmem-org/specification/issues/319)
+1. Bundled communication (Dave, Manju, Jim) [#189](https://github.com/openshmem-org/specification/issues/189)
+1. SHMEM_TEAM_PTR (Dave) [#319](https://github.com/openshmem-org/specification/issues/319)
 1. Block interleaved communication (Jim) [#448](https://github.com/openshmem-org/specification/pulls/448)
 1. Noncontiguous communication (more general than ibput) (Jim) [#365](https://github.com/openshmem-org/specification/issues/365)
 1. Signal operation (Jim + Naveen) [#382](https://github.com/openshmem-org/specification/issues/382)
@@ -34,11 +34,14 @@ The following topics are under active discussion for the next version of the Ope
 
 1. SHMEM-IFTTT [#208](https://github.com/openshmem-org/specification/issues/208)
 
-## Meeting Minutes
+## 2021 Meeting Minutes
+* [[RMA WG 01-11-2021]]
 
-* [[RMA WG 06-18-2020]]
-* [[RMA WG 11-02-2020]]
+## 2020 Meeting Minutes
+
 * [[RMA WG 11-30-2020]]
+* [[RMA WG 11-02-2020]]
+* [[RMA WG 06-18-2020]]
 
 ### 2019 Meeting Minutes
 
