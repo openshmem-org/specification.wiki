@@ -35,6 +35,7 @@ The following topics are under active discussion for the next version of the Ope
 1. SHMEM-IFTTT [#208](https://github.com/openshmem-org/specification/issues/208)
 
 ## 2021 Meeting Minutes
+* [[RMA WG 01-25-2021]]
 * [[RMA WG 01-11-2021]]
 
 ## 2020 Meeting Minutes
