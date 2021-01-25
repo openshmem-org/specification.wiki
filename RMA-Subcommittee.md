@@ -23,7 +23,7 @@ The following topics are under active discussion for the next version of the Ope
 1. Memory model clarifications (Akhil + Jim)
 1. Performance variables (Wasi) [#295](https://github.com/openshmem-org/specification/issues/295)
 1. Bundled communication (Dave, Manju, Jim) [#189](https://github.com/openshmem-org/specification/issues/189)
-1. SHMEM_TEAM_PTR (Dave) [#319](https://github.com/openshmem-org/specification/issues/319)
+1. SHMEM_TEAM_PTR (Max) [#319](https://github.com/openshmem-org/specification/issues/319)
 1. Block interleaved communication (Jim) [#448](https://github.com/openshmem-org/specification/pulls/448)
 1. Noncontiguous communication (more general than ibput) (Jim) [#365](https://github.com/openshmem-org/specification/issues/365)
 1. Signal operation (Jim + Naveen) [#382](https://github.com/openshmem-org/specification/issues/382)
