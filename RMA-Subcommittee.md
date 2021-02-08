@@ -28,11 +28,11 @@ The following topics are under active discussion for the next version of the Ope
 1. Noncontiguous communication (more general than ibput) (Jim) [#365](https://github.com/openshmem-org/specification/issues/365)
 1. Signal operation (Jim + Naveen) [#382](https://github.com/openshmem-org/specification/issues/382)
 1. Extending OpenSHMEM for GPUs (Jim, Khaled, Min, et al.)
-1. User-level threading integration/support (Wasi) [#454](https://github.com/openshmem-org/specification/issues/454)
 
 ## Inactive Topics
 
 1. SHMEM-IFTTT [#208](https://github.com/openshmem-org/specification/issues/208)
+1. User-level threading integration/support (Wasi) [#454](https://github.com/openshmem-org/specification/issues/454)
 
 ## 2021 Meeting Minutes
 * [[RMA WG 01-25-2021]]
