@@ -2,7 +2,7 @@
  10 AM to Noon PT
 
 ### Meeting days
-#### [[February 26th, 2021 | January 10th, 2020]] (Telecon)
+#### [[February 26th, 2021 | February 26th, 2021]] (Telecon)
 * April 30th (Telecon)
 * June 25th (Telecon)
 * August 27th (Telecon)
