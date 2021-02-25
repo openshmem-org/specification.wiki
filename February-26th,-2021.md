@@ -17,6 +17,5 @@
 ### Updates from WG chairs
 
  ### Votes
- ### Reading
-
+ ### Reading/Discussion
 [Fix type table issue in reductions section](https://github.com/openshmem-org/specification/pull/462)
