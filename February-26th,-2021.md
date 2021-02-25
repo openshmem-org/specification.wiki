@@ -1,5 +1,5 @@
 
-# Agenda (February 26th, 1-5 PM ET)
+# Agenda (February 26th, 1-3 PM ET)
 # Calling information
 * Meeting location: Telecon
 * Meeting type: Specification Committee
