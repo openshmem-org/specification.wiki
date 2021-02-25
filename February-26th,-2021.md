@@ -1,0 +1,22 @@
+
+# Agenda (February 26th, 1-5 PM ET)
+# Calling information
+* Meeting location: Telecon
+* Meeting type: Specification Committee
+
+### Calling information
+[Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MDliYTYwYjktYjBjMi00YjUyLWI1OTAtZjlmZWU0ZmMxMmMw%40thread.v2/0?context=%7b%22Tid%22%3a%2243083d15-7273-40c1-b7db-39efd9ccc17a%22%2c%22Oid%22%3a%222bdb8cd3-8339-409a-810f-b468be64e0f2%22%7d)
+
+* +1 949-570-1120   United States, Irvine (Toll)
+* Conference ID: 870 346 728# 
+
+* [More local numbers](https://dialin.teams.microsoft.com/c58d41ec-314f-4761-9381-98dfc4066d1b?id=752200044)
+
+
+### Welcome - Attendance
+### Updates from WG chairs
+
+ ### Votes
+ ### Reading
+
+[Fix type table issue in reductions section](https://github.com/openshmem-org/specification/pull/462)
