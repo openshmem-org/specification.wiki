@@ -18,4 +18,5 @@
 
  ### Votes
  ### Reading/Discussion
-[Fix type table issue in reductions section](https://github.com/openshmem-org/specification/pull/462)
+* [Fix type table issue in reductions section](https://github.com/openshmem-org/specification/pull/462) (Jim)
+* Local memory ordering and Barrier (Discussion / Naveen)
