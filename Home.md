@@ -22,6 +22,3 @@ Welcome to the OpenSHMEM specification committee wiki.  This wiki is used to org
  * [[F2F Agenda Discussion]]
  ###  2018
  * [[Committee Meetings|2018-Committee-Meetings]]
-
- ### 2015 - 2017
- * http://www.openshmem.org/redmine/projects/meetings
