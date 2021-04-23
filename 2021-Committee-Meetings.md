@@ -3,7 +3,7 @@
 
 ### Meeting days
 #### [[February 26th, 2021 | February 26th, 2021]] (Telecon)
-* April 30th (Telecon)
+#### [[April 30th, 2021 | April 30th, 2021]] (Telecon)
 * June 25th (Telecon)
 * August 27th (Telecon)
 * October 29th (Telecon)
