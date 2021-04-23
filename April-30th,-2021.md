@@ -21,3 +21,4 @@
 * Local memory ordering and Barrier (Discussion / Naveen)
 * Bundled RMA operations (Discussion/Dave)
 * Non-blocking Collectives (Discussion/Manju)
+* Performance Variables (Discussion/Wasi)
