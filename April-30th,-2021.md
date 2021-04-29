@@ -20,5 +20,4 @@
 * [Add Vendor Version Info](https://github.com/openshmem-org/specification/pull/463) (Discussion/Jim)
 * Local memory ordering and Barrier (Discussion / Naveen)
 * Bundled RMA operations (Discussion/Dave)
-* Non-blocking Collectives (Discussion/Manju)
 * Performance Variables (Discussion/Wasi)
