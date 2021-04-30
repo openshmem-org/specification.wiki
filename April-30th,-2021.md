@@ -21,3 +21,19 @@
 * Local completion and Barrier (Discussion / Naveen)
 * Bundled RMA operations (Discussion/Dave)
 * Performance Variables (Discussion/Wasi)
+
+
+### Participants
+* Stephen Poole (OSSS) 
+* Manjunath Gorentla Venkata (NVIDIA)
+* Howard (LANL)
+* Jim Dinan (NVIDIA)
+* Tony (SUNY)
+* Naveen Ravi (HPE)
+* David M Ozog (Intel)
+* Bryant (DOD)
+* Nick (DoD)
+* Khaled Hamidouche (AMD)
+* Min Si (ANL)
+* Md Rahman (Intel)
+* Kieran Holland (Intel)
