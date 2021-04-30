@@ -18,6 +18,6 @@
  ### Votes
  ### Reading/Discussion
 * [Add Vendor Version Info](https://github.com/openshmem-org/specification/pull/463) (Discussion/Jim)
-* Local memory ordering and Barrier (Discussion / Naveen)
+* Local completion and Barrier (Discussion / Naveen)
 * Bundled RMA operations (Discussion/Dave)
 * Performance Variables (Discussion/Wasi)
