@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Errata]]
+* Errata
   * [[OpenSHMEM 1.5 Errata]]
 * [[2018 Committee Meetings | 2018 Committee Meetings]]
   * [[March 2018 | March 19th, 2018 1 3 PM ET]]
