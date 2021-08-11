@@ -1,2 +1,2 @@
 * Clarified that `shmem_test_all` and `shmem_test_all_vector` routines return 1 when the test set is empty (#442).
-* Clarified that `shmem_team_split_strided` and `shmem_team_split_2d` return nonzero when the parent team is `SHMEM_TEAM_INVALID`.
+* Clarified that `shmem_team_split_strided` and `shmem_team_split_2d` return nonzero when the parent team is `SHMEM_TEAM_INVALID` (#461).
