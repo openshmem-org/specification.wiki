@@ -8,16 +8,16 @@
 ### Updates from WG chairs
 
  ### Votes
- - Fix type table issue in reductions section [PR 462](https://github.com/openshmem-org/specification/pull/462) 
- - Clarify return value for team split on SHMEM_TEAM_INVALID [PR 461](https://github.com/openshmem-org/specification/pull/461) **(Special Ballot)**
- - Add shmem_team_ptr [PR 475](https://github.com/openshmem-org/specification/pull/475) **(Special Ballot)**
+ -  [PR 462](https://github.com/openshmem-org/specification/pull/462) Fix type table issue in reductions section
+ -  [PR 461](https://github.com/openshmem-org/specification/pull/461) Clarify return value for team split on SHMEM_TEAM_INVALID **(Special Ballot)**
+ -  [PR 475](https://github.com/openshmem-org/specification/pull/475) Add shmem_team_ptr **(Special Ballot)**
 
  ### Reading
 
-  - Add shmem_{initialized, finalized} [PR 470](https://github.com/openshmem-org/specification/pull/470)
+  - [PR 470](https://github.com/openshmem-org/specification/pull/470) Add shmem_{initialized, finalized} 
 
-  - Split memory management routines into separate entries [PR 473](https://github.com/openshmem-org/specification/pull/473)
+  -  [PR 473](https://github.com/openshmem-org/specification/pull/473) Split memory management routines into separate entries
 
-  - Specify interoperability with fork and subprocess creation [PR 474](https://github.com/openshmem-org/specification/pull/474)
+  -  [PR 474](https://github.com/openshmem-org/specification/pull/474) Specify interoperability with fork and subprocess creation
 
  ### Discussion
