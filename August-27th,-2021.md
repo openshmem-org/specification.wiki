@@ -21,3 +21,5 @@
   -  [PR 474](https://github.com/openshmem-org/specification/pull/474) Specify interoperability with fork and subprocess creation
 
  ### Discussion
+
+  - Removing deprecating items from spec and moving towards OpenSHMEM 2.0 
