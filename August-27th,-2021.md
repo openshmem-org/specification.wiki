@@ -78,9 +78,11 @@ Next discussion/polls
 # Votes
 | Topic | Yes | No | Abstain | Absent |
 |--- | --- | --- | --- |--- |
-| PR 470 | 10| 0 | 0 | 1 |
+| PR 470 | 10| 0 | 0 | 1* |
 | PR 473 (Special Ballot) | 10| 0 | 0 | 1 |
 | PR 473 | 10| 0 | 0 | 1 |
 | PR 474(Special Ballot) | 10| 0 | 0 | 1 |
 | PR 474 | 10| 0 | 0 | 1 |
-    
+
+
+Organization absent : ANL
