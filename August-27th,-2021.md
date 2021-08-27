@@ -46,3 +46,5 @@
 * Kieran Holland (Intel)
 * James Ross (ARL)
 * Jefferey Young (Gtech)
+* Hamidouche, Khaled (AMD)
+    
