@@ -85,4 +85,4 @@ Next discussion/polls
 | PR 474 | 10| 0 | 0 | 1 |
 
 
-Organization absent : ANL
+<sup>*</sup>Organization absent : ANL
