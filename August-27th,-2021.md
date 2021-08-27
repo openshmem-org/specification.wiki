@@ -28,3 +28,21 @@
  ### Discussion
 
   - Removing deprecating items from spec and moving towards OpenSHMEM 2.0 
+
+### Participants
+* Stephen Poole (OSSS) 
+* Manjunath Gorentla Venkata (NVIDIA)
+* Wendy Poole (LANL)
+* Jim Dinan (NVIDIA)
+* Tony (SUNY)
+* Naveen Ravi (HPE)
+* Shared (HPE)
+* David M Ozog (Intel)
+* Chuck(DOD)
+* Nick (DoD)
+* Bryant (DoD)
+* Kenneth (DoD)
+* Md Rahman (Intel)
+* Kieran Holland (Intel)
+* James Ross (ARL)
+* Jefferey Young (Gtech)
