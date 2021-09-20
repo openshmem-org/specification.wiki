@@ -38,6 +38,7 @@ The following topics are under active discussion for the next version of the Ope
 1. User-level threading integration/support (Wasi) [#454](https://github.com/openshmem-org/specification/issues/454)
 
 ## 2021 Meeting Minutes
+* [[RMA WG 09-20-2021]]
 * [[RMA WG 02-22-2021]]
 * [[RMA WG 02-08-2021]]
 * [[RMA WG 01-25-2021]]
