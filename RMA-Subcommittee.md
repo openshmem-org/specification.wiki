@@ -22,7 +22,7 @@ Bi-Weekly on Monday, 11AM-12PM ET starting on September 21, 2020.
 The following topics are under active discussion for the next version of the OpenSHMEM specification:
 1. Memory model clarifications (Akhil + Jim) [summary of issues presented on June 08, 2020: [slides](https://drive.google.com/file/d/1k7Kt4uJd-O4PMoxTFaGL3YuTfCFW9rcT/view?usp=sharing)][#477](https://github.com/openshmem-org/specification/pull/477)
 1. Performance variables (Wasi) [#295](https://github.com/openshmem-org/specification/issues/295)
-1. Bundled communication (Dave, Manju, Jim) [#189](https://github.com/openshmem-org/specification/issues/189)
+1. Bundled communication (Dave) [#189](https://github.com/openshmem-org/specification/issues/189)
 1. Block interleaved communication (Jim) [#448](https://github.com/openshmem-org/specification/pulls/448)
 1. Noncontiguous communication (more general than ibput) (Jim) [#365](https://github.com/openshmem-org/specification/issues/365)
 1. Signal operation (Jim + Naveen) [#382](https://github.com/openshmem-org/specification/issues/382)
