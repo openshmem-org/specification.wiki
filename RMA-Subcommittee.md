@@ -20,7 +20,7 @@ Bi-Weekly on Monday, 11AM-12PM ET starting on September 21, 2020.
 ## Active Topics
 
 The following topics are under active discussion for the next version of the OpenSHMEM specification:
-1. Memory model clarifications (Akhil + Jim) [summary of issues presented on June 08, 2020: [slides](https://drive.google.com/file/d/1k7Kt4uJd-O4PMoxTFaGL3YuTfCFW9rcT/view?usp=sharing)][#477](https://github.com/openshmem-org/specification/pull/477)
+1. Memory model clarifications (Akhil + Jim) [summary of issues presented on June 08, 2020: [slides](https://drive.google.com/file/d/1k7Kt4uJd-O4PMoxTFaGL3YuTfCFW9rcT/view?usp=sharing)] [#477](https://github.com/openshmem-org/specification/pull/477)
 1. Performance variables (Wasi) [#295](https://github.com/openshmem-org/specification/issues/295)
 1. Bundled communication (Dave) [#189](https://github.com/openshmem-org/specification/issues/189)
 1. Block interleaved communication (Jim) [#448](https://github.com/openshmem-org/specification/pulls/448)
@@ -30,7 +30,7 @@ The following topics are under active discussion for the next version of the Ope
 
 ## Completed Topics
 
-1. SHMEM_TEAM_PTR (Max) [#319](https://github.com/openshmem-org/specification/issues/319)
+1. SHMEM_TEAM_PTR (Kieran) [#319](https://github.com/openshmem-org/specification/issues/319)
 
 ## Inactive Topics
 
