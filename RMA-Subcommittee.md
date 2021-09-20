@@ -6,7 +6,7 @@ Remote memory access (RMA) routines and atomic memory operations (AMO).
 
 Mailing list: openshmem-list@openshmem.org
 
-Subcommittee chair: Min Si, email: msi at anl-dot-gov
+Subcommittee chair: Jim Dinan, email: jdinan at nvidia-com
 
 ## Meeting Information
 
