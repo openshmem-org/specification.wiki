@@ -20,9 +20,9 @@ Bi-Weekly on Monday, 3-4 PM ET starting on September 28, 2020.
 
 ## Active Topics 
 * [[Memory spaces]]
-* Per-PE Fence/Quiet [PR #316](https://github.com/openshmem-org/specification/pull/316)
+* Per-PE Fence and Quiet [(Per-PE Quiet PR)](https://github.com/openshmem-org/specification/pull/316) [(Per-PE Fence PR)](https://github.com/openshmem-org/specification/pull/314)
 * [Local complete and remote commit](https://github.com/openshmem-org/specification/issues/468)
-* [Nonblocking Collectives](https://github.com/manjugv/osh_public_docs/blob/master/gorentla_nb_collectives_osh.pdf)
+* Nonblocking Collectives [(PR 456)](https://github.com/openshmem-org/specification/pull/456) [(Slides)](https://github.com/manjugv/osh_public_docs/blob/master/gorentla_nb_collectives_osh.pdf)
 
 ## Not active 
 * MPI and OpenSHMEM Interoperability
