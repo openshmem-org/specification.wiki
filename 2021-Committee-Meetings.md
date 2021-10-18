@@ -6,4 +6,4 @@
 #### [[April 30th, 2021 | April 30th, 2021]] (Telecon)
 #### [[June 25th| June 25th, 2021]] (Telecon)
 #### [[August 27th| August 27th, 2021]] (Telecon)
-* October 29th (Telecon)
+#### [[October 29th| October 29th, 2021]] (Telecon)
