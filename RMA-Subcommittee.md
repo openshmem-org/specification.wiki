@@ -27,6 +27,7 @@ The following topics are under active discussion for the next version of the Ope
 1. Noncontiguous communication (more general than ibput) (Jim) [#365](https://github.com/openshmem-org/specification/issues/365)
 1. Signal operation (Jim + Naveen) [#382](https://github.com/openshmem-org/specification/issues/382)
 1. Extending OpenSHMEM for GPUs (Jim, Khaled, Min, et al.)
+1. OpenSHMEM Queues (Manju) [#483](https://github.com/openshmem-org/specification/issues/483)
 
 ## Completed Topics
 
