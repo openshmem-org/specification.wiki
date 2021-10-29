@@ -26,7 +26,7 @@
  ### Discussion
 
  - OpenSHMEM 2022 Spec Meetings
- - OpenSHMEM Queues
+ - [OpenSHMEM Queues](https://github.com/openshmem-org/specification/issues/483)
  
 
 ### Participants (To be updated after the meeting)
