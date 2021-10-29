@@ -29,21 +29,23 @@
  - [OpenSHMEM Queues](https://github.com/openshmem-org/specification/issues/483)
  
 
-### Participants (To be updated after the meeting)
-* Stephen Poole (OSSS) 
+### Participants 
 * Manjunath Gorentla Venkata (NVIDIA)
-* Wendy Poole (LANL)
+* Howard (LANL)
 * Jim Dinan (NVIDIA)
 * Tony (SUNY)
 * Naveen Ravi (HPE)
 * Shared (HPE)
 * David M Ozog (Intel)
-* Chuck(DOD)
 * Nick (DoD)
-* Bryant (DoD)
-* Kenneth (DoD)
 * Md Rahman (Intel)
 * Kieran Holland (Intel)
 * James Ross (ARL)
 * Jefferey Young (Gtech)
+* Clarete (HPE)
+* Sharad (HPE)
+
+### Absent
+* Stephen Poole (OSSS) 
 * Hamidouche, Khaled (AMD)
+* ANL
