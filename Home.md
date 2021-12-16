@@ -13,6 +13,8 @@ Welcome to the OpenSHMEM specification committee wiki.  This wiki is used to org
  * [[Collectives Subcommittee|Teams-subcommittee-and-collectives]] - Chair: Manjunath Gorentla Venkata
 
 ## Meetings
+ ### 2022
+ * [[Committee Meetings|2022-Committee-Meetings]]
  ### 2021
  * [[Committee Meetings|2021-Committee-Meetings]]
  ### 2020
