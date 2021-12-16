@@ -32,6 +32,13 @@
   * [[June 2021 | June 25th, 2021]]
   * [[August 2021| August 27th, 2021]]
   * [[October 2021| October 29th, 2021]]
+* [[2022 Committee Meetings | 2022 Committee Meetings]] 
+  * [[Jan 2022 | January 28th, 2022]]
+  * [[March 2022 | March 25th, 2022]]
+  * [[May 2022 | May 27th, 2022]]
+  * [[July 2022| July 29th, 2022]]
+  * [[Sep 2022| Sep 30th, 2022]]
+  * [[Dec 2022| Dec 2nd, 2022]]
 * Working Groups
   * [[Threads | Threads Subcommittee]]
   * [[RMA | RMA Subcommittee]]
