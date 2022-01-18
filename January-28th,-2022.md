@@ -18,5 +18,5 @@
 
  ### Reading
  ### Discussion
-
+  -  [PR 456](https://github.com/openshmem-org/specification/pull/456) Non Blocking Collectives
   -  [PR 481](https://github.com/openshmem-org/specification/pull/481) Sessions/Bundles with a start/stop API
