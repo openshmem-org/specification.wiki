@@ -11,4 +11,12 @@
 ### Updates from WG chairs
 
  ### Votes
- ### Reading/Discussion
+  - [PR 470](https://github.com/openshmem-org/specification/pull/470) Add shmem_{initialized, finalized} 
+  -  [PR 473](https://github.com/openshmem-org/specification/pull/473) Split memory management routines into separate entries
+  -  [PR 474](https://github.com/openshmem-org/specification/pull/474) Specify interoperability with fork and subprocess creation
+  - [PR 316](https://github.com/openshmem-org/specification/pull/316) Per-PE Quiet
+
+ ### Reading
+ ### Discussion
+
+  -  [PR 481](https://github.com/openshmem-org/specification/pull/481) Sessions/Bundles with a start/stop API
