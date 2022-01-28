@@ -24,3 +24,29 @@
  ### Discussion
   -  [PR 456](https://github.com/openshmem-org/specification/pull/456) Non Blocking Collectives
   -  [PR 481](https://github.com/openshmem-org/specification/pull/481) Sessions/Bundles with a start/stop API
+
+### Participants
+* Stephen Poole (OSSS) 
+* Manjunath Gorentla Venkata (NVIDIA)
+* Howard P (LANL)
+* Jim Dinan (NVIDIA)
+* Naveen Ravi (HPE)
+* Sharad (HPE)
+* Claratte (HPE)
+* David M Ozog (Intel)
+* Nick (DoD)
+* Md Rahman (Intel)
+* Kieran Holland (Intel)
+* James Ross (ARL)
+* Jefferey Young (Gtech)
+* Hamidouche, Khaled (AMD)
+
+# Votes
+| Topic | Yes | No | Abstain | Absent |
+|--- | --- | --- | --- |--- |
+| PR 470 | Postponed |
+| PR 473 | 9| 0 | 0 | 2 |
+| PR 474 | Postponed |
+| PR 316 (Special Ballot) | 9| 0 | 0 | 2 |
+| PR 316 | 8| 0 | 1 | 2 |
+
