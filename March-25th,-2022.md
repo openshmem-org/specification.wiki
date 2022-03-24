@@ -19,6 +19,6 @@
  ### Discussion
 
   [488](https://github.com/openshmem-org/specification/pull/488) Add inclusive and exclusive scan (prefix sum) operations
-
   [489](https://github.com/openshmem-org/specification/pull/489) Add shmem_signal_{add, set}
+  [490](https://github.com/openshmem-org/specification/pull/490) Clarification of Reduction Semantics
     
