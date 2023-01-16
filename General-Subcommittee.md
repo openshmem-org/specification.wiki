@@ -7,7 +7,7 @@ Separate subcommittees will be created based on requirements.
 
 Mailing list:  NA
 
-Subcommittee chair: James Dinan and Naveen Ravi
+Subcommittee chair: Jim Dinan and Naveen Ravi
 
 ##  Meeting Information 
 
