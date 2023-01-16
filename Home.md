@@ -5,10 +5,10 @@
 Welcome to the OpenSHMEM specification committee wiki.  This wiki is used to organize the OpenSHMEM specification development effort.  For copies of the specification, information on available implementations, or other OpenSHMEM related information, please visit the [OpenSHMEM home page](http://openshmem.org).
 
 ## Current OpenSHMEM Specification Subcommittees:
- * [[Threads Subcommittee]] - Chair: Manjunath Gorentla Venkata
- * [[RMA Subcommittee]] - Chair: Jim Dinan
 
 ## Inactive Subcommittees
+ * [[Threads Subcommittee]] - Chair: Manjunath Gorentla Venkata
+ * [[RMA Subcommittee]] - Chair: Jim Dinan
  * [[Teams Subcommittee|Teams-subcommittee-and-collectives]] - Chair: Pavel Shamis
  * [[Collectives Subcommittee|Teams-subcommittee-and-collectives]] - Chair: Manjunath Gorentla Venkata
 
