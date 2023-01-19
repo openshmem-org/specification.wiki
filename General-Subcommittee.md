@@ -5,7 +5,7 @@ Separate subcommittees will be created based on requirements.
 
 ## Organization and Contact Information
 
-Mailing list:  NA
+Mailing list:  openshmem-list@openshmem.org
 
 Subcommittee chair: Jim Dinan and Naveen Ravi
 
