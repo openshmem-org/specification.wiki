@@ -19,10 +19,22 @@ Bi-Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 * Conference ID: 364 244 835#
 
 ## Active Topics 
+* [Signals](https://github.com/openshmem-org/specification/pull/489), Danielle
+* [Blocked interleaved communication](https://github.com/openshmem-org/specification/pull/448), Jim
+* [Sessions](https://github.com/openshmem-org/specification/pull/493), Dave
+* [Non-blocking collectives](https://github.com/openshmem-org/specification/pull/456), Manju
+* [Local complete and remote commit](https://github.com/openshmem-org/specification/issues/468), Naveen
+
+## Active long-term discussion items 
 * [[Memory spaces]]
-* [Local complete and remote commit](https://github.com/openshmem-org/specification/issues/468)
+* Message aggregation
+  * OpenSHMEM Queues, Manju
+  * Others
+* GPU extensions
 
 ## Not active 
+* [PE-fence](https://github.com/openshmem-org/specification/pull/315), Manju
+* [Non-contiguous communication](https://github.com/openshmem-org/specification/pull/365), Jim
 
 ## Meeting Minutes / Artifacts
 ### 2023 Meetings
