@@ -11,7 +11,7 @@ Subcommittee chair: Jim Dinan and Naveen Ravi
 
 ##  Meeting Information 
 
-Bi-Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
+Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 
 [Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_M2YxY2E0MDgtOWQ4Ni00ZjlmLTlhNDEtMzBhNWI5Y2M5MTJj%40thread.v2/0?context=%7b%22Tid%22%3a%22105b2061-b669-4b31-92ac-24d304d195dc%22%2c%22Oid%22%3a%225ab99abc-2d2e-4f2b-9630-46af90c16ca6%22%7d)
 
