@@ -36,6 +36,13 @@ Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 * [PE-fence](https://github.com/openshmem-org/specification/pull/315), Manju
 * [Non-contiguous communication](https://github.com/openshmem-org/specification/pull/365), Jim
 
+## Topics scheduled for further discussion
+ - Asymmetric allocations, Wasi (Feb/2/2023)
+ - SHMEM Queues presentation, Manju (Unscheduled)
+ - Priority to cover GPU extensions, Brandon and Jim (Unscheduled)
+ - Local complete reading, Naveen (Unscheduled)
+ - Tools info interface, David Eberius (Unscheduled)
+
 ## Meeting Minutes / Artifacts
 ### 2023 Meetings
 * [[Threads WG Meeting 01-19-2023]]
