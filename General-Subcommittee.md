@@ -39,7 +39,7 @@ Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 ## Topics scheduled for further discussion
  - Asymmetric allocations, Wasi (Feb/2/2023)
  - SHMEM Queues presentation, Manju (Unscheduled)
- - Priority to cover GPU extensions, Brandon and Jim (Unscheduled)
+ - Priority to cover GPU extensions, Brandon and Jim (Feb/16/2023)
  - Local complete reading, Naveen (Unscheduled)
  - Tools info interface, David Eberius (Unscheduled)
 
