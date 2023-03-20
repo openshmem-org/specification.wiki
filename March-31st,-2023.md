@@ -19,7 +19,7 @@
 * Clarifying Team Collectives (James Ross) [#452](https://github.com/openshmem-org/specification/pull/452)
 
 ### Reading
-* OpenSHMEM Nonblocking Collectives
+* [OpenSHMEM Nonblocking Collectives](https://github.com/openshmem-org/specification/pull/456)
 
 ### Potential Reading (Not confirmed/proposed by authors)
 * In reductions, src and dest must be same at all PEs (Jim) [#490](https://github.com/openshmem-org/specification/pull/490)
