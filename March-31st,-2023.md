@@ -15,7 +15,7 @@
 ### Updates from WG chairs
 * Naveen Ravichandrasekaran
 
-### Votes
+### Potential Votes
 * Clarifying Team Collectives (James Ross) [#452](https://github.com/openshmem-org/specification/pull/452)
 
 ### Reading
