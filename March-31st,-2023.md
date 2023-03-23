@@ -20,9 +20,8 @@
 
 ### Reading
 * [OpenSHMEM Nonblocking Collectives](https://github.com/openshmem-org/specification/pull/456)
-
-### Potential Reading (Not confirmed/proposed by authors)
+* Sessions (Dave) [#493](https://github.com/openshmem-org/specification/pull/493)
 * In reductions, src and dest must be same at all PEs (Jim) [#490](https://github.com/openshmem-org/specification/pull/490)
 * Add Block-Strided RMA Operations (Jim) [#448](https://github.com/openshmem-org/specification/pull/448)
-* Sessions (Dave) [#493](https://github.com/openshmem-org/specification/pull/493)
+*  Clarify fence orders only within same context (Jim)[#496](https://github.com/openshmem-org/specification/pull/496)
 
