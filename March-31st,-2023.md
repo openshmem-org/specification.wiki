@@ -5,7 +5,7 @@
 
 ### Calling information
 
-[Join via web](https://teams.microsoft.com/meetingOptions/?organizerId=2bdb8cd3-8339-409a-810f-b468be64e0f2&tenantId=43083d15-7273-40c1-b7db-39efd9ccc17a&threadId=19_meeting_YTc1MjNhYmItZWM0Zi00MzllLTliZjMtNTAxNTMyN2RjMzI3@thread.v2&messageId=0&language=en-US)
+[Join via web](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTc1MjNhYmItZWM0Zi00MzllLTliZjMtNTAxNTMyN2RjMzI3%40thread.v2/0?context=%7b%22Tid%22%3a%2243083d15-7273-40c1-b7db-39efd9ccc17a%22%2c%22Oid%22%3a%222bdb8cd3-8339-409a-810f-b468be64e0f2%22%7d)
 #### Join Meeting via Phone (audio only)
 * +1 949-570-1120   United States, Irvine (Toll)
 * Conference ID: # 556 689 319# 
