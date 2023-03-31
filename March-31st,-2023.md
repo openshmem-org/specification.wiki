@@ -5,7 +5,7 @@
 
 ### Calling information
 
-[Join via web](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTc1MjNhYmItZWM0Zi00MzllLTliZjMtNTAxNTMyN2RjMzI3%40thread.v2/0?context=%7b%22Tid%22%3a%2243083d15-7273-40c1-b7db-39efd9ccc17a%22%2c%22Oid%22%3a%222bdb8cd3-8339-409a-810f-b468be64e0f2%22%7d)
+[Join via web]()
 #### Join Meeting via Phone (audio only)
 * +1 949-570-1120   United States, Irvine (Toll)
 * Conference ID: # 556 689 319# 
@@ -25,3 +25,16 @@
 * Add Block-Strided RMA Operations (Jim) [#448](https://github.com/openshmem-org/specification/pull/448)
 *  Clarify fence orders only within same context (Jim)[#496](https://github.com/openshmem-org/specification/pull/496)
 
+
+## Participants
+
+* Manjunath Gorentla Venkata (NVIDIA)
+* Jim Dinan (NVIDIA)
+* Wasi (Intel)
+* Dave Ozog (Intel)
+* Brandon Potter (AMD)
+* Sharad (HPE)
+* Clarete Riana (HPE)
+* Lawerence (Intel)
+* Kieran (Intel)
+* Akihiro Hayashi (GTech)
