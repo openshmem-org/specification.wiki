@@ -38,3 +38,7 @@
 * Lawerence (Intel)
 * Kieran (Intel)
 * Akihiro Hayashi (GTech)
+
+## Notes
+
+We were unable to achieve the meeting quorum, therefore no official topics were discussed.
