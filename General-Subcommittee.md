@@ -37,9 +37,6 @@ Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 * [Non-contiguous communication](https://github.com/openshmem-org/specification/pull/365), Jim
 
 ## Topics scheduled for further discussion
-- Session and local complete discussion - Dave and others (May/11/2023)
-- PVAR and CVAR, Wasi and others (May/18/2023)
-- May/25/2023 – No WG meeting as we have specification meeting on May/26/2023
 - Follow-up discussion from the asymmetric allocation, Wasi and others (June/8/2023)
 - Memory spaces status updates, Naveen (June/15/2023)
 - June/22/2023 - Unplanned to accommodate continuing discussions on any previous items
@@ -51,11 +48,13 @@ Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 - Non-blocking collectives, Manju (Ready for reading)
 
 ### Previous meetings
- - Asymmetric allocations, Wasi (Feb/2/2023)
- - SHMEM Queues presentation, Manju (Unscheduled)
- - Priority to cover GPU extensions, Brandon and Jim (Feb/16/2023)
- - Local complete reading, Naveen (Feb/9/2023)
- - Tools info interface, David Eberius (Unscheduled)
+- Asymmetric allocations, Wasi (Feb/2/2023)
+- SHMEM Queues presentation, Manju (Unscheduled)
+- Priority to cover GPU extensions, Brandon and Jim (Feb/16/2023)
+- Local complete reading, Naveen (Feb/9/2023)
+- Session and local complete discussion - Dave and others (May/11/2023)
+- PVAR and CVAR, Wasi and others (May/18/2023)
+- May/25/2023 – No WG meeting as we have specification meeting on May/26/2023
 
 ## Meeting Minutes / Artifacts
 ### 2023 Meetings
