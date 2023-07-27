@@ -37,10 +37,12 @@ Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 * [Non-contiguous communication](https://github.com/openshmem-org/specification/pull/365), Jim
 
 ## Topics scheduled for further discussion
-- Follow-up discussion from the asymmetric allocation, Wasi and others (June/8/2023)
-- Memory spaces status updates, Naveen (June/15/2023)
-- June/22/2023 - Unplanned to accommodate continuing discussions on any previous items
-- Standardizing memory model semantics, Brandon (June/29/2023)
+- 27/July - Cancel due to spec meeting
+- 3/Aug   - Local complete updates
+- 10/Aug  - Wasi Spaces alternate design
+- 17/Aug  - Wasi asymmetric allocations (tentative)
+- 24/Aug  - Memory management discussions (tentative)
+- 31/Aug  - Memory management discussions (tentative)
 - General and advanced GPU-awareness, Brandon (TBD)
 - Message Aggregation, Manju and others (TBD)
 - Signal set and add reading, Danielle (Ready for reading)
@@ -55,7 +57,11 @@ Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 - Session and local complete discussion - Dave and others (May/11/2023)
 - PVAR and CVAR, Wasi and others (May/18/2023)
 - May/25/2023 – No WG meeting as we have specification meeting on May/26/2023
+- Follow-up discussion from the asymmetric allocation, Wasi and others (June/8/2023)
+- Memory spaces status updates, Naveen (June/15, June/22, June/29 2023 - multiple weeks)
+- KI vision and background, Brandon (20/July/2023)
 
 ## Meeting Minutes / Artifacts
 ### 2023 Meetings
 * [[Threads WG Meeting 01-19-2023]]
+* Meetings are recorded in the teams chat - will try to post the recordings for public consumption here in the wiki.
