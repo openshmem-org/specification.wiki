@@ -6,6 +6,7 @@
   * [[Teams/Collectives | Teams subcommittee and collectives]]
 * Errata
   * [[OpenSHMEM 1.5 Errata]]
+* [[2024 Committee Meetings | 2024 Committee Meetings]] 
 * [[2023 Committee Meetings | 2023 Committee Meetings]] 
   * [[March 2023 | March 31st, 2023]]
   * [[May 2023 | May 26th, 2023]]
