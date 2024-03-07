@@ -1,8 +1,8 @@
 * [[F2F 2024]]
 * ~~March 1st, 2024~~ (Replaced by F2F)
-* [[April 26th, 2024|April 26th, 2024]] (New Proposed)
+* [[April 26th, 2024|April 26th, 2024]] (Newly Proposed)
 * [[May 24th, 2024|May-24th,2024]]
 * [[July 26th, 2024|July-26th,2024]]
-* [[August 24th, 2024|August 24th, 2024]] (New Proposed)
+* [[August 24th, 2024|August 24th, 2024]] (Newly Proposed)
 * [[Sep 27th, 2024|Sep-27th,2024]]
 * [[December 6th, 2024|Dec-6th,2024]]
