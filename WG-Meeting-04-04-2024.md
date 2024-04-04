@@ -8,6 +8,7 @@ Sync on active topics and the OpenSHMEM v1.6 Milestone issues and PRs.
 https://www.mentimeter.com/app/presentation/al16dcaa3gawd1t48pqgdsvogduqm7be
 * Went through all v1.6 milestone items discussing positions, plans, and assignments
 * Dave tentatively volunteered to create a new graphic describing the OpenSHMEM spec ratification process
+* high-level summary: we're waiting to here from leaders of most v1.6 issue/PRs, but we probably want to consider spreading the workload to other committee members to have a better chance at targeting a release in time for SC24 Atlanta.
 
 TODO:
 Kevin Waters volunteered to help with some tickets, but is perhaps not a collaborator on the Github project (username `kwaters4`).  Perhaps he needs to be added by an admin?  Then assigned the following tickets:
