@@ -62,6 +62,8 @@ Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 - KI vision and background, Brandon (20/July/2023)
 
 ## Meeting Minutes / Artifacts
+### 2024 Meetings
+* [[WG Meeting 04-04-2024]]
 ### 2023 Meetings
 * [[Threads WG Meeting 01-19-2023]]
 * Meetings are recorded in the teams chat - will try to post the recordings for public consumption here in the wiki.
