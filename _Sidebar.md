@@ -8,6 +8,7 @@
   * [[OpenSHMEM 1.5 Errata]]
 * [[2024 Committee Meetings | 2024 Committee Meetings]] 
   * [[F2F 2024]]
+  * [[April 26th, 2024]]
 * [[2023 Committee Meetings | 2023 Committee Meetings]] 
   * [[March 2023 | March 31st, 2023]]
   * [[May 2023 | May 26th, 2023]]
