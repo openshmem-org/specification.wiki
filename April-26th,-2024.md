@@ -22,3 +22,5 @@
 [#493](https://github.com/openshmem-org/specification/pull/493) OpenSHMEM Sessions (ctx hints) API (Dave)
 
 [#511](https://github.com/openshmem-org/specification/pull/511) Deprecate Active-set-based Language (Kevin)
+
+[#507](https://github.com/openshmem-org/specification/pull/511) Clarify async progress (Ferrol)
