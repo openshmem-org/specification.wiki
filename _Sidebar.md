@@ -13,6 +13,7 @@
   * [[July 26th, 2024|July-26th,2024]]
   * [[August 23th, 2024|August 24th, 2024]] 
   * [[Sep 27th, 2024|Sep-27th,2024]]
+  * [[Nov 1st, 2024|Nov-1st, 2024]]
 
 * [[2023 Committee Meetings | 2023 Committee Meetings]] 
   * [[March 2023 | March 31st, 2023]]
