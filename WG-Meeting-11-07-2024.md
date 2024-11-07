@@ -44,4 +44,4 @@ Should provide a deprecation period to give folks a chance to request.
 Larry creating GPU-initated API divergegence - how do we fix it?  Dave will create that issue today.
 
 
-AR: Let's groom the v1.7 milestone - let's try to keep v1.7 have items with owners.
+AR: Let's groom the v1.7 milestone - let's try to have v1.7 items with distinct owners and a motive to drive for v1.8
