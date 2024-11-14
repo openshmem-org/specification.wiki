@@ -65,6 +65,7 @@ Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 ### 2024 Meetings
 * [[WG Meeting 04-04-2024]]
 * [[WG Meeting 11-07-2024]]
+* [[WG Meeting 11-14-2024]]
 
 ### 2023 Meetings
 * [[Threads WG Meeting 01-19-2023]]
