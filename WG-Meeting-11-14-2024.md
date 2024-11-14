@@ -4,7 +4,7 @@ Continue sync on active topics and the OpenSHMEM v1.7 Milestone issues and PRs.
 ## Notes:
 
 ### Opens/Continuations/Announcements:
-0. [OpenSHMEM v1.6](https://github.com/openshmem-org/specification/releases/tag/v1.6) is released!
+0. [OpenSHMEM v1.6](https://github.com/openshmem-org/specification/releases/tag/v1.6) is released! 🥳 🎆 🍾 🥳 🎆 🍾 🥳 🎆 🍾
 
 1. Dave will be on sabbatical throughout December, seeking a volunteer to lead the OpenSHMEM WG until Naveen returns.
 
