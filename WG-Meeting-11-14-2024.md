@@ -28,6 +28,8 @@ _**[OpenSHMEM Version 1.6 and Next Frontiers](https://sc24.conference-program.co
 
 _**Thursday Nov 21, 12:15pm-1:15pm, Room B208.**_
 
+#### BoF Presentation Slides:
+
 [OpenSHMEM_BoF-SC24.pptx](https://github.com/user-attachments/files/18624709/OpenSHMEM_BoF-SC24.pptx)
 
 [OpenSHMEM_BoF-SC24.pdf](https://github.com/user-attachments/files/18624710/OpenSHMEM_BoF-SC24.pdf)
