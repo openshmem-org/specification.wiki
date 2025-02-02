@@ -1,0 +1,1 @@
+No errata for OpenSHMEM 1.6.
