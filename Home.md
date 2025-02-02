@@ -4,6 +4,9 @@
 
 Welcome to the OpenSHMEM specification committee wiki.  This wiki is used to organize the OpenSHMEM specification development effort.  For copies of the specification, information on available implementations, or other OpenSHMEM related information, please visit the [OpenSHMEM home page](http://openshmem.org).
 
+## Community Presentations
+ * [OpenSHMEM BoF SC24 - OpenSHMEM: Version 1.6 and Next Frontiers](https://github.com/user-attachments/files/18633078/OpenSHMEM_BoF-SC24.pdf)
+
 ## Current OpenSHMEM Specification Subcommittees:
  * [[General Subcommittee]] - Chair: David Ozog and Naveen Ravi
 
