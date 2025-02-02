@@ -2,7 +2,7 @@
 
 <img src="http://openshmem.org/images/logos_openshmem/oshlogo_whiteBG.png" alt="logo" width=200 align=right>
 
-Welcome to the OpenSHMEM specification committee wiki.  This wiki is used to organize the OpenSHMEM specification development effort.  For copies of the specification, information on available implementations, or other OpenSHMEM related information, please visit the [OpenSHMEM home page](http://openshmem.org).
+Welcome to the OpenSHMEM specification committee wiki.  This wiki is used to organize the OpenSHMEM specification development effort.  For copies of the specification, information on available implementations, or other OpenSHMEM related information, please visit the [OpenSHMEM home page](http://openshmem.org). Releases of the OpenSHMEM specification can also be found on the [releases](https://github.com/openshmem-org/specification/releases) page.
 
 ## Community Presentations
  * [OpenSHMEM BoF SC24 - OpenSHMEM: Version 1.6 and Next Frontiers](https://github.com/user-attachments/files/18633078/OpenSHMEM_BoF-SC24.pdf)
