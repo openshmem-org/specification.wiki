@@ -5,6 +5,7 @@
   * [[RMA | RMA Subcommittee]]
   * [[Teams/Collectives | Teams subcommittee and collectives]]
 * Errata
+  * [[OpenSHMEM 1.6 Errata]]
   * [[OpenSHMEM 1.5 Errata]]
 * [[2024 Committee Meetings | 2024 Committee Meetings]] 
   * [[F2F 2024]]
