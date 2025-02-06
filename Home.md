@@ -8,7 +8,7 @@ Welcome to the OpenSHMEM specification committee wiki.  This wiki is used to org
  * [OpenSHMEM BoF SC24 - OpenSHMEM: Version 1.6 and Next Frontiers](https://github.com/user-attachments/files/18633078/OpenSHMEM_BoF-SC24.pdf)
 
 ## Current OpenSHMEM Specification Subcommittees:
- * [[General Subcommittee]] - Chair: David Ozog and Naveen Ravi
+ * [[General Subcommittee]] - Chair: Naveen Ravi and David Ozog
 
 ## Inactive Subcommittees
  * [[Threads Subcommittee]] - Chair: Manjunath Gorentla Venkata
