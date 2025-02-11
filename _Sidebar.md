@@ -7,6 +7,11 @@
 * Errata
   * [[OpenSHMEM 1.6 Errata]]
   * [[OpenSHMEM 1.5 Errata]]
+* [[2025 Committee Meetings | 2025 Committee Meetings]] 
+  * [[February 28th, 2025]]
+  * [[May 30th, 2025]]
+  * [[August 29th, 2025]]
+  * [[December 5th, 2025]] 
 * [[2024 Committee Meetings | 2024 Committee Meetings]] 
   * [[F2F 2024]]
   * [[April 26th, 2024]]
