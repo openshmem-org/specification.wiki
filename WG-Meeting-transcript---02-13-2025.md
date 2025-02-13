@@ -1,20 +1,20 @@
 # Meeting Participants
 
-Ravi, Naveen
-Okuno, William
-Beebe, Michael
-Hernandez Mendoza, Oscar
-Larry Stewart
-Ronaghan, Elliot
-Crasta, Clarete Riana
-Rahman, Md
-Brooks, Alex
-Awad, Muhammad
-Singhal, Shubhendra Pal
-Kethineedi, Avinash 
-Temucin, Yiltan 
-Ozog, David 
-Potter, Brandon 
+* Ravi, Naveen
+* Okuno, William
+* Beebe, Michael
+* Hernandez Mendoza, Oscar
+* Larry Stewart
+* Ronaghan, Elliot
+* Crasta, Clarete Riana
+* Rahman, Md
+* Brooks, Alex
+* Awad, Muhammad
+* Singhal, Shubhendra Pal
+* Kethineedi, Avinash 
+* Temucin, Yiltan 
+* Ozog, David 
+* Potter, Brandon 
 
 # Next Steps
 
