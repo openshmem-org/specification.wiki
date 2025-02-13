@@ -62,6 +62,8 @@ Weekly on Thursday, 12-1 PM Central starting on January 19, 2023.
 - KI vision and background, Brandon (20/July/2023)
 
 ## Meeting Minutes / Artifacts
+### 2025 Meetings
+* [[WG Meeting transcript - 02-13-2025]]
 ### 2024 Meetings
 * [[WG Meeting 04-04-2024]]
 * [[WG Meeting 11-07-2024]]
