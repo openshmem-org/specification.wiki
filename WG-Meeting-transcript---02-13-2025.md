@@ -28,3 +28,5 @@
 - Aaron on message aggregation
 - NBI collectives - need confirmation from Ferrol (NVDA)
 - Brandon on memory model
+
+[Meeting Transcript](https://docs.google.com/document/d/1UZ5fYCjsDDtEhz6mLC9vyioOtyxZ7Gxq/edit?usp=sharing&ouid=103502967024415297824&rtpof=true&sd=true)
