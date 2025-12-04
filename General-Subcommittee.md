@@ -7,16 +7,16 @@ Separate subcommittees will be created based on requirements.
 
 Mailing list:  openshmem-list@openshmem.org
 
-Subcommittee chair: Jim Dinan and Naveen Ravi
+Subcommittee chair: Aaron Welch (welchda@ornl.gov)
 
 ##  Meeting Information 
 
 Weekly on Thursday, 1-2 PM Eastern starting on December 4, 2025.
 
-[Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_M2YxY2E0MDgtOWQ4Ni00ZjlmLTlhNDEtMzBhNWI5Y2M5MTJj%40thread.v2/0?context=%7b%22Tid%22%3a%22105b2061-b669-4b31-92ac-24d304d195dc%22%2c%22Oid%22%3a%225ab99abc-2d2e-4f2b-9630-46af90c16ca6%22%7d)
+[Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZDdiZWMzZGEtYWY4Mi00MDliLWI5MGUtODVlMzMyZGQ1NTlk%40thread.v2/0?context=%7b%22Tid%22%3a%22db3dbd43-4c4b-4544-9f8a-0553f9f5f25e%22%2c%22Oid%22%3a%2224820407-b09b-400c-bd97-edcd33559df6%22%7d)
 
-* +1 949-266-9682 United States, Irvine (Toll)
-* Conference ID: 364 244 835#
+* +1 865-276-6990 United States, Oak Ridge
+* Conference ID: 643 830 383#
 
 ## Active Topics 
 * [Signals](https://github.com/openshmem-org/specification/pull/489), Danielle
