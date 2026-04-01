@@ -13,41 +13,17 @@ Subcommittee chair: Aaron Welch (welchda@ornl.gov)
 
 Weekly on Thursday, 1-2 PM Eastern starting on December 4, 2025.
 
+**This week's meeting on April 2 is cancelled due to lack of agenda topics**
+
 [Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZDdiZWMzZGEtYWY4Mi00MDliLWI5MGUtODVlMzMyZGQ1NTlk%40thread.v2/0?context=%7b%22Tid%22%3a%22db3dbd43-4c4b-4544-9f8a-0553f9f5f25e%22%2c%22Oid%22%3a%2224820407-b09b-400c-bd97-edcd33559df6%22%7d)
 
 * +1 865-276-6990 United States, Oak Ridge
 * Conference ID: 643 830 383#
 
-## Active Topics 
-* [Signals](https://github.com/openshmem-org/specification/pull/489), Danielle
-* [Blocked interleaved communication](https://github.com/openshmem-org/specification/pull/448), Jim
-* [Sessions](https://github.com/openshmem-org/specification/pull/493), Dave
-* [Non-blocking collectives](https://github.com/openshmem-org/specification/pull/456), Manju
-* [Local complete and remote commit](https://github.com/openshmem-org/specification/issues/468), Naveen
-
-## Active long-term discussion items 
-* [[Memory spaces]]
-* Message aggregation
-  * OpenSHMEM Queues, Manju
-  * Others
-* GPU extensions
-
-## Not active 
-* [PE-fence](https://github.com/openshmem-org/specification/pull/315), Manju
-* [Non-contiguous communication](https://github.com/openshmem-org/specification/pull/365), Jim
+## Active Topics
+* [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570), John Alsop
 
 ## Topics scheduled for further discussion
-- 27/July - Cancel due to spec meeting
-- 3/Aug   - Local complete updates
-- 10/Aug  - Wasi Spaces alternate design
-- 17/Aug  - Wasi asymmetric allocations (tentative)
-- 24/Aug  - Memory management discussions (tentative)
-- 31/Aug  - Memory management discussions (tentative)
-- General and advanced GPU-awareness, Brandon (TBD)
-- Message Aggregation, Manju and others (TBD)
-- Signal set and add reading, Danielle (Ready for reading)
-- Block-strided, Jim (Ready for reading)
-- Non-blocking collectives, Manju (Ready for reading)
 
 ### Previous meetings
 - Asymmetric allocations, Wasi (Feb/2/2023)
