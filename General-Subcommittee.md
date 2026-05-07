@@ -19,13 +19,14 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on May 7
-- [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
+### Agenda for Meeting on May 14
+- pending
 
 ## Active Topics
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570), John Alsop
 
 ## Previous meetings
+- 2026-05-07: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐05‐07-Meeting-Summary))
 - 2026-04-30: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐04‐30-Meeting-Summary))
 - 2025-02-13: ([transcript](https://github.com/openshmem-org/specification/wiki/WG-Meeting-transcript---02-13-2025))
 - 2024-11-14: ([minutes](https://github.com/openshmem-org/specification/wiki/WG-Meeting-11-14-2024))
