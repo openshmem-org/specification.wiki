@@ -35,13 +35,13 @@ The speaker leads a technical discussion on recent and planned changes to a form
 - Questions about how PL fences, SHMEM fences, and backend hardware (NICs, GPUs, DMA engines) interact.
 - Ambiguities arising from different hardware memory ordering behaviors.
 
-### 5. Proposed considerations
+## 5. Proposed considerations
 
 - Possibly allow PL‑level fences to establish ordering with SHMEM operations, though this introduces restrictions and complexity.
 - Alternatively, extend SHMEM synchronizing operations to include acquire/release semantics.
 - Need to maintain flexibility for different implementations (e.g., GPUs, NIC‑based networks).
 - Revisit quiet/fence semantics and their ability to order gets vs. puts.
 
-### 6. Conclusion
+## 6. Conclusion
 
 The discussion is productive but reveals unresolved issues around memory ordering. The group agrees to revisit the topic next week with more thought and clarification.
