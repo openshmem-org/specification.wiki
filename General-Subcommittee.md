@@ -13,7 +13,7 @@ Subcommittee chair: Aaron Welch (welchda@ornl.gov)
 
 Weekly on Thursday, 1-2 PM Eastern starting on December 4, 2025.
 
-### Agenda for Meeting on April 30
+### Agenda for Meeting on May 7
 - [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 [Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZDdiZWMzZGEtYWY4Mi00MDliLWI5MGUtODVlMzMyZGQ1NTlk%40thread.v2/0?context=%7b%22Tid%22%3a%22db3dbd43-4c4b-4544-9f8a-0553f9f5f25e%22%2c%22Oid%22%3a%2224820407-b09b-400c-bd97-edcd33559df6%22%7d)
@@ -27,6 +27,7 @@ Weekly on Thursday, 1-2 PM Eastern starting on December 4, 2025.
 ## Topics scheduled for further discussion
 
 ### Previous meetings
+- [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop (2026-04-30)
 - Asymmetric allocations, Wasi (Feb/2/2023)
 - SHMEM Queues presentation, Manju (Unscheduled)
 - Priority to cover GPU extensions, Brandon and Jim (Feb/16/2023)
