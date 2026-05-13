@@ -20,10 +20,10 @@ Meetings will be recorded and summaries posted here.
 - Conference ID: 643 830 383#
 
 ### Agenda for Meeting on May 14
-- pending
+- [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Active Topics
-- [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570), John Alsop
+- [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Previous meetings
 - 2026-05-07: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐05‐07-Meeting-Summary))
