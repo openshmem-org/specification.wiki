@@ -19,8 +19,8 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on May 14
-- [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
+### Agenda for Meeting on May 21
+This week's meeting is cancelled.
 
 ## Active Topics
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
