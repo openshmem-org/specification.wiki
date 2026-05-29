@@ -19,13 +19,14 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on May 28
-This week's meeting is cancelled due to the spec meeting on Friday.
+### Agenda for Meeting on Jun 4
+- GPU-aware OpenSHMEM - Mark Brown
 
 ## Active Topics
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Previous meetings
+- 2026-05-14: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐05‐14-Meeting-Summary))
 - 2026-05-07: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐05‐07-Meeting-Summary))
 - 2026-04-30: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐04‐30-Meeting-Summary))
 - 2025-02-13: ([transcript](https://github.com/openshmem-org/specification/wiki/WG-Meeting-transcript---02-13-2025))
