@@ -19,8 +19,8 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on Jun 11
-**This week's meeting is cancelled due to lack of agenda topics**
+### Agenda for Meeting on Jun 18
+- [Toward a Unified GPU-Aware OpenSHMEM Specification (paper)](OpenSHMEM_GPU.pdf) - Shubhendra Singhal
 
 ## Active Topics
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
