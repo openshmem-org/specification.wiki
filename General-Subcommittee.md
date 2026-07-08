@@ -23,6 +23,7 @@ Meetings will be recorded and summaries posted here.
 - [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
 
 ## Active Topics
+- [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Previous meetings
