@@ -19,15 +19,15 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on Jul 2
-**This week's meeting is cancelled due to lack of agenda topics**
+### Agenda for Meeting on Jul 9
+- [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
 
 ## Active Topics
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Previous meetings
-- 2026-06-25: GPU-aware OpenSHMEM - Larry Stewart ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐25-Meeting-Summary))
-- 2026-06-18: [Toward a Unified GPU-Aware OpenSHMEM Specification (paper)](OpenSHMEM_GPU.pdf) - Shubhendra Singhal ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐18-Meeting-Summary))
+- 2026-06-25: [GPU-aware OpenSHMEM](OpenSHMEM_GPU.pdf) - Larry Stewart ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐25-Meeting-Summary))
+- 2026-06-18: [GPU-aware OpenSHMEM](OpenSHMEM_GPU.pdf) - Shubhendra Singhal ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐18-Meeting-Summary))
 - 2026-06-04: GPU-aware OpenSHMEM - Mark Brown ([slides](https://github.com/openshmem-org/specification/wiki/Comments%20for%20GPU%20OpenSHMEM.pdf), [summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐04-Meeting-Summary))
 - 2026-05-14: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐05‐14-Meeting-Summary))
 - 2026-05-07: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐05‐07-Meeting-Summary))
