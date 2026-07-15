@@ -20,9 +20,9 @@ Intel provided feedback on the GPU-aware OpenSHMEM proposal and highlighted area
 ### 3. Symmetric Heap Differences
 
 - Intel SHMEM differs from OpenSHMEM defaults:
-    - Only heap-allocated symmetric objects are remotely accessible.
-    - Static and global variables are not remotely accessible in Intel’s model.
-    - GPU symmetric heap is device-only accessible, not host-accessible.
+	- Only heap-allocated symmetric objects are remotely accessible.
+	- Static and global variables are not remotely accessible in Intel’s model.
+	- GPU symmetric heap is device-only accessible, not host-accessible.
 - Intel recommends the proposal clarify these distinctions for cross‑implementation consistency.
 
 ### 4. Memory Management and SYCL Semantics (Section 4.2 & 4.4)

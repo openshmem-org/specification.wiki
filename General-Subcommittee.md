@@ -19,14 +19,15 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on Jul 9
-- [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
+### Agenda for Meeting on Jul 16
+**This week's meeting is cancelled due to lack of agenda topics**
 
 ## Active Topics
 - [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Previous meetings
+- 2026-07-09: [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers ([summary](https://github.com/openshmem-org/specification/wiki/2026‐07‐09-Meeting-Summary))
 - 2026-06-25: [GPU-aware OpenSHMEM](OpenSHMEM_GPU.pdf) - Larry Stewart ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐25-Meeting-Summary))
 - 2026-06-18: [GPU-aware OpenSHMEM](OpenSHMEM_GPU.pdf) - Shubhendra Singhal ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐18-Meeting-Summary))
 - 2026-06-04: GPU-aware OpenSHMEM - Mark Brown ([slides](https://github.com/openshmem-org/specification/wiki/Comments%20for%20GPU%20OpenSHMEM.pdf), [summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐04-Meeting-Summary))

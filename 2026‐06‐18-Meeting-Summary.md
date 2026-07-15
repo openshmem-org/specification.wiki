@@ -16,9 +16,9 @@ The paper aims to explain the rationale and historical context behind adding GPU
 - GPU memory allocation strategies and message passing
 - Discussion of cooperative groups, teams, and related abstractions
 - A tier-based model in which:
-    - Tier 0 = mandatory minimal GPU support
-    - Tier 1 = optional device-centric operations
-    - Tier 2 = advanced or future features (e.g., stream-triggered operations)
+	- Tier 0 = mandatory minimal GPU support
+	- Tier 1 = optional device-centric operations
+	- Tier 2 = advanced or future features (e.g., stream-triggered operations)
 
 ### 3. Review Status and Next Steps
 
@@ -47,6 +47,6 @@ The paper aims to explain the rationale and historical context behind adding GPU
 ### 7. Closing Items
 
 - Volunteers requested to revise:
-    - The abstract/introduction
-    - Paper–spec alignment
+	- The abstract/introduction
+	- Paper–spec alignment
 - Final call for comments, acknowledgments of contributors, and reminders about upcoming meetings.

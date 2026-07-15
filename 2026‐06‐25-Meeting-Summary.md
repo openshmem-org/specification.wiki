@@ -2,17 +2,17 @@
 
 - Participants debated how the auxiliary GPU specification treats CPU and GPU memory. Current thinking assumes discrete memory domains, not a unified memory model.
 - Larry raised concerns about context sharing, fencing, and synchronization between host and GPU. He noted that:
-    - The host generally cannot force GPU kernel completion except by waiting.
-    - Shared contexts between host and device seem infeasible due to asynchrony.
+	- The host generally cannot force GPU kernel completion except by waiting.
+	- Shared contexts between host and device seem infeasible due to asynchrony.
 - Oscar and others acknowledged the issue and noted it needs clearer documentation in the draft specification.
 
 ### 2. Atomics Across Memory Domains
 
 - Larry argued that cross-domain atomic operations (host-initiated atomics on GPU memory) are unrealistic because no existing hardware supports them.
 - Discussion covered:
-    - Unified memory definitions (virtual mappings with migration vs. direct mappings).
-    - PCIe limitations (32‑bit load/store atomics available, modifying atomics not supported).
-    - Vendor differences (e.g., Grace Hopper systems not PCIe‑based).
+	- Unified memory definitions (virtual mappings with migration vs. direct mappings).
+	- PCIe limitations (32‑bit load/store atomics available, modifying atomics not supported).
+	- Vendor differences (e.g., Grace Hopper systems not PCIe‑based).
 - Group consensus: Don’t attempt to require cross-domain atomics except in limited cases like put_signal, which already has special treatment.
 
 ### 3. Capability Discovery vs. Compile-Time Checks
@@ -45,13 +45,13 @@
 ### 8. Working Group Agenda-Setting Procedures
 
 - Recap of the existing process:
-    - Agenda proposals via mailing list, direct email, or Slack.
-    - Cutoff is end of Tuesday (treated as “anywhere on Earth”).
-    - Agenda posted on the wiki; meeting may be canceled if empty.
-    - AI‑generated summaries go to the wiki afterward.
+	- Agenda proposals via mailing list, direct email, or Slack.
+	- Cutoff is end of Tuesday (treated as “anywhere on Earth”).
+	- Agenda posted on the wiki; meeting may be canceled if empty.
+	- AI‑generated summaries go to the wiki afterward.
 - Feedback:
-    - Wiki is acceptable to most participants; some cannot access Slack at work.
-    - Suggestion: resend/update the official calendar invite with wiki links for convenience.
+	- Wiki is acceptable to most participants; some cannot access Slack at work.
+	- Suggestion: resend/update the official calendar invite with wiki links for convenience.
 - Consensus: current policy stands, with minor improvements like updating the invite.
 
 ### 9. Closing
