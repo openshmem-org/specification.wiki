@@ -19,7 +19,7 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on Jul 16
+### Agenda for Meeting on Jul 23
 **This week's meeting is cancelled due to lack of agenda topics**
 
 ## Active Topics
