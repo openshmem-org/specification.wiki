@@ -3,6 +3,11 @@
 Subcommittee to discuss general topics related to updating the OpenSHMEM programming model.
 Separate subcommittees will be created based on requirements.
 
+### How to Request Agenda Topics
+
+If you would like to lead the discussion on a given topic area, simply contact the subcommittee chair with your request via email or slack message, or post about it in the general slack channel.
+The agenda for a given week should be considered frozen after midnight on Tuesdays, AoE, after which the agenda on this page will be updated with the resulting requests in a first-come, first-served priority order, or the meeting cancelled in the event of an absence of discussion topics.
+
 ## Organization and Contact Information
 
 Mailing list: openshmem-list@openshmem.org
@@ -11,7 +16,7 @@ Subcommittee chair: Aaron Welch (welchda@ornl.gov)
 
 ## Meeting Information
 
-Weekly on Thursday, 1-2 PM Eastern starting on December 4, 2025.
+Weekly on Thursday, 1-2 PM Eastern.
 Meetings will be recorded and summaries posted here.
 
 [Join Meeting via Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZDdiZWMzZGEtYWY4Mi00MDliLWI5MGUtODVlMzMyZGQ1NTlk%40thread.v2/0?context=%7b%22Tid%22%3a%22db3dbd43-4c4b-4544-9f8a-0553f9f5f25e%22%2c%22Oid%22%3a%2224820407-b09b-400c-bd97-edcd33559df6%22%7d)
@@ -19,14 +24,14 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on Jul 30
+### Agenda for Meeting on August 6
 **This week's meeting is cancelled due to lack of agenda topics**
 
 ## Active Topics
 - [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
-## Previous meetings
+## Previous Meetings
 - 2026-07-09: [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers ([summary](https://github.com/openshmem-org/specification/wiki/2026‐07‐09-Meeting-Summary))
 - 2026-06-25: [GPU-aware OpenSHMEM](OpenSHMEM_GPU.pdf) - Larry Stewart ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐25-Meeting-Summary))
 - 2026-06-18: [GPU-aware OpenSHMEM](OpenSHMEM_GPU.pdf) - Shubhendra Singhal ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐18-Meeting-Summary))
