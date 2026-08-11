@@ -15,4 +15,7 @@
 ### Updates from WG chairs
 * Aaron Welch
 
+### Voting
+* [#570](https://github.com/openshmem-org/specification/pull/570) Formal API-level Memory Consistency Model (John)
+
 ### Participants
