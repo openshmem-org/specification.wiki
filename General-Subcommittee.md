@@ -24,8 +24,8 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on August 6
-**This week's meeting is cancelled due to lack of agenda topics**
+### Agenda for Meeting on August 13
+- [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Active Topics
 - [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
