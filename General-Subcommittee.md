@@ -32,6 +32,7 @@ Meetings will be recorded and summaries posted here.
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Previous Meetings
+- 2026-08-13: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐08‐13-Meeting-Summary))
 - 2026-07-09: [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers ([summary](https://github.com/openshmem-org/specification/wiki/2026‐07‐09-Meeting-Summary))
 - 2026-06-25: [GPU-aware OpenSHMEM](OpenSHMEM_GPU.pdf) - Larry Stewart ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐25-Meeting-Summary))
 - 2026-06-18: [GPU-aware OpenSHMEM](OpenSHMEM_GPU.pdf) - Shubhendra Singhal ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐18-Meeting-Summary))
