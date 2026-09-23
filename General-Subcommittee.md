@@ -24,14 +24,15 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on September 17
-- Supercomputing 2026 BoF - Session Leaders
+### Agenda for Meeting on September 24
+- [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Active Topics
 - [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Previous Meetings
+- 2026-09-17: Supercomputing 2026 BoF - Session Leaders ([summary](https://github.com/openshmem-org/specification/wiki/2026‐09‐17-Meeting-Summary))
 - 2026-08-13: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐08‐13-Meeting-Summary))
 - 2026-07-09: [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers ([summary](https://github.com/openshmem-org/specification/wiki/2026‐07‐09-Meeting-Summary))
 - 2026-06-25: [GPU-aware OpenSHMEM](OpenSHMEM_GPU.pdf) - Larry Stewart ([summary](https://github.com/openshmem-org/specification/wiki/2026‐06‐25-Meeting-Summary))
