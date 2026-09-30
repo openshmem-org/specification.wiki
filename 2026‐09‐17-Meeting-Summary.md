@@ -1,6 +1,6 @@
 The group met to finalize logistics for the Birds of a Feather (BoF) session at Supercomputing 2026 (SC26). The main focus was preparing necessary submission materials, organizing session leadership, and planning the agenda.
 
-### Required Submission Items
+# Required Submission Items
 
 Everyone listed as a session leader or speaker must:
 
@@ -8,19 +8,19 @@ Everyone listed as a session leader or speaker must:
 - Fill out the video recording consent form (yes or no—either is acceptable, but a response is required).
 - Confirm completion via Slack or email, since Oscar cannot see who has submitted.
 
-### Session Leaders & Attendance
+# Session Leaders & Attendance
 
 - Attendees were asked to confirm whether they will be at SC26.
 - Some individuals (Larry, Alex, Jeongnim) stated they will not attend.
 - Additional session leaders may still be added if needed, especially to support travel approval or visibility.
 
-### BoF Session Details
+# BoF Session Details
 
 - The BoF is scheduled for Tuesday, Nov 17th, 12:15–1:15 PM.
 - This year the time slot is limited to one hour, less than prior years.
 - The group will need to compress discussions significantly.
 
-### Agenda & Program Planning
+# Agenda & Program Planning
 
 Main content to cover during the BoF:
 
@@ -34,21 +34,21 @@ Oscar considers the session successful if the group aligns on:
 - How to formally sanction the auxiliary specification
 - Roadmap steps for the next official reading and future meetings.
 
-### Supporting Materials
+# Supporting Materials
 
 - A wiki page will be created (likely on GitHub) to coordinate the agenda, speaker order, shared documents, and additional BoF-related content
 - Some discussion on whether everyone will have edit access; Steve may help with permissions when he visits ORNL.
 
-### Process Improvements
+# Process Improvements
 
 - Group discussed issues with openshmem.org website and mailing lists; improvements may be explored when meeting with Steve.
 
-### Additional Logistics
+# Additional Logistics
 
 - A Google Doc will be created for collecting bios since only the original submitter can edit the SC form.
 - A dedicated Slack channel or thread will be created to organize communication.
 
-### Action Items
+# Action Items
 
 ## All participants
 

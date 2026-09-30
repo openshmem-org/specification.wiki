@@ -1,8 +1,8 @@
-### Overview
+# Overview
 The meeting centered on preparing for an upcoming vote on a proposed formalism PR aimed at clarifying memory‑model ordering semantics while keeping changes minimal and consistent with C11.
 The goal was to validate that the group is comfortable proceeding with the first‑pass proposal, with future updates anticipated for any refinements.
 
-### Key Discussion Topics
+# Key Discussion Topics
 
 ## Non‑Synchronizing Collective Ordering
 
@@ -18,17 +18,17 @@ The goal was to validate that the group is comfortable proceeding with the first
 - The group agreed it is premature to define cross‑domain ordering until GPU memory domains and contexts are fully specified.
 - Some operations like quiet may need domain‑aware definitions in the future, but are intentionally left unspecified for now.
 
-### Consensus Points
+# Consensus Points
 
 - Support existed for proceeding with the proposed formalism despite known imperfections.
 - Participants preferred to refine ordering relaxations or domain interactions in later PRs once foundational specifications mature.
 - General alignment was expressed on the issues discussed, with no major objections.
 
-### Additional Notes
+# Additional Notes
 
 - Appreciation was expressed for NVIDIA’s feedback, which influenced several clarifications.
 - Attendees were reminded to join the upcoming vote to ensure quorum.
 
-### Closing
+# Closing
 
 - No additional concerns were raised, and the meeting concluded with an invitation to follow up with more detailed discussion if needed.
