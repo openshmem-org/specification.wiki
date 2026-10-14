@@ -25,7 +25,7 @@ Meetings will be recorded and summaries posted here.
 - Conference ID: 643 830 383#
 
 ### Agenda for Meeting on October 8
-**This week's meeting is cancelled due to lack of agenda topics**
+**This week's meeting is cancelled due to the chair's unavailability**
 
 ## Active Topics
 - [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
