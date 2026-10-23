@@ -17,3 +17,32 @@
 * [#570](https://github.com/openshmem-org/specification/pull/570) Formal API-level Memory Consistency Model (John)
 
 ### Participants
+* Alex Brooks (NVIDIA)
+* Ferrol Aderholdt (NVIDIA)
+* Jeff Hammond (NVIDIA)
+* Aaron Welch (ORNL)
+* Oscar Hernandez (ORNL)
+* Abby Martin (GOV)
+* Kevin Waters (GOV)
+* Avinash Kethineedi (AMD)
+* Aurelien Bouteiller (AMD)
+* Brandon Potter (AMD)
+* Edgar Gabriel (AMD)
+* John Alsop (Google)
+* Wasi Rahman (HPE)
+* Naveen Ravi (HPE)
+* Nathan, Wichmann (HPE)
+* Akihiro Hayashi (GTech)
+* Shubhendra Pal Singhal (GTech)
+* Jeongnim Kim (Intel)
+* Mark F. Brown (Intel)
+* Michael Beebe (TTU)
+* Yash Kumar (TTU)
+* Jaden Ticks (TTU)
+* Larry Stewart 
+
+# Votes
+| Topic | Yes | No | Abstain | Absent |
+|--- | --- | --- | --- |--- |
+| #570 Special| 7| 0 | 0 | 0 |
+| #570| 7| 0 | 0 | 0 |
