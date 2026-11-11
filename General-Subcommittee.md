@@ -24,7 +24,7 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on November 5
+### Agenda for Meeting on November 12
 Supercomputing 2026 BoF - Session Leaders
 
 ## Active Topics
@@ -32,6 +32,7 @@ Supercomputing 2026 BoF - Session Leaders
 - [Memory Consistency Model](https://github.com/openshmem-org/specification/pull/570) - John Alsop
 
 ## Previous Meetings
+- 2026-11-05: Supercomputing 2026 BoF - Session Leaders
 - 2026-09-24: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐09‐24-Meeting-Summary))
 - 2026-09-17: Supercomputing 2026 BoF - Session Leaders ([summary](https://github.com/openshmem-org/specification/wiki/2026‐09‐17-Meeting-Summary))
 - 2026-08-13: [Memory consistency model](https://github.com/openshmem-org/specification/pull/570) - John Alsop ([summary](https://github.com/openshmem-org/specification/wiki/2026‐08‐13-Meeting-Summary))
