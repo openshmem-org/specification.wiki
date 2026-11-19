@@ -24,8 +24,8 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on November 12
-Supercomputing 2026 BoF - Session Leaders
+### Agenda for Meeting on November 19
+**This week's meeting is cancelled due to Supercomputing 2026**
 
 ## Active Topics
 - [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
