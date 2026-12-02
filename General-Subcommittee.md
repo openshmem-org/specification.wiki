@@ -24,8 +24,8 @@ Meetings will be recorded and summaries posted here.
 - +1 865-276-6990 United States, Oak Ridge
 - Conference ID: 643 830 383#
 
-### Agenda for Meeting on November 24
-**This week's meeting is cancelled due to the Thanksgiving holiday**
+### Agenda for Meeting on December 3
+**This week's meeting is cancelled due to lack of agenda topics**
 
 ## Active Topics
 - [GPU-aware OpenSHMEM](OpenSHMEM_GPU_camera_ready.pdf) - Various Speakers
