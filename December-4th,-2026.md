@@ -1,18 +1,1 @@
-# Agenda (December 4th, 1-3 PM ET)
-# Calling information
-* Meeting location: Telecon
-* Meeting Type: Specification Committee
-
-### Calling information
-
-[Join via web](https://teams.microsoft.com/meet/25881927289075?p=TvfV4UE8pkc7eQVk2v)
-#### Join Meeting via Phone (audio only)
-* +1 949-570-1120   United States, Irvine (Toll)
-* Conference ID: #768 548 011
-
-### Welcome - Attendance
-
-### Updates from WG chairs
-* Aaron Welch
-
-### Participants
+No topics - Meeting was canceled.
